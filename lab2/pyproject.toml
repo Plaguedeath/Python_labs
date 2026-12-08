@@ -1,5 +1,5 @@
 [project]
-name = "lab1"
+name = "lab2"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.scripts]
-lab1 = "lab1:main"
+lab2 = "lab2:main"
 
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14.0"]
@@ -20,5 +20,5 @@ build-backend = "uv_build"
 
 [tool.uv.workspace]
 members = [
-    "lab1",
+    "lab2",
 ]

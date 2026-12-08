@@ -4,12 +4,12 @@
 uv run main.py data/measurements_100k.txt | python data/check.py data/measurements_100k.out
 ```
 
-Каждая версия — отдельный коммит; копии кода версий лежат в `versions/v1` – `versions/v4`.
+Каждая версия решения — отдельный коммит (см. таблицу ниже).
 
 ## Профилирование исходной версии (v1)
 
 ```
-uv run python -m cProfile -s tottime versions/v1/main.py measurements_10m.txt | head -20
+uv run python -m cProfile -s tottime main.py measurements_10m.txt | head -20
 
          30004061 function calls (30004053 primitive calls) in 12.319 seconds
 
