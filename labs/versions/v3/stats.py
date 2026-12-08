@@ -20,7 +20,7 @@ class StationStats:
 
     @classmethod
     def from_values(cls, values: list[float]) -> StationStats:
-        """Альтернативный конструктор: min/max/sum по списку считаются на C."""
+        
         stats = cls()
         if values:
             stats._min = min(values)

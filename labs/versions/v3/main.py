@@ -6,7 +6,7 @@ CHUNK_SIZE = 64 * 1024 * 1024
 
 
 def read_chunks(file):
-    """Читает файл блоками, каждый блок заканчивается целой строкой."""
+    
     tail = b""
     while True:
         block = file.read(CHUNK_SIZE)
@@ -21,7 +21,7 @@ def read_chunks(file):
 
 
 def process_chunk(chunk: bytes) -> dict[bytes, StationStats]:
-    """Значения копятся в списках, статистика считается через from_values."""
+    
     values = defaultdict(list)
     for line in chunk.splitlines():
         city, temp = line.split(b";")

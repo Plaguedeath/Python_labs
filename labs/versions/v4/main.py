@@ -8,7 +8,7 @@ MAX_CHUNK_SIZE = 32 * 1024 * 1024
 
 
 def chunk_bounds(file_path: str) -> list[tuple[str, int, int]]:
-    """Делит файл на отрезки [start, end) по границам строк, ~4 отрезка на ядро."""
+    
     size = os.path.getsize(file_path)
     chunk_size = max(1, min(MAX_CHUNK_SIZE, size // (os.cpu_count() * 4)))
     bounds = []
@@ -24,19 +24,24 @@ def chunk_bounds(file_path: str) -> list[tuple[str, int, int]]:
 
 
 def process_chunk(args: tuple[str, int, int]) -> dict[bytes, StationStats]:
-    """Выполняется в отдельном процессе: статистика своего отрезка файла."""
+    
     file_path, start, end = args
+
     with open(file_path, "rb") as file:
         file.seek(start)
         chunk = file.read(end - start)
+
     values = defaultdict(list)
+
     for line in chunk.splitlines():
         city, temp = line.split(b";")
         values[city].append(float(temp))
+
     return {city: StationStats.from_values(v) for city, v in values.items()}
 
 
 def main() -> None:
+    
     file_path = sys.argv[1]
     cities_temperature: dict[bytes, StationStats] = {}
 
