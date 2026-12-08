@@ -1,8 +1,8 @@
-from __future__ import annotations
+
 
 
 class StationStats:
-    """Хранит и агрегирует статистику измерений одной метеостанции."""
+    
 
     __slots__ = ("_min", "_max", "_sum", "_count")
 
