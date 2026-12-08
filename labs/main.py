@@ -1,22 +1,46 @@
 import sys
+from collections import defaultdict
 from stats import StationStats
+
+CHUNK_SIZE = 64 * 1024 * 1024
+
+
+def read_chunks(file):
+    
+    tail = b""
+    while True:
+        block = file.read(CHUNK_SIZE)
+        if not block:
+            if tail:
+                yield tail
+            return
+        block = tail + block
+        end = block.rfind(b"\n") + 1
+        tail = block[end:]
+        yield block[:end]
+
+
+def process_chunk(chunk: bytes) -> dict[bytes, StationStats]:
+    
+    values = defaultdict(list)
+    for line in chunk.splitlines():
+        city, temp = line.split(b";")
+        values[city].append(float(temp))
+    return {city: StationStats.from_values(v) for city, v in values.items()}
 
 
 def main() -> None:
     file_path = sys.argv[1]
     cities_temperature: dict[bytes, StationStats] = {}
-    get = cities_temperature.get  # v2: поиск метода один раз, а не на каждой строке
 
     with open(file_path, "rb") as file:
-        for line in file:
-            
-            city, temp = line.split(b";")
-            value = float(temp)
-            stats = get(city)
-            if stats is None:
-                cities_temperature[city] = StationStats(value)
-            else:
-                stats.update(value)
+        for chunk in read_chunks(file):
+            for city, stats in process_chunk(chunk).items():
+                total = cities_temperature.get(city)
+                if total is None:
+                    cities_temperature[city] = stats
+                else:
+                    total.merge(stats)
 
     for key in sorted(cities_temperature):
         print(f"{key.decode('utf-8')};{cities_temperature[key]}")

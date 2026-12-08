@@ -18,6 +18,17 @@ class StationStats:
         if value is not None:
             self.update(value)
 
+    @classmethod
+    def from_values(cls, values: list[float]) -> StationStats:
+        
+        stats = cls()
+        if values:
+            stats._min = min(values)
+            stats._max = max(values)
+            stats._sum = sum(values)
+            stats._count = len(values)
+        return stats
+
     def update(self, value: float) -> None:
        
         val = value  # v2: без лишнего float(), значение уже float
