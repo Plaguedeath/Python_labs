@@ -20,7 +20,7 @@ class StationStats:
 
     def update(self, value: float) -> None:
        
-        val = float(value)
+        val = value  # v2: без лишнего float(), значение уже float
 
         if self._count == 0:
             self._min = val
