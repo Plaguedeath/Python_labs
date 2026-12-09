@@ -1,0 +1,2303 @@
+version,func,ncalls,tottime,cumtime
+v0-dict,<frozen importlib._bootstrap>:_find_spec,16,0.0001077,0.012365500000000001
+v0-dict,<frozen runpy>:run_path,1,2.15e-05,10.5449306
+v0-dict,<frozen importlib._bootstrap>:release,34,6.53e-05,0.00010020000000000001
+v0-dict,<frozen importlib._bootstrap>:_get_module_lock,34,8.21e-05,0.0001173
+v0-dict,<frozen importlib._bootstrap>:acquire,34,0.00013800000000000002,0.0004222
+v0-dict,<frozen importlib._bootstrap>:spec_from_loader,5,1.65e-05,3.6400000000000004e-05
+v0-dict,<frozen importlib._bootstrap>:_init_module_attrs,16,6.400000000000001e-05,0.00034920000000000003
+v0-dict,<frozen importlib._bootstrap>:_load_unlocked,16,6.510000000000001e-05,0.0301147
+v0-dict,<frozen importlib._bootstrap>:_find_and_load,16,0.000109,0.0319109
+v0-dict,<frozen importlib._bootstrap_external>:_classify_pyc,11,3.1e-05,5.8800000000000006e-05
+v0-dict,<frozen importlib._bootstrap>:_handle_fromlist,3,3.7e-06,5.3e-06
+v0-dict,<frozen importlib._bootstrap>:_find_and_load_unlocked,16,3.47e-05,0.0318545
+v0-dict,<frozen importlib._bootstrap_external>:_path_join,221,0.0012564000000000002,0.0017100000000000001
+v0-dict,<frozen importlib._bootstrap_external>:cache_from_source,22,7.32e-05,0.0003774
+v0-dict,<frozen zipimport>:__init__,2,2.7000000000000002e-05,0.0006848000000000001
+v0-dict,<frozen importlib._bootstrap_external>:spec_from_file_location,11,4.85e-05,0.00011750000000000001
+v0-dict,<frozen importlib._bootstrap_external>:get_data,11,5.3500000000000006e-05,0.0094274
+v0-dict,<frozen importlib._bootstrap_external>:_get_spec,11,8.67e-05,0.012112300000000001
+v0-dict,<frozen importlib._bootstrap_external>:get_code,11,0.0001282,0.014314
+v0-dict,<frozen importlib._bootstrap_external>:find_spec,44,0.0003662,0.011721800000000001
+v0-dict,<frozen importlib._bootstrap_external>:_fill_cache,1,1.1900000000000001e-05,0.000116
+v0-dict,<frozen ntpath>:abspath,1,2.5e-06,5.4e-06
+v0-dict,<frozen zipimport>:_read_directory,1,0.00022740000000000003,0.00039010000000000005
+v0-dict,<frozen importlib._bootstrap>:is_package,5,1.0000000000000002e-06,1.0000000000000002e-06
+v0-dict,<frozen importlib._bootstrap_external>:create_module,11,1.3e-06,1.3e-06
+v0-dict,<frozen importlib._bootstrap>:_call_with_frames_removed,32,2.19e-05,0.0287787
+v0-dict,<frozen abc>:abstractmethod,35,8.000000000000001e-06,8.000000000000001e-06
+v0-dict,<frozen abc>:register,2,3.3e-06,2.5900000000000003e-05
+v0-dict,<frozen abc>:__subclasscheck__,2,2.0000000000000003e-06,1.8900000000000002e-05
+v0-dict,__init__.py:Counter,1,1.67e-05,1.67e-05
+v0-dict,_weakrefset.py:WeakSet,1,1.3100000000000002e-05,1.3100000000000002e-05
+v0-dict,<frozen importlib._bootstrap>:cb,16,1.77e-05,2.68e-05
+v0-dict,<frozen importlib._bootstrap>:find_spec,11,6.7e-06,2.0700000000000002e-05
+v0-dict,<frozen importlib._bootstrap>:__init__,34,3.15e-05,3.15e-05
+v0-dict,<frozen importlib._bootstrap>:_new_module,11,1.25e-05,1.25e-05
+v0-dict,<frozen importlib._bootstrap_external>:_path_stat,72,4.49e-05,0.0122474
+v0-dict,<frozen importlib._bootstrap>:__exit__,16,1.23e-05,7.47e-05
+v0-dict,<frozen importlib._bootstrap>:exec_module,5,3.7e-06,0.00020250000000000002
+v0-dict,<frozen importlib._bootstrap>:__enter__,38,1.02e-05,1.4700000000000002e-05
+v0-dict,<frozen importlib._bootstrap>:__exit__,38,1.3300000000000001e-05,1.94e-05
+v0-dict,<frozen importlib._bootstrap_external>:<genexpr>,8,2.0000000000000003e-06,2.0000000000000003e-06
+v0-dict,<frozen importlib._bootstrap>:_lock_unlock_module,18,1.86e-05,0.0002453
+v0-dict,<frozen importlib._bootstrap>:__init__,16,6.200000000000001e-06,6.200000000000001e-06
+v0-dict,__init__.py:UserDict,1,6.200000000000001e-06,6.200000000000001e-06
+v0-dict,<frozen importlib._bootstrap>:cached,22,1.1200000000000001e-05,0.00024890000000000003
+v0-dict,<frozen importlib._bootstrap_external>:_get_cached,11,1.87e-05,0.0002377
+v0-dict,<frozen importlib._bootstrap_external>:_validate_timestamp_pyc,11,1.65e-05,3.49e-05
+v0-dict,<frozen importlib._bootstrap_external>:_compile_bytecode,11,3.5000000000000004e-05,0.0021339
+v0-dict,<frozen runpy>:__enter__,1,1.7e-06,2.0000000000000003e-06
+v0-dict,__init__.py:ChainMap,1,1.36e-05,2.33e-05
+v0-dict,__init__.py:UserList,1,7.7e-06,7.7e-06
+v0-dict,functools.py:update_wrapper,18,4.7900000000000006e-05,9.11e-05
+v0-dict,typing.py:decorator,8,3.0100000000000003e-05,0.00013330000000000001
+v0-dict,typing.py:__getitem__,1,2.6e-06,2.6600000000000003e-05
+v0-dict,<frozen importlib._bootstrap_external>:_check_name_wrapper,11,1.87e-05,1.98e-05
+v0-dict,<frozen importlib._bootstrap>:__exit__,34,1.16e-05,2.12e-05
+v0-dict,<frozen importlib._bootstrap>:_requires_builtin_wrapper,5,1.4400000000000001e-05,1.54e-05
+v0-dict,<frozen importlib._bootstrap_external>:_unpack_uint32,33,2.9e-05,4.13e-05
+v0-dict,<frozen importlib._bootstrap_external>:_path_isdir,2,3.3e-06,0.0001762
+v0-dict,<frozen importlib._bootstrap_external>:path_stats,11,1.04e-05,0.0023463
+v0-dict,<frozen importlib._bootstrap_external>:path_hook_for_FileFinder,2,9e-06,0.00021580000000000001
+v0-dict,<frozen _collections_abc>:clear,2,3.9e-06,7.9e-06
+v0-dict,<frozen importlib._bootstrap_external>:_path_importer_cache,55,2.7600000000000003e-05,0.00029370000000000004
+v0-dict,typing.py:__init__,10,4.11e-05,0.000175
+v0-dict,<frozen importlib._bootstrap_external>:__init__,1,9.5e-06,3.0600000000000005e-05
+v0-dict,pkgutil.py:get_importer,1,1.36e-05,0.0006583
+v0-dict,typing.py:Union,3,1.62e-05,0.0001189
+v0-dict,typing.py:_get_protocol_attrs,9,4.2300000000000005e-05,5.72e-05
+v0-dict,<frozen importlib._bootstrap>:create_module,5,6.300000000000001e-06,9.300000000000001e-05
+v0-dict,<frozen runpy>:__enter__,1,1.1e-06,1.1e-06
+v0-dict,pkgutil.py:read_code,1,4.2000000000000004e-06,2.3400000000000003e-05
+v0-dict,reprlib.py:Repr,1,3.1000000000000004e-06,3.1000000000000004e-06
+v0-dict,<frozen importlib._bootstrap>:module_from_spec,16,3.35e-05,0.0004934000000000001
+v0-dict,reprlib.py:decorating_function,3,1.5100000000000001e-05,2.36e-05
+v0-dict,functools.py:lru_cache,9,5.8e-06,7.7e-06
+v0-dict,<frozen importlib._bootstrap>:__new__,34,4.0100000000000006e-05,5.31e-05
+v0-dict,<frozen importlib._bootstrap_external>:<genexpr>,66,2.18e-05,3.19e-05
+v0-dict,<frozen abc>:__new__,18,2.61e-05,0.0006598
+v0-dict,<frozen _collections_abc>:__subclasshook__,1,1.0000000000000002e-06,1.0000000000000002e-06
+v0-dict,<frozen importlib._bootstrap>:__init__,34,4.9000000000000005e-06,4.9000000000000005e-06
+v0-dict,<frozen importlib._bootstrap>:__init__,16,3.4e-06,3.4e-06
+v0-dict,<frozen importlib._bootstrap>:has_location,16,2.0000000000000003e-06,2.0000000000000003e-06
+v0-dict,<frozen importlib._bootstrap_external>:_path_isfile,13,1.1200000000000001e-05,0.0029005000000000003
+v0-dict,<frozen importlib._bootstrap_external>:__init__,11,3.2000000000000003e-06,3.2000000000000003e-06
+v0-dict,<frozen importlib._bootstrap_external>:get_filename,11,1.1e-06,1.1e-06
+v0-dict,<frozen importlib._bootstrap_external>:_get_spec,11,2.8100000000000002e-05,0.0001488
+v0-dict,<frozen importlib._bootstrap>:find_spec,16,1.41e-05,7.730000000000001e-05
+v0-dict,<frozen importlib._bootstrap_external>:_path_split,22,3.7300000000000005e-05,9.2e-05
+v0-dict,<frozen importlib._bootstrap_external>:_path_is_mode_type,15,1.67e-05,0.0030622
+v0-dict,<frozen runpy>:__exit__,1,2.7e-06,2.7e-06
+v0-dict,<frozen importlib._bootstrap>:remove,34,2.7400000000000002e-05,3.66e-05
+v0-dict,<frozen importlib._bootstrap>:setdefault,34,7.03e-05,0.0001549
+v0-dict,<frozen importlib._bootstrap_external>:_path_isabs,12,3.26e-05,6.49e-05
+v0-dict,<frozen importlib._bootstrap_external>:_path_hooks,1,8.1e-06,0.0002661
+v0-dict,<frozen importlib._bootstrap_external>:find_spec,11,1.34e-05,0.012125700000000001
+v0-dict,<frozen runpy>:_run_code,1,2.6e-06,10.511717800000001
+v0-dict,weakref.py:finalize,1,1.2400000000000002e-05,2.4500000000000003e-05
+v0-dict,typing.py:_remove_dups_flatten,3,1e-05,2.1000000000000002e-05
+v0-dict,<frozen importlib._bootstrap>:__enter__,34,3.9500000000000005e-05,0.000203
+v0-dict,<frozen importlib._bootstrap>:__init__,16,1.97e-05,2.54e-05
+v0-dict,<frozen importlib._bootstrap_external>:_path_abspath,12,9.2e-06,7.41e-05
+v0-dict,reprlib.py:__init__,1,2.4000000000000003e-06,2.4000000000000003e-06
+v0-dict,weakref.py:__init__,1,2.9e-06,2.9e-06
+v0-dict,<frozen importlib._bootstrap>:__enter__,16,2.04e-05,0.000371
+v0-dict,<frozen importlib._bootstrap>:parent,16,7.3e-06,1.16e-05
+v0-dict,<frozen importlib._bootstrap_external>:_relax_case,44,3.5600000000000005e-05,3.5600000000000005e-05
+v0-dict,<frozen os>:fsdecode,2,3e-06,4.3e-06
+v0-dict,<frozen importlib._bootstrap>:_verbose_message,233,4.1400000000000003e-05,4.1400000000000003e-05
+v0-dict,<frozen importlib._bootstrap_external>:exec_module,11,5.5700000000000005e-05,0.0300639
+v0-dict,__init__.py:_OrderedDictKeysView,1,1.1e-06,1.1e-06
+v0-dict,__init__.py:_OrderedDictItemsView,1,8.000000000000001e-07,8.000000000000001e-07
+v0-dict,__init__.py:_OrderedDictValuesView,1,1.5e-06,1.5e-06
+v0-dict,functools.py:wraps,8,4.800000000000001e-06,4.800000000000001e-06
+v0-dict,functools.py:cache,1,1.2000000000000002e-06,9.3e-06
+v0-dict,_weakrefset.py:_IterationGuard,1,1.0000000000000002e-06,1.0000000000000002e-06
+v0-dict,<frozen _collections_abc>:__subclasshook__,1,8.000000000000001e-07,8.000000000000001e-07
+v0-dict,<frozen runpy>:__init__,1,1.9e-06,1.9e-06
+v0-dict,<frozen runpy>:__init__,1,1.4000000000000001e-06,1.4000000000000001e-06
+v0-dict,types.py:__getattr__,3,1.1200000000000001e-05,1.1200000000000001e-05
+v0-dict,functools.py:partial,1,9.7e-06,1.65e-05
+v0-dict,typing.py:_deduplicate,3,5.4e-06,9e-06
+v0-dict,copyreg.py:pickle,4,1.0700000000000001e-05,1.22e-05
+v0-dict,typing.py:_SpecialGenericAlias,1,3.2000000000000003e-06,1.54e-05
+v0-dict,functools.py:partialmethod,1,5.2e-06,5.2e-06
+v0-dict,functools.py:decorating_function,9,1.5700000000000002e-05,6.400000000000001e-05
+v0-dict,__init__.py:_Link,1,7.000000000000001e-07,7.000000000000001e-07
+v0-dict,<frozen runpy>:__exit__,1,2.1000000000000002e-06,2.1000000000000002e-06
+v0-dict,keyword.py:<module>,1,6.1e-06,6.1e-06
+v0-dict,warnings.py:deprecated,1,2.8000000000000003e-06,2.8000000000000003e-06
+v0-dict,weakref.py:WeakMethod,1,2.3e-06,2.3e-06
+v0-dict,typing.py:_type_convert,13,4.7e-06,8.5e-06
+v0-dict,weakref.py:popitem,2,2.9e-06,4.000000000000001e-06
+v0-dict,typing.py:_SpecialForm,1,4.9000000000000005e-06,4.35e-05
+v0-dict,typing.py:_BaseGenericAlias,1,3.1000000000000004e-06,3.1000000000000004e-06
+v0-dict,typing.py:_AnnotatedAlias,1,5.1e-06,5.1e-06
+v0-dict,__init__.py:<genexpr>,9,2.1000000000000002e-06,2.1000000000000002e-06
+v0-dict,operator.py:attrgetter,1,1.0000000000000002e-06,1.0000000000000002e-06
+v0-dict,operator.py:itemgetter,1,1.0000000000000002e-06,1.0000000000000002e-06
+v0-dict,typing.py:_type_check,10,2.29e-05,3.5300000000000004e-05
+v0-dict,functools.py:register,2,7.2000000000000005e-06,0.0075703
+v0-dict,functools.py:<module>,1,3.2200000000000003e-05,0.00036300000000000004
+v0-dict,__init__.py:OrderedDict,1,3.3e-05,4.18e-05
+v0-dict,__init__.py:<module>,1,5.78e-05,0.007400200000000001
+v0-dict,operator.py:<module>,1,4.2000000000000004e-05,0.0001941
+v0-dict,__init__.py:UserString,1,1.7100000000000002e-05,1.7100000000000002e-05
+v0-dict,<frozen runpy>:_get_code_from_file,1,1.6800000000000002e-05,0.0005870000000000001
+v0-dict,typing.py:__mro_entries__,5,8.400000000000001e-06,1e-05
+v0-dict,typing.py:__new__,9,2.7600000000000003e-05,0.00041650000000000004
+v0-dict,__init__.py:namedtuple,2,9.860000000000001e-05,0.0002461
+v0-dict,pkgutil.py:<module>,1,5.0100000000000005e-05,0.028770300000000002
+v0-dict,typing.py:_generic_init_subclass,12,4.18e-05,9.470000000000001e-05
+v0-dict,typing.py:_check_generic_specialization,2,1.9e-06,2.3e-06
+v0-dict,functools.py:singledispatch,1,1.3100000000000002e-05,0.005237
+v0-dict,warnings.py:<module>,1,1.6100000000000002e-05,6.230000000000001e-05
+v0-dict,typing.py:_collect_type_parameters,15,2.6900000000000003e-05,7.87e-05
+v0-dict,typing.py:__getitem__,1,4.6e-06,2.51e-05
+v0-dict,typing.py:_generic_class_getitem,3,2.54e-05,8.59e-05
+v0-dict,typing.py:__init_subclass__,8,3.9500000000000005e-05,0.00022520000000000003
+v0-dict,typing.py:runtime_checkable,7,1.3300000000000001e-05,1.8500000000000002e-05
+v0-dict,main.py:main,1,7.165362300000001,10.511681600000001
+v0-dict,typing.py:IO,1,1.7500000000000002e-05,4.9800000000000004e-05
+v0-dict,typing.py:<module>,1,0.0002156,0.0049564000000000006
+v0-dict,<frozen runpy>:_run_module_code,1,2.01e-05,10.5117499
+v0-dict,<string>:<module>,1,3.0000000000000004e-07,3.0000000000000004e-07
+v0-dict,reprlib.py:<module>,1,7.2000000000000005e-06,2.6000000000000002e-05
+v0-dict,typing.py:__setattr__,323,0.0001978,0.0003348
+v0-dict,warnings.py:_processoptions,1,4.0000000000000003e-07,4.0000000000000003e-07
+v0-dict,functools.py:_is_valid_dispatch_type,2,1.5e-06,1.8000000000000001e-06
+v0-dict,typing.py:_GenericAlias,1,5.500000000000001e-06,1.79e-05
+v0-dict,reprlib.py:recursive_repr,3,1.7e-06,1.7e-06
+v0-dict,warnings.py:_OptionError,1,5.000000000000001e-07,5.000000000000001e-07
+v0-dict,weakref.py:_Info,1,4.0000000000000003e-07,4.0000000000000003e-07
+v0-dict,typing.py:__ror__,1,8.000000000000001e-07,5.8e-05
+v0-dict,operator.py:methodcaller,1,8.000000000000001e-07,8.000000000000001e-07
+v0-dict,weakref.py:KeyedRef,1,1.4000000000000001e-06,1.4000000000000001e-06
+v0-dict,functools.py:_HashedSeq,1,1.1e-06,1.1e-06
+v0-dict,warnings.py:WarningMessage,1,9.000000000000001e-07,9.000000000000001e-07
+v0-dict,typing.py:_tp_cache,8,6.8e-06,0.0001026
+v0-dict,typing.py:_AnyMeta,1,1.4000000000000001e-06,1.4000000000000001e-06
+v0-dict,typing.py:Any,1,8.000000000000001e-07,8.000000000000001e-07
+v0-dict,typing.py:<genexpr>,6,2.9e-06,4.5e-06
+v0-dict,typing.py:<genexpr>,2,1.0000000000000002e-06,1.8000000000000001e-06
+v0-dict,typing.py:__init__,46,3.68e-05,0.00023390000000000002
+v0-dict,typing.py:__init__,1,1.1e-06,1.39e-05
+v0-dict,typing.py:_CallableGenericAlias,1,1.1e-06,1.1e-06
+v0-dict,typing.py:_CallableType,1,1.9e-06,1.55e-05
+v0-dict,weakref.py:WeakValueDictionary,1,7.3e-06,7.3e-06
+v0-dict,weakref.py:WeakKeyDictionary,1,6.5000000000000004e-06,6.5000000000000004e-06
+v0-dict,functools.py:_is_union_type,2,9.100000000000001e-06,0.0075519
+v0-dict,functools.py:singledispatchmethod,1,2.9e-06,2.9e-06
+v0-dict,functools.py:cached_property,1,3.8e-06,3.8e-06
+v0-dict,warnings.py:catch_warnings,1,1.5e-06,1.5e-06
+v0-dict,copyreg.py:constructor,1,5.000000000000001e-07,6.000000000000001e-07
+v0-dict,typing.py:<genexpr>,9,3.7e-06,2.46e-05
+v0-dict,typing.py:Optional,1,5.7000000000000005e-06,3.72e-05
+v0-dict,typing.py:<genexpr>,24,4.3e-06,4.3e-06
+v0-dict,typing.py:__hash__,2,2.7e-06,3.3e-06
+v0-dict,typing.py:<genexpr>,2,1.4000000000000001e-06,5.4e-06
+v0-dict,typing.py:_DeprecatedGenericAlias,1,1.4000000000000001e-06,1.4000000000000001e-06
+v0-dict,typing.py:__eq__,15,4.7e-06,6.8e-06
+v0-dict,weakref.py:<module>,1,1.83e-05,0.0026588000000000002
+v0-dict,typing.py:__getattr__,2,4.4e-06,4.4e-06
+v0-dict,typing.py:get_origin,2,2.4000000000000003e-06,3.5000000000000004e-06
+v0-dict,typing.py:_Sentinel,1,3.1000000000000004e-06,3.1000000000000004e-06
+v0-dict,typing.py:__init_subclass__,15,2.4000000000000003e-06,2.4000000000000003e-06
+v0-dict,typing.py:_Final,1,1.1e-06,1.1e-06
+v0-dict,typing.py:_NotIterable,1,8.000000000000001e-07,8.000000000000001e-07
+v0-dict,typing.py:__repr__,1,8.000000000000001e-07,8.000000000000001e-07
+v0-dict,typing.py:__getitem__,4,4.3e-06,0.00013330000000000001
+v0-dict,typing.py:_TypedCacheSpecialForm,1,7.000000000000001e-07,7.000000000000001e-07
+v0-dict,typing.py:_TupleType,1,1.0000000000000002e-06,1.2400000000000002e-05
+v0-dict,typing.py:_LiteralGenericAlias,1,7.000000000000001e-07,7.000000000000001e-07
+v0-dict,typing.py:_ConcatenateGenericAlias,1,1.0000000000000002e-06,1.0000000000000002e-06
+v0-dict,typing.py:NamedTupleMeta,1,8.000000000000001e-07,8.000000000000001e-07
+v0-dict,typing.py:<generic parameters of reveal_type>,1,1.1e-06,1.1e-06
+v0-dict,typing.py:<generic parameters of __call__>,1,5.000000000000001e-07,5.000000000000001e-07
+v0-dict,typing.py:<generic parameters of override>,1,3.4e-06,3.4e-06
+v0-dict,_weakrefset.py:<module>,1,1.69e-05,6.440000000000001e-05
+v0-dict,typing.py:inner,10,2.0600000000000003e-05,0.0002876
+v0-dict,typing.py:__init__,18,7.6e-06,7.6e-06
+v0-dict,typing.py:ForwardRef,1,3.5000000000000004e-06,3.5000000000000004e-06
+v0-dict,typing.py:_is_unpacked_typevartuple,7,4.1000000000000006e-06,1.81e-05
+v0-dict,typing.py:_is_typevar_like,1,7.000000000000001e-07,8.000000000000001e-07
+v0-dict,typing.py:_is_dunder,335,8.740000000000001e-05,0.00014460000000000002
+v0-dict,typing.py:copy_with,1,2.0000000000000003e-06,1.4900000000000001e-05
+v0-dict,typing.py:copy_with,1,2.1000000000000002e-06,1.6800000000000002e-05
+v0-dict,typing.py:_UnionGenericAlias,1,2.1000000000000002e-06,2.1000000000000002e-06
+v0-dict,typing.py:_UnpackGenericAlias,1,2.5e-06,2.5e-06
+v0-dict,typing.py:BinaryIO,1,3.9e-06,4.9800000000000004e-05
+v0-dict,typing.py:__getattr__,12,1.5300000000000003e-05,2.3400000000000003e-05
+v0-dict,typing.py:__init__,36,7.08e-05,0.00034020000000000003
+v0-dict,typing.py:__getitem_inner__,1,2.1000000000000002e-06,2.11e-05
+v0-dict,typing.py:TextIO,1,7.100000000000001e-06,4.9000000000000005e-05
+v0-dict,typing.py:_TypingEllipsis,1,5.000000000000001e-07,5.000000000000001e-07
+v0-dict,typing.py:_ProtocolMeta,1,3e-06,3e-06
+v0-dict,typing.py:SupportsAbs,1,1.7e-06,1.9e-06
+v0-dict,typing.py:<generic parameters of SupportsAbs>,1,4.800000000000001e-06,0.0001194
+v0-dict,typing.py:SupportsRound,1,1.7e-06,2.0000000000000003e-06
+v0-dict,typing.py:<generic parameters of SupportsRound>,1,3.4e-06,9.87e-05
+v0-dict,typing.py:NewType,1,2.5e-06,2.5e-06
+v0-dict,copyreg.py:<module>,1,2.2400000000000002e-05,3.34e-05
+v0-dict,typing.py:<genexpr>,16,5.8e-06,5.8e-06
+v0-dict,typing.py:Protocol,1,1.4000000000000001e-06,1.4000000000000001e-06
+v0-dict,main.py:<module>,1,2.65e-05,10.5117081
+v0-dict,typing.py:SupportsInt,1,2.8000000000000003e-06,3.2000000000000003e-06
+v0-dict,typing.py:SupportsFloat,1,1.7e-06,2.0000000000000003e-06
+v0-dict,typing.py:SupportsComplex,1,1.5e-06,1.8000000000000001e-06
+v0-dict,typing.py:SupportsBytes,1,1.5e-06,1.7e-06
+v0-dict,typing.py:SupportsIndex,1,1.3e-06,1.7e-06
+v0-dict,typing.py:_TypedDictMeta,1,2.4000000000000003e-06,2.4000000000000003e-06
+v0-dict,typing.py:_IdentityCallable,1,1.7e-06,2.2e-06
+v0-dict,typing.py:__init__,9,1.4900000000000001e-05,7.400000000000001e-05
+v0-dict,<built-in method __new__ of type object at 0x00007FFAE62E48B0>,54,0.00031350000000000003,0.0005665000000000001
+v0-dict,<built-in method _abc._abc_init>,18,9.730000000000001e-05,9.730000000000001e-05
+v0-dict,<built-in method _abc._abc_register>,2,3.7e-06,2.26e-05
+v0-dict,<built-in method _abc._abc_subclasscheck>,2,1.5100000000000001e-05,1.69e-05
+v0-dict,<built-in method _weakref._remove_dead_weakref>,34,9.2e-06,9.2e-06
+v0-dict,<built-in method nt.stat>,72,0.012202500000000002,0.012202500000000002
+v0-dict,<built-in method nt.listdir>,1,0.0001015,0.0001015
+v0-dict,<built-in method nt._getfullpathname>,1,2.1000000000000002e-06,2.1000000000000002e-06
+v0-dict,<built-in method nt._path_splitroot>,12,1.67e-05,1.67e-05
+v0-dict,<built-in method nt._path_normpath>,1,8.000000000000001e-07,8.000000000000001e-07
+v0-dict,<built-in method nt.fspath>,35,7.7e-06,7.7e-06
+v0-dict,<method '__exit__' of '_thread.RLock' objects>,68,1.52e-05,1.52e-05
+v0-dict,<built-in method _thread.allocate_lock>,16,5.7000000000000005e-06,5.7000000000000005e-06
+v0-dict,<built-in method _thread.get_ident>,68,1.2100000000000001e-05,1.2100000000000001e-05
+v0-dict,<method 'read' of '_io.BufferedReader' objects>,14,0.0006363,0.0006363
+v0-dict,<method 'seek' of '_io.BufferedReader' objects>,3,6.900000000000001e-06,6.900000000000001e-06
+v0-dict,<method 'tell' of '_io.BufferedReader' objects>,2,2.8000000000000003e-06,2.8000000000000003e-06
+v0-dict,<method '__exit__' of '_io._IOBase' objects>,14,0.00034750000000000004,0.00034750000000000004
+v0-dict,<built-in method _io.open>,1,9.99e-05,9.99e-05
+v0-dict,<built-in method _io.open_code>,14,0.008811600000000001,0.008811600000000001
+v0-dict,<method 'decode' of 'bytes' objects>,411,6.0400000000000004e-05,6.0400000000000004e-05
+v0-dict,<method 'rfind' of 'bytes' objects>,2,1.7e-06,1.7e-06
+v0-dict,<method 'split' of 'bytes' objects>,10000000,1.6880577,1.6880577
+v0-dict,<method 'setter' of 'property' objects>,1,6.000000000000001e-07,6.000000000000001e-07
+v0-dict,<method 'get' of 'mappingproxy' objects>,8,2.7e-06,2.7e-06
+v0-dict,<method 'get' of 'dict' objects>,10000056,1.6571969000000002,1.6571969000000002
+v0-dict,<method 'pop' of 'dict' objects>,16,6.8e-06,6.8e-06
+v0-dict,<method 'popitem' of 'dict' objects>,2,1.1e-06,1.1e-06
+v0-dict,<method 'items' of 'dict' objects>,1,7.000000000000001e-07,7.000000000000001e-07
+v0-dict,<method 'update' of 'dict' objects>,19,7.7e-06,7.7e-06
+v0-dict,<built-in method fromkeys>,3,2.7e-06,3.6000000000000003e-06
+v0-dict,<method 'copy' of 'dict' objects>,1,8.000000000000001e-07,8.000000000000001e-07
+v0-dict,<method 'append' of 'list' objects>,336,6.890000000000001e-05,6.890000000000001e-05
+v0-dict,<method 'extend' of 'list' objects>,3,6.300000000000001e-06,8.3e-06
+v0-dict,<method 'pop' of 'list' objects>,34,8.6e-06,8.6e-06
+v0-dict,<method 'remove' of 'list' objects>,34,9.600000000000001e-06,9.600000000000001e-06
+v0-dict,<built-in method from_bytes>,33,9.3e-06,9.3e-06
+v0-dict,<method '__contains__' of 'frozenset' objects>,9,3e-06,3e-06
+v0-dict,<method 'add' of 'set' objects>,16,3.9e-06,3.9e-06
+v0-dict,<method 'index' of 'tuple' objects>,1,2.0000000000000002e-07,2.0000000000000002e-07
+v0-dict,<method '__init_subclass__' of 'object' objects>,8,1.8500000000000002e-05,0.0001739
+v0-dict,<method '__typing_prepare_subst__' of 'typing.TypeVar' objects>,2,1.6000000000000001e-06,1.6000000000000001e-06
+v0-dict,<method 'has_default' of 'typing.TypeVar' objects>,3,7.000000000000001e-07,7.000000000000001e-07
+v0-dict,<method 'replace' of 'str' objects>,15,8.900000000000001e-06,8.900000000000001e-06
+v0-dict,<method 'split' of 'str' objects>,1,8.000000000000001e-07,8.000000000000001e-07
+v0-dict,<method 'join' of 'str' objects>,247,6.450000000000001e-05,6.66e-05
+v0-dict,<method 'partition' of 'str' objects>,1,4.0000000000000003e-07,4.0000000000000003e-07
+v0-dict,<method 'lower' of 'str' objects>,2,6.000000000000001e-07,6.000000000000001e-07
+v0-dict,<method 'rfind' of 'str' objects>,44,1.01e-05,1.01e-05
+v0-dict,<method 'rstrip' of 'str' objects>,685,0.0001045,0.0001045
+v0-dict,<method 'rpartition' of 'str' objects>,98,2.97e-05,2.97e-05
+v0-dict,<method 'startswith' of 'str' objects>,929,0.0001353,0.0001353
+v0-dict,<method 'endswith' of 'str' objects>,900,0.0001242,0.0001242
+v0-dict,<method 'isidentifier' of 'str' objects>,9,2.4000000000000003e-06,2.4000000000000003e-06
+v0-dict,<built-in method builtins.__build_class__>,68,0.0007041,0.002072
+v0-dict,<built-in method builtins.all>,1,1.8000000000000001e-06,3.6000000000000003e-06
+v0-dict,<built-in method builtins.any>,8,3.3e-06,5.2e-06
+v0-dict,<built-in method builtins.callable>,13,1.8000000000000001e-06,1.8000000000000001e-06
+v0-dict,<built-in method builtins.compile>,1,0.00031570000000000003,0.00031570000000000003
+v0-dict,<built-in method builtins.eval>,2,0.00012330000000000002,0.000124
+v0-dict,<built-in method builtins.exec>,12,6.53e-05,10.5404885
+v0-dict,<built-in method builtins.getattr>,304,6.99e-05,7.87e-05
+v0-dict,<built-in method builtins.hasattr>,53,2.5e-05,3.96e-05
+v0-dict,<built-in method builtins.hash>,2,6.000000000000001e-07,6.000000000000001e-07
+v0-dict,<built-in method builtins.isinstance>,230,4.33e-05,4.33e-05
+v0-dict,<built-in method builtins.issubclass>,15,2.1000000000000002e-06,2.1000000000000002e-06
+v0-dict,<built-in method builtins.len>,598,8.900000000000001e-05,8.900000000000001e-05
+v0-dict,<built-in method builtins.max>,23,2.33e-05,5.520000000000001e-05
+v0-dict,<built-in method builtins.print>,411,0.0005877,0.0005877
+v0-dict,<built-in method builtins.round>,411,0.00019390000000000002,0.00019390000000000002
+v0-dict,<built-in method builtins.setattr>,109,1.58e-05,1.58e-05
+v0-dict,<built-in method builtins.sorted>,1,0.00010680000000000001,0.00010680000000000001
+v0-dict,<built-in method _imp.acquire_lock>,88,1.32e-05,1.32e-05
+v0-dict,<built-in method _imp.release_lock>,88,1.23e-05,1.23e-05
+v0-dict,<built-in method _imp.find_frozen>,11,8.5e-06,8.5e-06
+v0-dict,<built-in method _imp.create_builtin>,5,8.230000000000001e-05,8.230000000000001e-05
+v0-dict,<built-in method _imp.is_builtin>,16,2.68e-05,2.68e-05
+v0-dict,<built-in method _imp.exec_builtin>,5,0.00019600000000000002,0.00019600000000000002
+v0-dict,<built-in method _imp._fix_co_filename>,11,4.7e-06,4.7e-06
+v0-dict,<built-in method marshal.loads>,11,0.0020885,0.0020885
+v0-dict,<built-in method sys._getframemodulename>,2,2.7e-06,2.7e-06
+v0-dict,<built-in method sys.intern>,9,2.7e-06,2.7e-06
+v0-dict,<method 'disable' of '_lsprof.Profiler' objects>,1,1.2e-05,1.2e-05
+v1-class,<frozen importlib._bootstrap>:_find_spec,18,0.0001336,0.0138054
+v1-class,<frozen importlib._bootstrap>:_get_module_lock,36,9.48e-05,0.00013690000000000002
+v1-class,<frozen importlib._bootstrap>:acquire,36,0.00014790000000000002,0.0004556
+v1-class,<frozen importlib._bootstrap>:release,36,7.53e-05,0.00011410000000000001
+v1-class,<frozen importlib._bootstrap>:_init_module_attrs,18,6.720000000000001e-05,0.00041450000000000005
+v1-class,<frozen importlib._bootstrap>:spec_from_loader,5,2.01e-05,4.53e-05
+v1-class,<frozen importlib._bootstrap>:_load_unlocked,18,8.170000000000001e-05,0.0334923
+v1-class,<frozen importlib._bootstrap>:_find_and_load_unlocked,18,4.6500000000000005e-05,0.0351725
+v1-class,<frozen importlib._bootstrap>:_handle_fromlist,3,5.1e-06,7.100000000000001e-06
+v1-class,<frozen importlib._bootstrap_external>:_classify_pyc,12,3.08e-05,5.6500000000000005e-05
+v1-class,<frozen importlib._bootstrap>:_find_and_load,18,0.00012100000000000001,0.0352654
+v1-class,<frozen importlib._bootstrap_external>:_path_join,246,0.0013705000000000002,0.0018703
+v1-class,<frozen importlib._bootstrap_external>:cache_from_source,26,8.7e-05,0.00044760000000000004
+v1-class,<frozen importlib._bootstrap_external>:get_data,14,6.35e-05,0.010041300000000001
+v1-class,<frozen importlib._bootstrap_external>:spec_from_file_location,13,5.44e-05,0.0001321
+v1-class,<frozen importlib._bootstrap_external>:_get_spec,13,9.66e-05,0.013483400000000001
+v1-class,<frozen importlib._bootstrap_external>:get_code,13,0.0001459,0.0158765
+v1-class,<frozen zipimport>:__init__,2,2.39e-05,0.0006140000000000001
+v1-class,<frozen importlib._bootstrap_external>:find_spec,49,0.00041150000000000003,0.0131123
+v1-class,<frozen importlib._bootstrap_external>:_fill_cache,1,1.18e-05,0.000109
+v1-class,<frozen ntpath>:abspath,1,2.5e-06,5.1e-06
+v1-class,<frozen zipimport>:_read_directory,1,0.00019150000000000002,0.0003503
+v1-class,<frozen importlib._bootstrap>:is_package,5,1.4000000000000001e-06,1.4000000000000001e-06
+v1-class,<frozen importlib._bootstrap_external>:create_module,13,1.7e-06,1.7e-06
+v1-class,<frozen importlib._bootstrap>:_call_with_frames_removed,37,2.9800000000000003e-05,0.0317826
+v1-class,<frozen abc>:abstractmethod,35,8.900000000000001e-06,8.900000000000001e-06
+v1-class,<frozen abc>:register,2,3.8e-06,2.5e-05
+v1-class,<frozen abc>:__subclasscheck__,2,2.2e-06,1.7500000000000002e-05
+v1-class,__init__.py:Counter,1,1.4400000000000001e-05,1.4400000000000001e-05
+v1-class,_weakrefset.py:WeakSet,1,1.23e-05,1.23e-05
+v1-class,<frozen importlib._bootstrap>:cb,18,2.25e-05,3.4e-05
+v1-class,<frozen importlib._bootstrap>:find_spec,13,9.5e-06,2.78e-05
+v1-class,<frozen importlib._bootstrap>:__init__,36,3.32e-05,3.32e-05
+v1-class,<frozen importlib._bootstrap>:_new_module,13,1.55e-05,1.55e-05
+v1-class,<frozen importlib._bootstrap_external>:_path_stat,81,5.31e-05,0.0135277
+v1-class,<frozen importlib._bootstrap>:__exit__,18,1.2600000000000001e-05,8.87e-05
+v1-class,<frozen importlib._bootstrap>:exec_module,5,4.7e-06,0.00019730000000000003
+v1-class,<frozen importlib._bootstrap>:__enter__,44,1.3300000000000001e-05,1.8900000000000002e-05
+v1-class,<frozen importlib._bootstrap>:__exit__,44,1.6100000000000002e-05,2.4e-05
+v1-class,<frozen importlib._bootstrap_external>:source_to_code,1,2.3e-06,0.0005519
+v1-class,<frozen importlib._bootstrap_external>:<genexpr>,8,1.2000000000000002e-06,1.2000000000000002e-06
+v1-class,<frozen importlib._bootstrap>:_lock_unlock_module,18,1.8e-05,0.0002432
+v1-class,<frozen importlib._bootstrap>:__init__,18,7.3e-06,7.3e-06
+v1-class,__init__.py:UserDict,1,5.3e-06,5.3e-06
+v1-class,<frozen importlib._bootstrap>:cached,26,1.48e-05,0.0003035
+v1-class,<frozen importlib._bootstrap_external>:_get_cached,13,2.4e-05,0.0002887
+v1-class,<frozen importlib._bootstrap_external>:_validate_timestamp_pyc,12,1.6400000000000002e-05,3.69e-05
+v1-class,<frozen importlib._bootstrap_external>:_compile_bytecode,12,3.8700000000000006e-05,0.0023426000000000002
+v1-class,<frozen runpy>:__enter__,1,1.7e-06,2.0000000000000003e-06
+v1-class,__init__.py:ChainMap,1,1.2400000000000002e-05,1.9600000000000002e-05
+v1-class,__init__.py:UserList,1,6.900000000000001e-06,6.900000000000001e-06
+v1-class,functools.py:update_wrapper,18,5.5e-05,0.00010360000000000001
+v1-class,typing.py:decorator,8,3.65e-05,0.00015580000000000002
+v1-class,typing.py:__getitem__,1,2.6e-06,2.89e-05
+v1-class,<frozen importlib._bootstrap_external>:_check_name_wrapper,13,2.22e-05,2.4100000000000003e-05
+v1-class,<frozen importlib._bootstrap>:__exit__,36,1.27e-05,2.26e-05
+v1-class,<frozen importlib._bootstrap>:_requires_builtin_wrapper,5,1.7500000000000002e-05,1.8900000000000002e-05
+v1-class,<frozen importlib._bootstrap_external>:_unpack_uint32,36,2.9500000000000002e-05,4.21e-05
+v1-class,<frozen importlib._bootstrap_external>:_path_isdir,2,2.8000000000000003e-06,0.0001494
+v1-class,<frozen importlib._bootstrap_external>:path_stats,13,1.32e-05,0.0024875
+v1-class,<frozen importlib._bootstrap_external>:path_hook_for_FileFinder,2,7.9e-06,0.00017810000000000002
+v1-class,<frozen _collections_abc>:clear,2,3e-06,7.100000000000001e-06
+v1-class,<frozen importlib._bootstrap_external>:_path_importer_cache,61,3.15e-05,0.0002628
+v1-class,typing.py:__init__,10,3.77e-05,0.0001676
+v1-class,<frozen importlib._bootstrap_external>:__init__,1,6.200000000000001e-06,2.08e-05
+v1-class,pkgutil.py:get_importer,1,1.1400000000000001e-05,0.000582
+v1-class,typing.py:Union,3,1.4900000000000001e-05,0.00011030000000000001
+v1-class,typing.py:_get_protocol_attrs,9,4.04e-05,5.5400000000000005e-05
+v1-class,<frozen importlib._bootstrap>:create_module,5,8.7e-06,9.790000000000001e-05
+v1-class,<frozen runpy>:__enter__,1,1.3e-06,1.3e-06
+v1-class,pkgutil.py:read_code,1,3.2000000000000003e-06,1.9e-05
+v1-class,reprlib.py:Repr,1,5.2e-06,5.2e-06
+v1-class,<frozen importlib._bootstrap>:module_from_spec,18,4.71e-05,0.0005816
+v1-class,reprlib.py:decorating_function,3,1.15e-05,1.81e-05
+v1-class,functools.py:lru_cache,9,7.2000000000000005e-06,9.600000000000001e-06
+v1-class,<frozen importlib._bootstrap>:__new__,36,4.21e-05,5.6500000000000005e-05
+v1-class,<frozen importlib._bootstrap_external>:<genexpr>,78,2.3800000000000003e-05,3.74e-05
+v1-class,<frozen abc>:__new__,18,2.4100000000000003e-05,0.0006054000000000001
+v1-class,<frozen _collections_abc>:__subclasshook__,1,7.000000000000001e-07,7.000000000000001e-07
+v1-class,<frozen importlib._bootstrap>:__init__,36,5.1e-06,5.1e-06
+v1-class,<frozen importlib._bootstrap>:__init__,18,3.9e-06,3.9e-06
+v1-class,<frozen importlib._bootstrap>:has_location,18,3e-06,3e-06
+v1-class,<frozen importlib._bootstrap_external>:_path_isfile,15,1.4700000000000002e-05,0.0032025
+v1-class,<frozen importlib._bootstrap_external>:__init__,13,3.6000000000000003e-06,3.6000000000000003e-06
+v1-class,<frozen importlib._bootstrap_external>:get_filename,13,1.9e-06,1.9e-06
+v1-class,<frozen importlib._bootstrap_external>:_get_spec,13,3.07e-05,0.0001664
+v1-class,<frozen importlib._bootstrap>:find_spec,18,2e-05,0.0001022
+v1-class,<frozen importlib._bootstrap_external>:_path_split,26,4.35e-05,0.00010850000000000001
+v1-class,<frozen importlib._bootstrap_external>:_path_is_mode_type,17,1.8500000000000002e-05,0.0033344000000000004
+v1-class,<frozen runpy>:__exit__,1,3.1000000000000004e-06,3.1000000000000004e-06
+v1-class,<frozen importlib._bootstrap>:remove,36,2.75e-05,3.74e-05
+v1-class,<frozen importlib._bootstrap>:setdefault,36,7.81e-05,0.0001678
+v1-class,<frozen importlib._bootstrap_external>:_path_isabs,14,3.2800000000000004e-05,6.81e-05
+v1-class,<frozen importlib._bootstrap_external>:_path_hooks,1,7.9e-06,0.0002313
+v1-class,<frozen importlib._bootstrap_external>:find_spec,13,1.55e-05,0.013498900000000001
+v1-class,<frozen runpy>:_run_code,1,3.1000000000000004e-06,13.518865300000002
+v1-class,weakref.py:finalize,1,1.2600000000000001e-05,2.4900000000000002e-05
+v1-class,typing.py:_remove_dups_flatten,3,8.000000000000001e-06,1.6800000000000002e-05
+v1-class,<frozen importlib._bootstrap>:__enter__,36,4.4200000000000004e-05,0.0002223
+v1-class,<frozen importlib._bootstrap>:__init__,18,2.2800000000000002e-05,3.1100000000000004e-05
+v1-class,<frozen importlib._bootstrap_external>:_path_abspath,14,1.0700000000000001e-05,7.88e-05
+v1-class,reprlib.py:__init__,1,4.2000000000000004e-06,4.2000000000000004e-06
+v1-class,weakref.py:__init__,1,2.6e-06,2.6e-06
+v1-class,<frozen importlib._bootstrap>:__enter__,18,2.64e-05,0.00043170000000000003
+v1-class,<frozen importlib._bootstrap>:parent,18,8.6e-06,1.41e-05
+v1-class,<frozen importlib._bootstrap_external>:_relax_case,49,4e-05,4e-05
+v1-class,<frozen os>:fsdecode,2,2.2e-06,3.4e-06
+v1-class,<frozen importlib._bootstrap>:_verbose_message,259,4.5400000000000006e-05,4.5400000000000006e-05
+v1-class,<frozen importlib._bootstrap_external>:exec_module,13,8.180000000000001e-05,0.033382600000000005
+v1-class,__init__.py:_OrderedDictKeysView,1,1.2000000000000002e-06,1.2000000000000002e-06
+v1-class,__init__.py:_OrderedDictItemsView,1,7.000000000000001e-07,7.000000000000001e-07
+v1-class,__init__.py:_OrderedDictValuesView,1,7.000000000000001e-07,7.000000000000001e-07
+v1-class,functools.py:wraps,8,5.500000000000001e-06,5.500000000000001e-06
+v1-class,functools.py:cache,1,1.4000000000000001e-06,1.15e-05
+v1-class,_weakrefset.py:_IterationGuard,1,1.1e-06,1.1e-06
+v1-class,<frozen _collections_abc>:__subclasshook__,1,4.0000000000000003e-07,4.0000000000000003e-07
+v1-class,<frozen runpy>:__init__,1,1.9e-06,1.9e-06
+v1-class,<frozen runpy>:__init__,1,1.3e-06,1.3e-06
+v1-class,types.py:__getattr__,3,9.600000000000001e-06,9.600000000000001e-06
+v1-class,functools.py:partial,1,9.100000000000001e-06,1.34e-05
+v1-class,typing.py:_deduplicate,3,3.7e-06,6.900000000000001e-06
+v1-class,copyreg.py:pickle,4,9.3e-06,1.08e-05
+v1-class,typing.py:_SpecialGenericAlias,1,4.000000000000001e-06,1.93e-05
+v1-class,functools.py:partialmethod,1,8.3e-06,8.3e-06
+v1-class,functools.py:decorating_function,9,1.79e-05,7.570000000000001e-05
+v1-class,__init__.py:_Link,1,7.000000000000001e-07,7.000000000000001e-07
+v1-class,<frozen runpy>:__exit__,1,2.9e-06,2.9e-06
+v1-class,keyword.py:<module>,1,7.000000000000001e-06,7.000000000000001e-06
+v1-class,warnings.py:deprecated,1,2.9e-06,2.9e-06
+v1-class,weakref.py:WeakMethod,1,2.7e-06,2.7e-06
+v1-class,typing.py:_type_convert,13,4.4e-06,8.1e-06
+v1-class,weakref.py:popitem,2,2.9e-06,4.1000000000000006e-06
+v1-class,typing.py:_SpecialForm,1,4.5e-06,4.18e-05
+v1-class,typing.py:_BaseGenericAlias,1,4.1000000000000006e-06,4.1000000000000006e-06
+v1-class,typing.py:_AnnotatedAlias,1,6.5000000000000004e-06,6.5000000000000004e-06
+v1-class,__init__.py:<genexpr>,9,2.8000000000000003e-06,2.8000000000000003e-06
+v1-class,operator.py:attrgetter,1,1.1e-06,1.1e-06
+v1-class,operator.py:itemgetter,1,9.000000000000001e-07,9.000000000000001e-07
+v1-class,__init__.py:OrderedDict,1,2.25e-05,3.0100000000000003e-05
+v1-class,<frozen runpy>:run_path,1,2.05e-05,13.551440300000001
+v1-class,__init__.py:<module>,1,3.9500000000000005e-05,0.007354
+v1-class,pkgutil.py:<module>,1,4.1e-05,0.028733900000000003
+v1-class,__init__.py:UserString,1,1.4400000000000001e-05,1.4400000000000001e-05
+v1-class,warnings.py:<module>,1,1.69e-05,7.25e-05
+v1-class,typing.py:__mro_entries__,5,6e-06,8.000000000000001e-06
+v1-class,<frozen runpy>:_get_code_from_file,1,1.4900000000000001e-05,0.0006411
+v1-class,typing.py:__new__,9,2.89e-05,0.00041190000000000004
+v1-class,<frozen runpy>:_run_module_code,1,1.87e-05,13.5188974
+v1-class,__init__.py:namedtuple,2,0.0001129,0.0002836
+v1-class,operator.py:<module>,1,3.3e-05,0.0001717
+v1-class,typing.py:_check_generic_specialization,2,1.5e-06,2.1000000000000002e-06
+v1-class,functools.py:singledispatch,1,1.34e-05,0.0052741
+v1-class,functools.py:register,2,7.7e-06,0.008047200000000001
+v1-class,typing.py:_collect_type_parameters,15,2.44e-05,7.32e-05
+v1-class,typing.py:__getitem__,1,4.1000000000000006e-06,2.4e-05
+v1-class,typing.py:_generic_class_getitem,3,3.1700000000000005e-05,8.89e-05
+v1-class,typing.py:__init_subclass__,8,3.9500000000000005e-05,0.00021600000000000002
+v1-class,typing.py:runtime_checkable,7,1.27e-05,1.77e-05
+v1-class,main.py:main,1,7.4746202,13.514852800000002
+v1-class,typing.py:IO,1,1.6100000000000002e-05,4.8700000000000005e-05
+v1-class,typing.py:<module>,1,0.00022050000000000002,0.0050742
+v1-class,typing.py:_generic_init_subclass,12,3.97e-05,8.94e-05
+v1-class,functools.py:<module>,1,3.3900000000000004e-05,0.00038070000000000004
+v1-class,typing.py:_type_check,10,2.18e-05,3.3600000000000004e-05
+v1-class,<string>:<module>,1,5.000000000000001e-07,5.000000000000001e-07
+v1-class,reprlib.py:<module>,1,1.16e-05,4.64e-05
+v1-class,typing.py:__setattr__,323,0.00020160000000000002,0.0003414
+v1-class,warnings.py:_processoptions,1,4.0000000000000003e-07,4.0000000000000003e-07
+v1-class,functools.py:_is_valid_dispatch_type,2,1.3e-06,1.5e-06
+v1-class,typing.py:_GenericAlias,1,6.1e-06,2.16e-05
+v1-class,stats.py:StationStats,1,9.5e-06,9.5e-06
+v1-class,reprlib.py:recursive_repr,3,1.0000000000000002e-06,1.0000000000000002e-06
+v1-class,warnings.py:_OptionError,1,7.000000000000001e-07,7.000000000000001e-07
+v1-class,weakref.py:_Info,1,5.000000000000001e-07,5.000000000000001e-07
+v1-class,typing.py:__ror__,1,7.000000000000001e-07,5.56e-05
+v1-class,operator.py:methodcaller,1,7.000000000000001e-07,7.000000000000001e-07
+v1-class,weakref.py:KeyedRef,1,1.1e-06,1.1e-06
+v1-class,functools.py:_HashedSeq,1,1.2000000000000002e-06,1.2000000000000002e-06
+v1-class,warnings.py:WarningMessage,1,9.000000000000001e-07,9.000000000000001e-07
+v1-class,typing.py:_tp_cache,8,1.0500000000000001e-05,0.0001212
+v1-class,typing.py:_AnyMeta,1,1.0000000000000002e-06,1.0000000000000002e-06
+v1-class,typing.py:Any,1,8.000000000000001e-07,8.000000000000001e-07
+v1-class,typing.py:<genexpr>,6,2.8000000000000003e-06,4.3e-06
+v1-class,typing.py:<genexpr>,2,1.1e-06,1.8000000000000001e-06
+v1-class,typing.py:__init__,46,3.66e-05,0.0002358
+v1-class,typing.py:__init__,1,1.0000000000000002e-06,1.46e-05
+v1-class,typing.py:_CallableGenericAlias,1,1.2000000000000002e-06,1.2000000000000002e-06
+v1-class,typing.py:_CallableType,1,1.8000000000000001e-06,2.2000000000000003e-05
+v1-class,weakref.py:WeakValueDictionary,1,7.8e-06,7.8e-06
+v1-class,weakref.py:WeakKeyDictionary,1,5.600000000000001e-06,5.600000000000001e-06
+v1-class,functools.py:_is_union_type,2,9.3e-06,0.008029600000000001
+v1-class,functools.py:singledispatchmethod,1,3.5000000000000004e-06,3.5000000000000004e-06
+v1-class,functools.py:cached_property,1,3.7e-06,3.7e-06
+v1-class,warnings.py:catch_warnings,1,1.8000000000000001e-06,1.8000000000000001e-06
+v1-class,copyreg.py:constructor,1,5.000000000000001e-07,6.000000000000001e-07
+v1-class,typing.py:<genexpr>,9,3.6000000000000003e-06,2.33e-05
+v1-class,typing.py:Optional,1,5.3e-06,3.66e-05
+v1-class,main.py:<module>,1,3.37e-05,13.518855100000001
+v1-class,typing.py:<genexpr>,24,4.1000000000000006e-06,4.1000000000000006e-06
+v1-class,typing.py:__hash__,2,2.4000000000000003e-06,3e-06
+v1-class,typing.py:<genexpr>,2,1.0000000000000002e-06,4.5e-06
+v1-class,typing.py:_DeprecatedGenericAlias,1,1.5e-06,1.5e-06
+v1-class,typing.py:__eq__,15,4.800000000000001e-06,7.2000000000000005e-06
+v1-class,weakref.py:<module>,1,1.83e-05,0.0023342000000000003
+v1-class,typing.py:__getattr__,2,3.3e-06,3.3e-06
+v1-class,typing.py:get_origin,2,3.5000000000000004e-06,4.800000000000001e-06
+v1-class,typing.py:_Sentinel,1,2.9e-06,2.9e-06
+v1-class,typing.py:__init_subclass__,15,3.4e-06,3.4e-06
+v1-class,typing.py:_Final,1,1.2000000000000002e-06,1.2000000000000002e-06
+v1-class,typing.py:_NotIterable,1,7.000000000000001e-07,7.000000000000001e-07
+v1-class,typing.py:__repr__,1,8.000000000000001e-07,8.000000000000001e-07
+v1-class,typing.py:__getitem__,4,4.1000000000000006e-06,0.00012440000000000002
+v1-class,typing.py:_TypedCacheSpecialForm,1,7.000000000000001e-07,7.000000000000001e-07
+v1-class,typing.py:_TupleType,1,1.3e-06,1.6100000000000002e-05
+v1-class,typing.py:_LiteralGenericAlias,1,1.0000000000000002e-06,1.0000000000000002e-06
+v1-class,typing.py:_ConcatenateGenericAlias,1,9.000000000000001e-07,9.000000000000001e-07
+v1-class,typing.py:NamedTupleMeta,1,8.000000000000001e-07,8.000000000000001e-07
+v1-class,typing.py:<generic parameters of reveal_type>,1,9.000000000000001e-07,9.000000000000001e-07
+v1-class,typing.py:<generic parameters of __call__>,1,5.000000000000001e-07,5.000000000000001e-07
+v1-class,typing.py:<generic parameters of override>,1,5.500000000000001e-06,5.500000000000001e-06
+v1-class,stats.py:min,411,2.83e-05,2.83e-05
+v1-class,stats.py:max,411,2.93e-05,2.93e-05
+v1-class,stats.py:<module>,1,5.4e-06,0.0024858000000000002
+v1-class,__future__.py:__init__,10,5.1e-06,5.1e-06
+v1-class,_weakrefset.py:<module>,1,1.52e-05,5.9900000000000006e-05
+v1-class,typing.py:inner,10,1.8500000000000002e-05,0.00028050000000000004
+v1-class,typing.py:__init__,18,6.8e-06,6.8e-06
+v1-class,typing.py:ForwardRef,1,2.9e-06,2.9e-06
+v1-class,typing.py:_is_unpacked_typevartuple,7,3.8e-06,1.7500000000000002e-05
+v1-class,typing.py:_is_typevar_like,1,5.000000000000001e-07,7.000000000000001e-07
+v1-class,typing.py:_is_dunder,335,8.970000000000001e-05,0.0001471
+v1-class,typing.py:copy_with,1,1.9e-06,1.5100000000000001e-05
+v1-class,typing.py:copy_with,1,2.2e-06,1.67e-05
+v1-class,typing.py:_UnionGenericAlias,1,2.4000000000000003e-06,2.4000000000000003e-06
+v1-class,typing.py:_UnpackGenericAlias,1,2.8000000000000003e-06,2.8000000000000003e-06
+v1-class,typing.py:BinaryIO,1,3.2000000000000003e-06,4.3100000000000004e-05
+v1-class,stats.py:__repr__,411,0.0004929,0.0008333
+v1-class,stats.py:update,10000000,2.7281338,2.7281338
+v1-class,typing.py:__getattr__,12,1.3800000000000002e-05,2.18e-05
+v1-class,typing.py:__init__,36,6.92e-05,0.0003466
+v1-class,typing.py:__getitem_inner__,1,4.3e-06,2.3500000000000002e-05
+v1-class,typing.py:TextIO,1,7.100000000000001e-06,4.6800000000000006e-05
+v1-class,typing.py:_TypingEllipsis,1,7.000000000000001e-07,7.000000000000001e-07
+v1-class,typing.py:_ProtocolMeta,1,5.1e-06,5.1e-06
+v1-class,typing.py:SupportsAbs,1,1.8000000000000001e-06,2.0000000000000003e-06
+v1-class,typing.py:<generic parameters of SupportsAbs>,1,4.5e-06,0.0001173
+v1-class,typing.py:SupportsRound,1,1.6000000000000001e-06,1.9e-06
+v1-class,typing.py:<generic parameters of SupportsRound>,1,2.9e-06,9.33e-05
+v1-class,typing.py:NewType,1,2.5e-06,2.5e-06
+v1-class,copyreg.py:<module>,1,1.91e-05,2.85e-05
+v1-class,typing.py:<genexpr>,16,5.600000000000001e-06,5.600000000000001e-06
+v1-class,typing.py:Protocol,1,1.5e-06,1.5e-06
+v1-class,typing.py:SupportsInt,1,2.7e-06,3e-06
+v1-class,typing.py:SupportsFloat,1,1.8000000000000001e-06,2.1000000000000002e-06
+v1-class,typing.py:SupportsComplex,1,1.3e-06,1.5e-06
+v1-class,typing.py:SupportsBytes,1,1.0000000000000002e-06,1.3e-06
+v1-class,typing.py:SupportsIndex,1,1.0000000000000002e-06,1.3e-06
+v1-class,typing.py:_TypedDictMeta,1,2.7e-06,2.7e-06
+v1-class,typing.py:_IdentityCallable,1,1.6000000000000001e-06,2.1000000000000002e-06
+v1-class,__future__.py:_Feature,1,1.4000000000000001e-06,1.4000000000000001e-06
+v1-class,typing.py:__init__,9,1.4900000000000001e-05,7.22e-05
+v1-class,stats.py:mean,411,9.790000000000001e-05,0.00028280000000000004
+v1-class,__future__.py:<module>,1,2.7000000000000002e-05,6.510000000000001e-05
+v1-class,stats.py:__init__,411,0.0001015,0.00019380000000000002
+v1-class,<built-in method __new__ of type object at 0x00007FFAE62E48B0>,56,0.000292,0.000535
+v1-class,<built-in method _abc._abc_init>,18,8.11e-05,8.11e-05
+v1-class,<built-in method _abc._abc_register>,2,3.7e-06,2.12e-05
+v1-class,<built-in method _abc._abc_subclasscheck>,2,1.4200000000000001e-05,1.5300000000000003e-05
+v1-class,<built-in method _weakref._remove_dead_weakref>,36,9.9e-06,9.9e-06
+v1-class,<built-in method nt.stat>,81,0.013474600000000002,0.013474600000000002
+v1-class,<built-in method nt.listdir>,1,9.410000000000001e-05,9.410000000000001e-05
+v1-class,<built-in method nt._getfullpathname>,1,1.8000000000000001e-06,1.8000000000000001e-06
+v1-class,<built-in method nt._path_splitroot>,14,1.81e-05,1.81e-05
+v1-class,<built-in method nt._path_normpath>,1,8.000000000000001e-07,8.000000000000001e-07
+v1-class,<built-in method nt.fspath>,41,9.100000000000001e-06,9.100000000000001e-06
+v1-class,<method '__exit__' of '_thread.RLock' objects>,72,1.7100000000000002e-05,1.7100000000000002e-05
+v1-class,<built-in method _thread.allocate_lock>,18,8.3e-06,8.3e-06
+v1-class,<built-in method _thread.get_ident>,72,1.3000000000000001e-05,1.3000000000000001e-05
+v1-class,<method 'read' of '_io.BufferedReader' objects>,16,0.000782,0.000782
+v1-class,<method 'seek' of '_io.BufferedReader' objects>,3,6.5000000000000004e-06,6.5000000000000004e-06
+v1-class,<method 'tell' of '_io.BufferedReader' objects>,2,2.7e-06,2.7e-06
+v1-class,<method '__exit__' of '_io._IOBase' objects>,16,0.0003421,0.0003421
+v1-class,<built-in method _io.open>,1,0.00012020000000000001,0.00012020000000000001
+v1-class,<built-in method _io.open_code>,17,0.0092662,0.0092662
+v1-class,<method 'decode' of 'bytes' objects>,411,6.720000000000001e-05,6.720000000000001e-05
+v1-class,<method 'rfind' of 'bytes' objects>,2,1.6000000000000001e-06,1.6000000000000001e-06
+v1-class,<method 'split' of 'bytes' objects>,10000000,1.6643032000000002,1.6643032000000002
+v1-class,<method 'setter' of 'property' objects>,1,7.000000000000001e-07,7.000000000000001e-07
+v1-class,<method 'get' of 'mappingproxy' objects>,8,2.5e-06,2.5e-06
+v1-class,<method 'get' of 'dict' objects>,10000062,1.6460032,1.6460032
+v1-class,<method 'pop' of 'dict' objects>,18,8.6e-06,8.6e-06
+v1-class,<method 'popitem' of 'dict' objects>,2,1.2000000000000002e-06,1.2000000000000002e-06
+v1-class,<method 'update' of 'dict' objects>,19,6.900000000000001e-06,6.900000000000001e-06
+v1-class,<built-in method fromkeys>,3,2.4000000000000003e-06,3.2000000000000003e-06
+v1-class,<method 'copy' of 'dict' objects>,1,9.000000000000001e-07,9.000000000000001e-07
+v1-class,<method 'append' of 'list' objects>,369,7.48e-05,7.48e-05
+v1-class,<method 'extend' of 'list' objects>,3,3.5000000000000004e-06,4.7e-06
+v1-class,<method 'pop' of 'list' objects>,36,9.3e-06,9.3e-06
+v1-class,<method 'remove' of 'list' objects>,36,9.9e-06,9.9e-06
+v1-class,<built-in method from_bytes>,36,9.4e-06,9.4e-06
+v1-class,<method '__contains__' of 'frozenset' objects>,9,3.9e-06,3.9e-06
+v1-class,<method 'add' of 'set' objects>,17,4.2000000000000004e-06,4.2000000000000004e-06
+v1-class,<method 'index' of 'tuple' objects>,1,4.0000000000000003e-07,4.0000000000000003e-07
+v1-class,<method '__init_subclass__' of 'object' objects>,8,1.62e-05,0.0001652
+v1-class,<method '__typing_prepare_subst__' of 'typing.TypeVar' objects>,2,1.5e-06,1.5e-06
+v1-class,<method 'has_default' of 'typing.TypeVar' objects>,3,8.000000000000001e-07,8.000000000000001e-07
+v1-class,<method 'replace' of 'str' objects>,17,9.5e-06,9.5e-06
+v1-class,<method 'split' of 'str' objects>,1,1.2000000000000002e-06,1.2000000000000002e-06
+v1-class,<method 'join' of 'str' objects>,276,7.230000000000001e-05,7.510000000000001e-05
+v1-class,<method 'partition' of 'str' objects>,2,6.000000000000001e-07,6.000000000000001e-07
+v1-class,<method 'lower' of 'str' objects>,4,8.000000000000001e-07,8.000000000000001e-07
+v1-class,<method 'rfind' of 'str' objects>,52,1.36e-05,1.36e-05
+v1-class,<method 'rstrip' of 'str' objects>,764,0.0001162,0.0001162
+v1-class,<method 'rpartition' of 'str' objects>,111,3.23e-05,3.23e-05
+v1-class,<method 'startswith' of 'str' objects>,985,0.0001482,0.0001482
+v1-class,<method 'endswith' of 'str' objects>,987,0.00013470000000000002,0.00013470000000000002
+v1-class,<method 'isidentifier' of 'str' objects>,9,2.8000000000000003e-06,2.8000000000000003e-06
+v1-class,<built-in method builtins.__build_class__>,70,0.0007824,0.0020919000000000003
+v1-class,<built-in method builtins.all>,1,1.2000000000000002e-06,3e-06
+v1-class,<built-in method builtins.any>,8,3.2000000000000003e-06,5e-06
+v1-class,<built-in method builtins.callable>,13,2.4000000000000003e-06,2.4000000000000003e-06
+v1-class,<built-in method builtins.compile>,2,0.0009367000000000001,0.0009367000000000001
+v1-class,<built-in method builtins.eval>,2,0.000142,0.0001431
+v1-class,<built-in method builtins.exec>,14,9.17e-05,13.5475978
+v1-class,<built-in method builtins.getattr>,316,7.390000000000001e-05,8.25e-05
+v1-class,<built-in method builtins.hasattr>,57,2.7400000000000002e-05,4.0600000000000004e-05
+v1-class,<built-in method builtins.hash>,2,6.000000000000001e-07,6.000000000000001e-07
+v1-class,<built-in method builtins.isinstance>,240,4.8e-05,4.8e-05
+v1-class,<built-in method builtins.issubclass>,15,2.0000000000000003e-06,2.0000000000000003e-06
+v1-class,<built-in method builtins.len>,660,9.42e-05,9.42e-05
+v1-class,<built-in method builtins.max>,27,2.79e-05,6.53e-05
+v1-class,<built-in method builtins.print>,411,0.0005972,0.0005972
+v1-class,<built-in method builtins.round>,411,0.00018490000000000002,0.00018490000000000002
+v1-class,<built-in method builtins.setattr>,109,1.9200000000000003e-05,1.9200000000000003e-05
+v1-class,<built-in method builtins.sorted>,1,4.94e-05,4.94e-05
+v1-class,<built-in method _imp.acquire_lock>,98,1.5e-05,1.5e-05
+v1-class,<built-in method _imp.release_lock>,98,1.58e-05,1.58e-05
+v1-class,<built-in method _imp.find_frozen>,13,1.15e-05,1.15e-05
+v1-class,<built-in method _imp.create_builtin>,5,8.37e-05,8.37e-05
+v1-class,<built-in method _imp.is_builtin>,18,3.69e-05,3.69e-05
+v1-class,<built-in method _imp.exec_builtin>,5,0.0001889,0.0001889
+v1-class,<built-in method _imp._fix_co_filename>,12,5.600000000000001e-06,5.600000000000001e-06
+v1-class,<built-in method marshal.loads>,12,0.0022908,0.0022908
+v1-class,<built-in method sys._getframemodulename>,2,2.9e-06,2.9e-06
+v1-class,<built-in method sys.intern>,9,3e-06,3e-06
+v1-class,<method 'disable' of '_lsprof.Profiler' objects>,1,1.23e-05,1.23e-05
+v2-local,<frozen importlib._bootstrap>:_find_spec,18,0.0001321,0.012913200000000001
+v2-local,<frozen importlib._bootstrap>:release,36,6.74e-05,0.00010300000000000001
+v2-local,<frozen importlib._bootstrap>:_get_module_lock,36,7.790000000000001e-05,0.0001178
+v2-local,<frozen importlib._bootstrap>:acquire,36,0.00013910000000000002,0.00041920000000000005
+v2-local,<frozen importlib._bootstrap>:spec_from_loader,5,1.6800000000000002e-05,3.68e-05
+v2-local,<frozen importlib._bootstrap>:_init_module_attrs,18,6.08e-05,0.00043220000000000004
+v2-local,<frozen importlib._bootstrap>:_load_unlocked,18,8.43e-05,0.030376
+v2-local,<frozen importlib._bootstrap_external>:_classify_pyc,12,2.97e-05,5.5100000000000004e-05
+v2-local,<frozen importlib._bootstrap>:_find_and_load,18,0.00010700000000000001,0.0320563
+v2-local,<frozen importlib._bootstrap>:_handle_fromlist,3,3.2000000000000003e-06,4.5e-06
+v2-local,<frozen importlib._bootstrap>:_find_and_load_unlocked,18,3.86e-05,0.031974300000000004
+v2-local,<frozen importlib._bootstrap_external>:_path_join,246,0.0012900000000000001,0.0017901000000000002
+v2-local,<frozen importlib._bootstrap_external>:cache_from_source,26,0.0001282,0.0004899
+v2-local,<frozen importlib._bootstrap_external>:get_data,14,5.6200000000000004e-05,0.0085857
+v2-local,<frozen importlib._bootstrap_external>:spec_from_file_location,13,4.75e-05,0.00011630000000000001
+v2-local,<frozen importlib._bootstrap_external>:_get_spec,13,9.190000000000001e-05,0.0126154
+v2-local,<frozen importlib._bootstrap_external>:get_code,13,0.0001317,0.0139497
+v2-local,<frozen zipimport>:__init__,2,2.23e-05,0.0006076
+v2-local,<frozen importlib._bootstrap_external>:find_spec,49,0.0003969,0.012286700000000001
+v2-local,<frozen importlib._bootstrap_external>:_fill_cache,1,1.15e-05,9.640000000000001e-05
+v2-local,<frozen ntpath>:abspath,1,3.1000000000000004e-06,5.500000000000001e-06
+v2-local,pkgutil.py:<module>,1,4.2600000000000005e-05,0.025978400000000002
+v2-local,main.py:main,1,7.0821385,11.9236974
+v2-local,<frozen zipimport>:_read_directory,1,0.00022290000000000002,0.00039160000000000003
+v2-local,<frozen importlib._bootstrap>:is_package,5,1.1e-06,1.1e-06
+v2-local,<frozen importlib._bootstrap_external>:create_module,13,1.3e-06,1.3e-06
+v2-local,<frozen importlib._bootstrap>:_call_with_frames_removed,37,2.36e-05,0.028738700000000002
+v2-local,<frozen abc>:abstractmethod,35,8.5e-06,8.5e-06
+v2-local,<frozen abc>:register,2,2.5e-06,2.7700000000000002e-05
+v2-local,<frozen abc>:__subclasscheck__,2,2.0000000000000003e-06,2.1300000000000003e-05
+v2-local,__init__.py:Counter,1,9.2e-06,9.2e-06
+v2-local,_weakrefset.py:WeakSet,1,1.65e-05,1.65e-05
+v2-local,<frozen importlib._bootstrap>:cb,18,1.94e-05,2.97e-05
+v2-local,<frozen importlib._bootstrap>:find_spec,13,8.000000000000001e-06,2.16e-05
+v2-local,<frozen importlib._bootstrap>:__init__,36,3.12e-05,3.12e-05
+v2-local,<frozen importlib._bootstrap>:_new_module,13,1.48e-05,1.48e-05
+v2-local,<frozen importlib._bootstrap_external>:_path_stat,81,4.71e-05,0.0129872
+v2-local,<frozen importlib._bootstrap>:__exit__,18,1.09e-05,7.670000000000001e-05
+v2-local,<frozen importlib._bootstrap>:exec_module,5,4.000000000000001e-06,0.0001707
+v2-local,<frozen importlib._bootstrap>:__enter__,44,1.22e-05,1.77e-05
+v2-local,<frozen importlib._bootstrap>:__exit__,44,1.4400000000000001e-05,3.4200000000000005e-05
+v2-local,<frozen importlib._bootstrap_external>:source_to_code,1,1.8000000000000001e-06,0.00038950000000000003
+v2-local,<frozen importlib._bootstrap_external>:<genexpr>,8,1.0000000000000002e-06,1.0000000000000002e-06
+v2-local,<frozen importlib._bootstrap>:_lock_unlock_module,18,1.8500000000000002e-05,0.0002484
+v2-local,<frozen importlib._bootstrap>:__init__,18,7.2000000000000005e-06,7.2000000000000005e-06
+v2-local,__init__.py:UserDict,1,3.9e-06,3.9e-06
+v2-local,<frozen importlib._bootstrap>:cached,26,1.3100000000000002e-05,0.0003326
+v2-local,<frozen importlib._bootstrap_external>:_get_cached,13,2.29e-05,0.0003195
+v2-local,<frozen importlib._bootstrap_external>:_validate_timestamp_pyc,12,1.63e-05,3.5900000000000005e-05
+v2-local,<frozen importlib._bootstrap_external>:_compile_bytecode,12,2.71e-05,0.0018488
+v2-local,<frozen runpy>:__enter__,1,2.1000000000000002e-06,2.4000000000000003e-06
+v2-local,__init__.py:ChainMap,1,8.400000000000001e-06,1.3700000000000001e-05
+v2-local,__init__.py:UserList,1,6e-06,6e-06
+v2-local,functools.py:update_wrapper,18,5.1800000000000005e-05,9.32e-05
+v2-local,typing.py:decorator,8,2.6900000000000003e-05,0.0001252
+v2-local,typing.py:__getitem__,1,2.3e-06,2.9400000000000003e-05
+v2-local,<frozen importlib._bootstrap_external>:_check_name_wrapper,13,1.72e-05,1.9e-05
+v2-local,<frozen importlib._bootstrap>:__exit__,36,1.3300000000000001e-05,2.23e-05
+v2-local,<frozen importlib._bootstrap>:_requires_builtin_wrapper,5,1.3800000000000002e-05,1.4900000000000001e-05
+v2-local,<frozen importlib._bootstrap_external>:_unpack_uint32,36,2.8000000000000003e-05,4.0600000000000004e-05
+v2-local,<frozen importlib._bootstrap_external>:_path_isdir,2,2.6e-06,0.0001515
+v2-local,<frozen importlib._bootstrap_external>:path_stats,13,1.23e-05,0.0026839000000000003
+v2-local,<frozen importlib._bootstrap_external>:path_hook_for_FileFinder,2,6.900000000000001e-06,0.00017680000000000001
+v2-local,<frozen _collections_abc>:clear,2,3.4e-06,7.8e-06
+v2-local,<frozen importlib._bootstrap_external>:_path_importer_cache,61,2.72e-05,0.00022490000000000002
+v2-local,typing.py:__init__,10,4.6200000000000005e-05,0.00020380000000000002
+v2-local,stats.py:update,10000000,1.8489313,1.8489313
+v2-local,<frozen importlib._bootstrap_external>:__init__,1,6.200000000000001e-06,1.84e-05
+v2-local,pkgutil.py:get_importer,1,1.1900000000000001e-05,0.000607
+v2-local,typing.py:Union,3,1.8e-05,0.0001299
+v2-local,typing.py:_get_protocol_attrs,9,4.0100000000000006e-05,5.6800000000000005e-05
+v2-local,<frozen importlib._bootstrap>:create_module,5,6.300000000000001e-06,9.180000000000001e-05
+v2-local,<frozen runpy>:__enter__,1,9.000000000000001e-07,9.000000000000001e-07
+v2-local,pkgutil.py:read_code,1,3e-06,2.1000000000000002e-05
+v2-local,reprlib.py:Repr,1,3e-06,3e-06
+v2-local,<frozen importlib._bootstrap>:module_from_spec,18,3.7800000000000004e-05,0.0005828000000000001
+v2-local,reprlib.py:decorating_function,3,9e-06,1.4900000000000001e-05
+v2-local,functools.py:lru_cache,9,5.9e-06,7.8e-06
+v2-local,<frozen importlib._bootstrap>:__new__,36,3.82e-05,5.11e-05
+v2-local,<frozen importlib._bootstrap_external>:<genexpr>,78,2.4200000000000002e-05,3.71e-05
+v2-local,<frozen abc>:__new__,18,2.0300000000000002e-05,0.0005784000000000001
+v2-local,<frozen _collections_abc>:__subclasshook__,1,1.0000000000000002e-06,1.0000000000000002e-06
+v2-local,<frozen importlib._bootstrap>:__init__,36,6.300000000000001e-06,6.300000000000001e-06
+v2-local,<frozen importlib._bootstrap>:__init__,18,3.8e-06,3.8e-06
+v2-local,<frozen importlib._bootstrap>:has_location,18,2.3e-06,2.3e-06
+v2-local,<frozen importlib._bootstrap_external>:_path_isfile,15,1.3100000000000002e-05,0.0031143000000000004
+v2-local,<frozen importlib._bootstrap_external>:__init__,13,3.7e-06,3.7e-06
+v2-local,<frozen importlib._bootstrap_external>:get_filename,13,1.8000000000000001e-06,1.8000000000000001e-06
+v2-local,<frozen importlib._bootstrap_external>:_get_spec,13,2.68e-05,0.00014680000000000002
+v2-local,<frozen importlib._bootstrap>:find_spec,18,1.5300000000000003e-05,7.950000000000001e-05
+v2-local,<frozen importlib._bootstrap_external>:_path_split,26,4.0900000000000005e-05,0.00010420000000000001
+v2-local,<frozen importlib._bootstrap_external>:_path_is_mode_type,17,1.7800000000000002e-05,0.0032501
+v2-local,<frozen runpy>:__exit__,1,3.6000000000000003e-06,3.6000000000000003e-06
+v2-local,<frozen importlib._bootstrap>:remove,36,2.4800000000000003e-05,3.44e-05
+v2-local,<frozen importlib._bootstrap>:setdefault,36,6.46e-05,0.00014690000000000002
+v2-local,<frozen importlib._bootstrap_external>:_path_isabs,14,2.8400000000000003e-05,6.0700000000000005e-05
+v2-local,<frozen importlib._bootstrap_external>:_path_hooks,1,6.4000000000000006e-06,0.0001977
+v2-local,<frozen importlib._bootstrap_external>:find_spec,13,1.27e-05,0.012628100000000001
+v2-local,<frozen runpy>:_run_code,1,2.3e-06,11.927043600000001
+v2-local,weakref.py:finalize,1,1.84e-05,3.49e-05
+v2-local,typing.py:_remove_dups_flatten,3,9.5e-06,1.84e-05
+v2-local,<frozen importlib._bootstrap>:__enter__,36,4.22e-05,0.00019830000000000002
+v2-local,<frozen importlib._bootstrap>:__init__,18,2.2100000000000002e-05,2.83e-05
+v2-local,<frozen importlib._bootstrap_external>:_path_abspath,14,8.000000000000001e-06,6.87e-05
+v2-local,reprlib.py:__init__,1,2.6e-06,2.6e-06
+v2-local,weakref.py:__init__,1,3.2000000000000003e-06,3.2000000000000003e-06
+v2-local,<frozen importlib._bootstrap>:__enter__,18,2.15e-05,0.0003658
+v2-local,<frozen importlib._bootstrap>:parent,18,9.100000000000001e-06,1.45e-05
+v2-local,<frozen importlib._bootstrap_external>:_relax_case,49,3.69e-05,3.69e-05
+v2-local,<frozen os>:fsdecode,2,2.9e-06,4.1000000000000006e-06
+v2-local,<frozen importlib._bootstrap>:_verbose_message,259,5.08e-05,5.08e-05
+v2-local,<frozen importlib._bootstrap_external>:exec_module,13,5.6200000000000004e-05,0.030292600000000003
+v2-local,__init__.py:_OrderedDictKeysView,1,6.000000000000001e-07,6.000000000000001e-07
+v2-local,__init__.py:_OrderedDictItemsView,1,7.000000000000001e-07,7.000000000000001e-07
+v2-local,__init__.py:_OrderedDictValuesView,1,5.000000000000001e-07,5.000000000000001e-07
+v2-local,functools.py:wraps,8,4.9000000000000005e-06,4.9000000000000005e-06
+v2-local,functools.py:cache,1,1.3e-06,9.9e-06
+v2-local,_weakrefset.py:_IterationGuard,1,1.4000000000000001e-06,1.4000000000000001e-06
+v2-local,<frozen _collections_abc>:__subclasshook__,1,8.000000000000001e-07,8.000000000000001e-07
+v2-local,<frozen runpy>:__init__,1,1.8000000000000001e-06,1.8000000000000001e-06
+v2-local,<frozen runpy>:__init__,1,1.3e-06,1.3e-06
+v2-local,types.py:__getattr__,3,8.6e-06,8.6e-06
+v2-local,functools.py:partial,1,1.04e-05,1.45e-05
+v2-local,typing.py:_deduplicate,3,3.3e-06,6.7e-06
+v2-local,copyreg.py:pickle,4,7.2000000000000005e-06,8.1e-06
+v2-local,typing.py:_SpecialGenericAlias,1,3.1000000000000004e-06,1.6000000000000003e-05
+v2-local,functools.py:partialmethod,1,6.900000000000001e-06,6.900000000000001e-06
+v2-local,functools.py:decorating_function,9,1.36e-05,6.06e-05
+v2-local,__init__.py:_Link,1,3.0000000000000004e-07,3.0000000000000004e-07
+v2-local,<frozen runpy>:__exit__,1,3.3e-06,3.3e-06
+v2-local,keyword.py:<module>,1,6.4000000000000006e-06,6.4000000000000006e-06
+v2-local,warnings.py:deprecated,1,2.9e-06,2.9e-06
+v2-local,weakref.py:WeakMethod,1,5.2e-06,5.2e-06
+v2-local,typing.py:_type_convert,13,6e-06,9.800000000000001e-06
+v2-local,weakref.py:popitem,2,3.3e-06,4.4e-06
+v2-local,typing.py:_SpecialForm,1,3.1000000000000004e-06,3.23e-05
+v2-local,typing.py:_BaseGenericAlias,1,2.3e-06,2.3e-06
+v2-local,typing.py:_AnnotatedAlias,1,4.1000000000000006e-06,4.1000000000000006e-06
+v2-local,__init__.py:<genexpr>,9,2.5e-06,2.5e-06
+v2-local,operator.py:attrgetter,1,1.2000000000000002e-06,1.2000000000000002e-06
+v2-local,operator.py:itemgetter,1,9.000000000000001e-07,9.000000000000001e-07
+v2-local,<frozen runpy>:_run_module_code,1,1.97e-05,11.927077800000001
+v2-local,__init__.py:OrderedDict,1,1.46e-05,2.12e-05
+v2-local,<frozen runpy>:run_path,1,2.01e-05,11.9569366
+v2-local,functools.py:register,2,8.400000000000001e-06,0.0069413
+v2-local,functools.py:<module>,1,3.3e-05,0.0004222
+v2-local,typing.py:_generic_init_subclass,12,4.08e-05,9.300000000000001e-05
+v2-local,functools.py:singledispatch,1,1.74e-05,0.0044571
+v2-local,__init__.py:UserString,1,1.3700000000000001e-05,1.3700000000000001e-05
+v2-local,operator.py:<module>,1,3.61e-05,0.0001777
+v2-local,typing.py:__new__,9,2.6700000000000002e-05,0.00041450000000000005
+v2-local,<frozen runpy>:_get_code_from_file,1,1.4400000000000001e-05,0.00047960000000000006
+v2-local,typing.py:__mro_entries__,5,6.900000000000001e-06,8.8e-06
+v2-local,__init__.py:namedtuple,2,0.0001071,0.0002658
+v2-local,__init__.py:<module>,1,2.8400000000000003e-05,0.0067505
+v2-local,typing.py:_type_check,10,2.6000000000000002e-05,4.0300000000000004e-05
+v2-local,warnings.py:<module>,1,2.32e-05,7.060000000000001e-05
+v2-local,typing.py:_collect_type_parameters,15,2.82e-05,8.05e-05
+v2-local,typing.py:_check_generic_specialization,2,1.8000000000000001e-06,2.3e-06
+v2-local,typing.py:__getitem__,1,4.3e-06,2.47e-05
+v2-local,typing.py:_generic_class_getitem,3,2.65e-05,0.0001045
+v2-local,typing.py:__init_subclass__,8,3.7800000000000004e-05,0.0002211
+v2-local,typing.py:runtime_checkable,7,1.2600000000000001e-05,1.81e-05
+v2-local,typing.py:IO,1,1.5e-05,4.77e-05
+v2-local,typing.py:<module>,1,0.0001829,0.0041730000000000005
+v2-local,<string>:<module>,1,3.0000000000000004e-07,3.0000000000000004e-07
+v2-local,reprlib.py:<module>,1,6.300000000000001e-06,2.4500000000000003e-05
+v2-local,typing.py:__setattr__,323,0.00020170000000000002,0.0003466
+v2-local,warnings.py:_processoptions,1,3.0000000000000004e-07,3.0000000000000004e-07
+v2-local,functools.py:_is_valid_dispatch_type,2,1.2000000000000002e-06,1.5e-06
+v2-local,typing.py:_GenericAlias,1,5.3e-06,1.9e-05
+v2-local,stats.py:StationStats,1,5.1e-06,5.1e-06
+v2-local,reprlib.py:recursive_repr,3,1.1e-06,1.1e-06
+v2-local,warnings.py:_OptionError,1,8.000000000000001e-07,8.000000000000001e-07
+v2-local,weakref.py:_Info,1,7.000000000000001e-07,7.000000000000001e-07
+v2-local,typing.py:__ror__,1,9.000000000000001e-07,5.9900000000000006e-05
+v2-local,operator.py:methodcaller,1,7.000000000000001e-07,7.000000000000001e-07
+v2-local,weakref.py:KeyedRef,1,2.0000000000000003e-06,2.0000000000000003e-06
+v2-local,functools.py:_HashedSeq,1,1.4000000000000001e-06,1.4000000000000001e-06
+v2-local,warnings.py:WarningMessage,1,6.000000000000001e-07,6.000000000000001e-07
+v2-local,typing.py:_tp_cache,8,5.3e-06,9.750000000000001e-05
+v2-local,typing.py:_AnyMeta,1,1.1e-06,1.1e-06
+v2-local,typing.py:Any,1,9.000000000000001e-07,9.000000000000001e-07
+v2-local,typing.py:<genexpr>,6,2.2e-06,3.9e-06
+v2-local,typing.py:<genexpr>,2,8.000000000000001e-07,1.5e-06
+v2-local,typing.py:__init__,46,3.8700000000000006e-05,0.0002403
+v2-local,typing.py:__init__,1,9.000000000000001e-07,1.36e-05
+v2-local,typing.py:_CallableGenericAlias,1,1.0000000000000002e-06,1.0000000000000002e-06
+v2-local,typing.py:_CallableType,1,1.6000000000000001e-06,1.58e-05
+v2-local,weakref.py:WeakValueDictionary,1,1.0700000000000001e-05,1.0700000000000001e-05
+v2-local,weakref.py:WeakKeyDictionary,1,1.06e-05,1.06e-05
+v2-local,functools.py:_is_union_type,2,7.9e-06,0.0069223
+v2-local,functools.py:singledispatchmethod,1,4.000000000000001e-06,4.000000000000001e-06
+v2-local,functools.py:cached_property,1,4.800000000000001e-06,4.800000000000001e-06
+v2-local,warnings.py:catch_warnings,1,1.6000000000000001e-06,1.6000000000000001e-06
+v2-local,copyreg.py:constructor,1,3.0000000000000004e-07,4.0000000000000003e-07
+v2-local,typing.py:<genexpr>,9,3.4e-06,2.5600000000000002e-05
+v2-local,typing.py:Optional,1,8.7e-06,6.25e-05
+v2-local,main.py:<module>,1,3.0600000000000005e-05,11.9270347
+v2-local,typing.py:<genexpr>,24,4.9000000000000005e-06,4.9000000000000005e-06
+v2-local,typing.py:__hash__,2,2.5e-06,3.1000000000000004e-06
+v2-local,typing.py:<genexpr>,2,9.000000000000001e-07,4.4e-06
+v2-local,typing.py:_DeprecatedGenericAlias,1,1.0000000000000002e-06,1.0000000000000002e-06
+v2-local,typing.py:__eq__,15,4.6e-06,7.2000000000000005e-06
+v2-local,weakref.py:<module>,1,2.1700000000000002e-05,0.0021871
+v2-local,typing.py:__getattr__,2,3.5000000000000004e-06,3.5000000000000004e-06
+v2-local,typing.py:get_origin,2,3.7e-06,4.7e-06
+v2-local,typing.py:_Sentinel,1,2.6e-06,2.6e-06
+v2-local,typing.py:__init_subclass__,15,2.3e-06,2.3e-06
+v2-local,typing.py:_Final,1,8.000000000000001e-07,8.000000000000001e-07
+v2-local,typing.py:_NotIterable,1,6.000000000000001e-07,6.000000000000001e-07
+v2-local,typing.py:__repr__,1,9.000000000000001e-07,9.000000000000001e-07
+v2-local,typing.py:__getitem__,4,5.1e-06,0.00015340000000000002
+v2-local,typing.py:_TypedCacheSpecialForm,1,5.000000000000001e-07,5.000000000000001e-07
+v2-local,typing.py:_TupleType,1,9.000000000000001e-07,1.32e-05
+v2-local,typing.py:_LiteralGenericAlias,1,9.000000000000001e-07,9.000000000000001e-07
+v2-local,typing.py:_ConcatenateGenericAlias,1,5.000000000000001e-07,5.000000000000001e-07
+v2-local,typing.py:NamedTupleMeta,1,8.000000000000001e-07,8.000000000000001e-07
+v2-local,typing.py:<generic parameters of reveal_type>,1,1.0000000000000002e-06,1.0000000000000002e-06
+v2-local,typing.py:<generic parameters of __call__>,1,5.000000000000001e-07,5.000000000000001e-07
+v2-local,typing.py:<generic parameters of override>,1,3.7e-06,3.7e-06
+v2-local,stats.py:min,411,2.92e-05,2.92e-05
+v2-local,stats.py:max,411,2.72e-05,2.72e-05
+v2-local,stats.py:<module>,1,3.1000000000000004e-06,0.0023616
+v2-local,__future__.py:__init__,10,2.1000000000000002e-06,2.1000000000000002e-06
+v2-local,_weakrefset.py:<module>,1,1.66e-05,7.230000000000001e-05
+v2-local,typing.py:inner,10,2.22e-05,0.00032920000000000003
+v2-local,typing.py:__init__,18,5.8e-06,5.8e-06
+v2-local,typing.py:ForwardRef,1,2.1000000000000002e-06,2.1000000000000002e-06
+v2-local,typing.py:_is_unpacked_typevartuple,7,4.000000000000001e-06,1.7500000000000002e-05
+v2-local,typing.py:_is_typevar_like,1,6.000000000000001e-07,7.000000000000001e-07
+v2-local,typing.py:_is_dunder,335,9.400000000000001e-05,0.000152
+v2-local,typing.py:copy_with,1,1.6000000000000001e-06,1.5700000000000002e-05
+v2-local,typing.py:copy_with,1,2.3e-06,1.87e-05
+v2-local,typing.py:_UnionGenericAlias,1,2.1000000000000002e-06,2.1000000000000002e-06
+v2-local,typing.py:_UnpackGenericAlias,1,2.0000000000000003e-06,2.0000000000000003e-06
+v2-local,typing.py:BinaryIO,1,3.4e-06,4.21e-05
+v2-local,stats.py:__repr__,411,0.0005024000000000001,0.0008505
+v2-local,typing.py:__getattr__,12,1.45e-05,2.22e-05
+v2-local,typing.py:__init__,36,6.340000000000001e-05,0.0003327
+v2-local,typing.py:__getitem_inner__,1,2.2e-06,2.3800000000000003e-05
+v2-local,typing.py:TextIO,1,1.0700000000000001e-05,7.88e-05
+v2-local,typing.py:_TypingEllipsis,1,5.000000000000001e-07,5.000000000000001e-07
+v2-local,typing.py:_ProtocolMeta,1,2.6e-06,2.6e-06
+v2-local,typing.py:SupportsAbs,1,1.4000000000000001e-06,1.5e-06
+v2-local,typing.py:<generic parameters of SupportsAbs>,1,4.3e-06,0.00011420000000000001
+v2-local,typing.py:SupportsRound,1,1.6000000000000001e-06,1.8000000000000001e-06
+v2-local,typing.py:<generic parameters of SupportsRound>,1,7.100000000000001e-06,0.0001
+v2-local,typing.py:NewType,1,2.4000000000000003e-06,2.4000000000000003e-06
+v2-local,copyreg.py:<module>,1,1.4400000000000001e-05,2.12e-05
+v2-local,typing.py:<genexpr>,16,5.9e-06,5.9e-06
+v2-local,typing.py:Protocol,1,9.000000000000001e-07,9.000000000000001e-07
+v2-local,typing.py:SupportsInt,1,1.8000000000000001e-06,2.1000000000000002e-06
+v2-local,typing.py:SupportsFloat,1,1.4000000000000001e-06,1.7e-06
+v2-local,typing.py:SupportsComplex,1,1.4000000000000001e-06,1.6000000000000001e-06
+v2-local,typing.py:SupportsBytes,1,1.3e-06,1.6000000000000001e-06
+v2-local,typing.py:SupportsIndex,1,1.0000000000000002e-06,1.2000000000000002e-06
+v2-local,typing.py:_TypedDictMeta,1,2.4000000000000003e-06,2.4000000000000003e-06
+v2-local,typing.py:_IdentityCallable,1,1.8000000000000001e-06,2.3e-06
+v2-local,__future__.py:_Feature,1,1.2000000000000002e-06,1.2000000000000002e-06
+v2-local,typing.py:__init__,9,1.48e-05,7.350000000000001e-05
+v2-local,stats.py:mean,411,0.00010300000000000001,0.00029170000000000004
+v2-local,__future__.py:<module>,1,8.3e-06,2.5200000000000003e-05
+v2-local,stats.py:__init__,411,9.900000000000001e-05,0.00016350000000000002
+v2-local,<built-in method __new__ of type object at 0x00007FFAE62E48B0>,56,0.00027340000000000003,0.0005156000000000001
+v2-local,<built-in method _abc._abc_init>,18,7.22e-05,7.22e-05
+v2-local,<built-in method _abc._abc_register>,2,3.9e-06,2.5200000000000003e-05
+v2-local,<built-in method _abc._abc_subclasscheck>,2,1.7500000000000002e-05,1.93e-05
+v2-local,<built-in method _weakref._remove_dead_weakref>,36,9.600000000000001e-06,9.600000000000001e-06
+v2-local,<built-in method nt.stat>,81,0.012940100000000001,0.012940100000000001
+v2-local,<built-in method nt.listdir>,1,8.26e-05,8.26e-05
+v2-local,<built-in method nt._getfullpathname>,1,1.6000000000000001e-06,1.6000000000000001e-06
+v2-local,<built-in method nt._path_splitroot>,14,1.74e-05,1.74e-05
+v2-local,<built-in method nt._path_normpath>,1,8.000000000000001e-07,8.000000000000001e-07
+v2-local,<built-in method nt.fspath>,41,7.9e-06,7.9e-06
+v2-local,<method '__exit__' of '_thread.RLock' objects>,72,1.63e-05,1.63e-05
+v2-local,<built-in method _thread.allocate_lock>,18,6.200000000000001e-06,6.200000000000001e-06
+v2-local,<built-in method _thread.get_ident>,72,1.2100000000000001e-05,1.2100000000000001e-05
+v2-local,<method 'read' of '_io.BufferedReader' objects>,16,0.0007746000000000001,0.0007746000000000001
+v2-local,<method 'seek' of '_io.BufferedReader' objects>,3,6.900000000000001e-06,6.900000000000001e-06
+v2-local,<method 'tell' of '_io.BufferedReader' objects>,2,3.9e-06,3.9e-06
+v2-local,<method '__exit__' of '_io._IOBase' objects>,16,0.0003241,0.0003241
+v2-local,<built-in method _io.open>,1,9.810000000000001e-05,9.810000000000001e-05
+v2-local,<built-in method _io.open_code>,17,0.0078565,0.0078565
+v2-local,<method 'decode' of 'bytes' objects>,411,6.91e-05,6.91e-05
+v2-local,<method 'rfind' of 'bytes' objects>,2,1.5e-06,1.5e-06
+v2-local,<method 'split' of 'bytes' objects>,10000000,1.6255668,1.6255668
+v2-local,<method 'setter' of 'property' objects>,1,1.3e-06,1.3e-06
+v2-local,<method 'get' of 'mappingproxy' objects>,8,2.6e-06,2.6e-06
+v2-local,<method 'get' of 'dict' objects>,10000062,1.3652536000000002,1.3652536000000002
+v2-local,<method 'pop' of 'dict' objects>,18,8.000000000000001e-06,8.000000000000001e-06
+v2-local,<method 'popitem' of 'dict' objects>,2,1.1e-06,1.1e-06
+v2-local,<method 'update' of 'dict' objects>,19,6.1e-06,6.1e-06
+v2-local,<built-in method fromkeys>,3,2.6e-06,3.4e-06
+v2-local,<method 'copy' of 'dict' objects>,1,1.2000000000000002e-06,1.2000000000000002e-06
+v2-local,<method 'append' of 'list' objects>,369,7.47e-05,7.47e-05
+v2-local,<method 'extend' of 'list' objects>,3,3.2000000000000003e-06,4.2000000000000004e-06
+v2-local,<method 'pop' of 'list' objects>,36,8.5e-06,8.5e-06
+v2-local,<method 'remove' of 'list' objects>,36,9e-06,9e-06
+v2-local,<built-in method from_bytes>,36,8.7e-06,8.7e-06
+v2-local,<method '__contains__' of 'frozenset' objects>,9,1.4000000000000001e-06,1.4000000000000001e-06
+v2-local,<method 'add' of 'set' objects>,17,3.4e-06,3.4e-06
+v2-local,<method 'index' of 'tuple' objects>,1,3.0000000000000004e-07,3.0000000000000004e-07
+v2-local,<method '__init_subclass__' of 'object' objects>,8,1.8200000000000002e-05,0.00017160000000000002
+v2-local,<method '__typing_prepare_subst__' of 'typing.TypeVar' objects>,2,1.6000000000000001e-06,1.6000000000000001e-06
+v2-local,<method 'has_default' of 'typing.TypeVar' objects>,3,9.000000000000001e-07,9.000000000000001e-07
+v2-local,<method 'replace' of 'str' objects>,17,6.900000000000001e-06,6.900000000000001e-06
+v2-local,<method 'split' of 'str' objects>,1,7.000000000000001e-07,7.000000000000001e-07
+v2-local,<method 'join' of 'str' objects>,276,6.790000000000001e-05,7.04e-05
+v2-local,<method 'partition' of 'str' objects>,2,6.000000000000001e-07,6.000000000000001e-07
+v2-local,<method 'lower' of 'str' objects>,4,6.000000000000001e-07,6.000000000000001e-07
+v2-local,<method 'rfind' of 'str' objects>,52,1.29e-05,1.29e-05
+v2-local,<method 'rstrip' of 'str' objects>,764,0.0001178,0.0001178
+v2-local,<method 'rpartition' of 'str' objects>,111,3.15e-05,3.15e-05
+v2-local,<method 'startswith' of 'str' objects>,985,0.00014690000000000002,0.00014690000000000002
+v2-local,<method 'endswith' of 'str' objects>,987,0.0001372,0.0001372
+v2-local,<method 'isidentifier' of 'str' objects>,9,2.3e-06,2.3e-06
+v2-local,<built-in method builtins.__build_class__>,70,0.0007059000000000001,0.0019839000000000002
+v2-local,<built-in method builtins.all>,1,1.2000000000000002e-06,2.7e-06
+v2-local,<built-in method builtins.any>,8,3.2000000000000003e-06,5.4e-06
+v2-local,<built-in method builtins.callable>,13,1.6000000000000001e-06,1.6000000000000001e-06
+v2-local,<built-in method builtins.compile>,2,0.000613,0.000613
+v2-local,<built-in method builtins.eval>,2,0.0001349,0.00013560000000000002
+v2-local,<built-in method builtins.exec>,14,6.18e-05,11.953022
+v2-local,<built-in method builtins.getattr>,316,6.55e-05,7.37e-05
+v2-local,<built-in method builtins.hasattr>,57,2.68e-05,4.08e-05
+v2-local,<built-in method builtins.hash>,2,6.000000000000001e-07,6.000000000000001e-07
+v2-local,<built-in method builtins.isinstance>,240,5.47e-05,5.47e-05
+v2-local,<built-in method builtins.issubclass>,15,2.4000000000000003e-06,2.4000000000000003e-06
+v2-local,<built-in method builtins.len>,660,9.460000000000001e-05,9.460000000000001e-05
+v2-local,<built-in method builtins.max>,27,2.6700000000000002e-05,6.38e-05
+v2-local,<built-in method builtins.print>,411,0.0006124,0.0006124
+v2-local,<built-in method builtins.round>,411,0.0001887,0.0001887
+v2-local,<built-in method builtins.setattr>,109,1.74e-05,1.74e-05
+v2-local,<built-in method builtins.sorted>,1,5.0100000000000005e-05,5.0100000000000005e-05
+v2-local,<built-in method _imp.acquire_lock>,98,1.4400000000000001e-05,1.4400000000000001e-05
+v2-local,<built-in method _imp.release_lock>,98,2.79e-05,2.79e-05
+v2-local,<built-in method _imp.find_frozen>,13,8.3e-06,8.3e-06
+v2-local,<built-in method _imp.create_builtin>,5,8.09e-05,8.09e-05
+v2-local,<built-in method _imp.is_builtin>,18,2.7400000000000002e-05,2.7400000000000002e-05
+v2-local,<built-in method _imp.exec_builtin>,5,0.0001631,0.0001631
+v2-local,<built-in method _imp._fix_co_filename>,12,4.4e-06,4.4e-06
+v2-local,<built-in method marshal.loads>,12,0.0018121,0.0018121
+v2-local,<built-in method sys._getframemodulename>,2,3.1000000000000004e-06,3.1000000000000004e-06
+v2-local,<built-in method sys.intern>,9,3.5000000000000004e-06,3.5000000000000004e-06
+v2-local,<method 'disable' of '_lsprof.Profiler' objects>,1,1.27e-05,1.27e-05
+v3-chunks,<frozen importlib._bootstrap>:_find_spec,18,0.00012660000000000001,0.0144194
+v3-chunks,<frozen runpy>:run_path,1,2.3e-05,10.0272214
+v3-chunks,__init__.py:OrderedDict,1,1.8500000000000002e-05,2.5900000000000003e-05
+v3-chunks,<frozen importlib._bootstrap>:acquire,36,0.0001505,0.00046060000000000003
+v3-chunks,<frozen importlib._bootstrap>:release,36,7.48e-05,0.0001121
+v3-chunks,<frozen importlib._bootstrap>:_get_module_lock,36,8.66e-05,0.0001282
+v3-chunks,<frozen importlib._bootstrap>:spec_from_loader,5,2.01e-05,4.39e-05
+v3-chunks,<frozen importlib._bootstrap>:_init_module_attrs,18,6.610000000000001e-05,0.00041600000000000003
+v3-chunks,<frozen importlib._bootstrap>:_load_unlocked,18,7.91e-05,0.0351748
+v3-chunks,<frozen importlib._bootstrap>:_find_and_load,18,0.0001293,0.0368218
+v3-chunks,<frozen importlib._bootstrap>:_handle_fromlist,4,5.600000000000001e-06,7.5e-06
+v3-chunks,<frozen importlib._bootstrap_external>:_classify_pyc,12,3.33e-05,9.99e-05
+v3-chunks,<frozen importlib._bootstrap>:_find_and_load_unlocked,18,5.17e-05,0.0367339
+v3-chunks,<frozen importlib._bootstrap_external>:_path_join,246,0.0014851,0.0020016
+v3-chunks,<frozen importlib._bootstrap_external>:cache_from_source,26,8.71e-05,0.00044380000000000005
+v3-chunks,<frozen zipimport>:__init__,2,2.4500000000000003e-05,0.0005880000000000001
+v3-chunks,<frozen importlib._bootstrap_external>:spec_from_file_location,13,5.61e-05,0.0001315
+v3-chunks,<frozen importlib._bootstrap_external>:get_data,14,6.400000000000001e-05,0.0106204
+v3-chunks,<frozen importlib._bootstrap_external>:_get_spec,13,9.7e-05,0.0141151
+v3-chunks,<frozen importlib._bootstrap_external>:get_code,13,0.0001945,0.016856200000000002
+v3-chunks,<frozen importlib._bootstrap_external>:find_spec,49,0.000411,0.0137234
+v3-chunks,<frozen importlib._bootstrap_external>:_fill_cache,1,1.3500000000000001e-05,0.00012130000000000001
+v3-chunks,<frozen ntpath>:abspath,1,2.9e-06,5.600000000000001e-06
+v3-chunks,pkgutil.py:<module>,1,4.4500000000000004e-05,0.0311483
+v3-chunks,main.py:main,1,0.3656204,9.9833101
+v3-chunks,<frozen zipimport>:_read_directory,1,0.0001933,0.0003346
+v3-chunks,<frozen importlib._bootstrap>:is_package,5,1.3e-06,1.3e-06
+v3-chunks,<frozen importlib._bootstrap_external>:create_module,13,1.5e-06,1.5e-06
+v3-chunks,<frozen importlib._bootstrap>:_call_with_frames_removed,37,2.6700000000000002e-05,0.033741600000000004
+v3-chunks,<frozen abc>:abstractmethod,35,8.1e-06,8.1e-06
+v3-chunks,<frozen abc>:register,2,3.3e-06,2.33e-05
+v3-chunks,<frozen abc>:__subclasscheck__,2,1.6000000000000001e-06,1.69e-05
+v3-chunks,__init__.py:Counter,1,1.1900000000000001e-05,1.1900000000000001e-05
+v3-chunks,_weakrefset.py:WeakSet,1,1.11e-05,1.11e-05
+v3-chunks,<frozen importlib._bootstrap>:cb,18,2.0600000000000003e-05,3.2800000000000004e-05
+v3-chunks,<frozen importlib._bootstrap>:find_spec,13,8.5e-06,2.54e-05
+v3-chunks,<frozen importlib._bootstrap>:__init__,36,3.51e-05,3.51e-05
+v3-chunks,<frozen importlib._bootstrap>:_new_module,13,1.4000000000000001e-05,1.4000000000000001e-05
+v3-chunks,<frozen importlib._bootstrap_external>:_path_stat,81,4.83e-05,0.0141457
+v3-chunks,<frozen importlib._bootstrap>:__exit__,18,1.5e-05,9.03e-05
+v3-chunks,<frozen importlib._bootstrap>:exec_module,5,5.2e-06,0.00022070000000000002
+v3-chunks,<frozen importlib._bootstrap>:__enter__,44,1.2400000000000002e-05,1.7500000000000002e-05
+v3-chunks,<frozen importlib._bootstrap>:__exit__,44,1.36e-05,2.0700000000000002e-05
+v3-chunks,<frozen importlib._bootstrap_external>:source_to_code,1,1.8000000000000001e-06,0.0005055
+v3-chunks,<frozen importlib._bootstrap_external>:<genexpr>,8,1.4000000000000001e-06,1.4000000000000001e-06
+v3-chunks,<frozen importlib._bootstrap>:_lock_unlock_module,18,1.7500000000000002e-05,0.0002414
+v3-chunks,<frozen importlib._bootstrap>:__init__,18,6.300000000000001e-06,6.300000000000001e-06
+v3-chunks,__init__.py:UserDict,1,4.1000000000000006e-06,4.1000000000000006e-06
+v3-chunks,<frozen importlib._bootstrap>:cached,26,1.39e-05,0.0002999
+v3-chunks,<frozen importlib._bootstrap_external>:_get_cached,13,2.5e-05,0.000286
+v3-chunks,<frozen importlib._bootstrap_external>:_validate_timestamp_pyc,12,1.8900000000000002e-05,3.99e-05
+v3-chunks,<frozen importlib._bootstrap_external>:_compile_bytecode,12,3.6700000000000004e-05,0.0025419
+v3-chunks,<frozen runpy>:__enter__,1,1.8000000000000001e-06,2.2e-06
+v3-chunks,__init__.py:ChainMap,1,1.0300000000000001e-05,1.55e-05
+v3-chunks,__init__.py:UserList,1,6.900000000000001e-06,6.900000000000001e-06
+v3-chunks,functools.py:update_wrapper,18,5.5700000000000005e-05,9.65e-05
+v3-chunks,typing.py:decorator,8,3.15e-05,0.0001438
+v3-chunks,typing.py:__getitem__,1,2.6e-06,2.57e-05
+v3-chunks,<frozen importlib._bootstrap_external>:_check_name_wrapper,13,1.98e-05,2.12e-05
+v3-chunks,<frozen importlib._bootstrap>:__exit__,36,1.34e-05,2.26e-05
+v3-chunks,<frozen importlib._bootstrap>:_requires_builtin_wrapper,5,1.83e-05,1.9600000000000002e-05
+v3-chunks,<frozen importlib._bootstrap_external>:_unpack_uint32,36,3.03e-05,4.4000000000000006e-05
+v3-chunks,<frozen importlib._bootstrap_external>:_path_isdir,2,3e-06,0.0001616
+v3-chunks,<frozen importlib._bootstrap_external>:path_stats,13,1.69e-05,0.0026437
+v3-chunks,<frozen importlib._bootstrap_external>:path_hook_for_FileFinder,2,8.3e-06,0.00019280000000000002
+v3-chunks,<frozen _collections_abc>:clear,2,3.4e-06,7.2000000000000005e-06
+v3-chunks,<frozen importlib._bootstrap_external>:_path_importer_cache,61,3.83e-05,0.0002839
+v3-chunks,typing.py:__init__,10,3.83e-05,0.0001677
+v3-chunks,<frozen importlib._bootstrap_external>:__init__,1,7.3e-06,2.29e-05
+v3-chunks,pkgutil.py:get_importer,1,1.3300000000000001e-05,0.0005589000000000001
+v3-chunks,typing.py:Union,3,1.4400000000000001e-05,0.00010850000000000001
+v3-chunks,typing.py:_get_protocol_attrs,9,3.91e-05,5.5e-05
+v3-chunks,<frozen importlib._bootstrap>:create_module,5,6.8e-06,0.00011910000000000001
+v3-chunks,<frozen runpy>:__enter__,1,8.000000000000001e-07,8.000000000000001e-07
+v3-chunks,pkgutil.py:read_code,1,3.5000000000000004e-06,1.9600000000000002e-05
+v3-chunks,reprlib.py:Repr,1,6.1e-06,6.1e-06
+v3-chunks,<frozen importlib._bootstrap>:module_from_spec,18,4.4200000000000004e-05,0.0006014000000000001
+v3-chunks,reprlib.py:decorating_function,3,1.2600000000000001e-05,2.05e-05
+v3-chunks,functools.py:lru_cache,9,6.6e-06,8.7e-06
+v3-chunks,<frozen importlib._bootstrap>:__new__,36,4.33e-05,5.7400000000000006e-05
+v3-chunks,<frozen importlib._bootstrap_external>:<genexpr>,78,2.5200000000000003e-05,3.85e-05
+v3-chunks,<frozen abc>:__new__,18,2.05e-05,0.0005758
+v3-chunks,<frozen _collections_abc>:__subclasshook__,1,7.000000000000001e-07,7.000000000000001e-07
+v3-chunks,<frozen importlib._bootstrap>:__init__,36,5.3e-06,5.3e-06
+v3-chunks,<frozen importlib._bootstrap>:__init__,18,3.8e-06,3.8e-06
+v3-chunks,<frozen importlib._bootstrap>:has_location,18,2.3e-06,2.3e-06
+v3-chunks,<frozen importlib._bootstrap_external>:_path_isfile,15,1.5100000000000001e-05,0.0033620000000000004
+v3-chunks,<frozen importlib._bootstrap_external>:__init__,13,2.9e-06,2.9e-06
+v3-chunks,<frozen importlib._bootstrap_external>:get_filename,13,1.4000000000000001e-06,1.4000000000000001e-06
+v3-chunks,<frozen importlib._bootstrap_external>:_get_spec,13,3.51e-05,0.0001695
+v3-chunks,<frozen importlib._bootstrap>:find_spec,18,1.94e-05,9.910000000000001e-05
+v3-chunks,<frozen importlib._bootstrap_external>:_path_split,26,4.24e-05,0.000106
+v3-chunks,<frozen importlib._bootstrap_external>:_path_is_mode_type,17,2e-05,0.0035055000000000004
+v3-chunks,<frozen runpy>:__exit__,1,3.8e-06,3.8e-06
+v3-chunks,<frozen importlib._bootstrap>:remove,36,2.86e-05,3.82e-05
+v3-chunks,<frozen importlib._bootstrap>:setdefault,36,7.75e-05,0.00017
+v3-chunks,<frozen importlib._bootstrap_external>:_path_isabs,14,3.23e-05,6.65e-05
+v3-chunks,<frozen importlib._bootstrap_external>:_path_hooks,1,8.5e-06,0.0002456
+v3-chunks,<frozen importlib._bootstrap_external>:find_spec,13,1.5e-05,0.014130100000000001
+v3-chunks,<frozen runpy>:_run_code,1,2.2e-06,9.9921672
+v3-chunks,weakref.py:finalize,1,1.18e-05,2.29e-05
+v3-chunks,typing.py:_remove_dups_flatten,3,8.400000000000001e-06,1.69e-05
+v3-chunks,<frozen importlib._bootstrap>:__enter__,36,4.4500000000000004e-05,0.00022480000000000002
+v3-chunks,<frozen importlib._bootstrap>:__init__,18,2.2000000000000003e-05,3.1e-05
+v3-chunks,<frozen importlib._bootstrap_external>:_path_abspath,14,1.0300000000000001e-05,7.680000000000001e-05
+v3-chunks,reprlib.py:__init__,1,2.8000000000000003e-06,2.8000000000000003e-06
+v3-chunks,weakref.py:__init__,1,2.4000000000000003e-06,2.4000000000000003e-06
+v3-chunks,<frozen importlib._bootstrap>:__enter__,18,2.46e-05,0.0004263
+v3-chunks,<frozen importlib._bootstrap>:parent,18,1.0500000000000001e-05,1.6000000000000003e-05
+v3-chunks,<frozen importlib._bootstrap_external>:_relax_case,49,3.93e-05,3.93e-05
+v3-chunks,<frozen os>:fsdecode,2,2.4000000000000003e-06,3.7e-06
+v3-chunks,<frozen importlib._bootstrap>:_verbose_message,259,4.25e-05,4.25e-05
+v3-chunks,<frozen importlib._bootstrap_external>:exec_module,13,6e-05,0.035096
+v3-chunks,__init__.py:_OrderedDictKeysView,1,1.4000000000000001e-06,1.4000000000000001e-06
+v3-chunks,__init__.py:_OrderedDictItemsView,1,9.000000000000001e-07,9.000000000000001e-07
+v3-chunks,__init__.py:_OrderedDictValuesView,1,1.0000000000000002e-06,1.0000000000000002e-06
+v3-chunks,functools.py:wraps,8,6e-06,6e-06
+v3-chunks,functools.py:cache,1,1.0000000000000002e-06,9e-06
+v3-chunks,_weakrefset.py:_IterationGuard,1,1.2000000000000002e-06,1.2000000000000002e-06
+v3-chunks,<frozen _collections_abc>:__subclasshook__,1,5.000000000000001e-07,5.000000000000001e-07
+v3-chunks,<frozen runpy>:__init__,1,1.9e-06,1.9e-06
+v3-chunks,<frozen runpy>:__init__,1,1.4000000000000001e-06,1.4000000000000001e-06
+v3-chunks,types.py:__getattr__,3,9.600000000000001e-06,9.600000000000001e-06
+v3-chunks,functools.py:partial,1,1.73e-05,2.6900000000000003e-05
+v3-chunks,typing.py:_deduplicate,3,3.5000000000000004e-06,6.300000000000001e-06
+v3-chunks,copyreg.py:pickle,4,9.4e-06,1.1000000000000001e-05
+v3-chunks,typing.py:_SpecialGenericAlias,1,3.2000000000000003e-06,1.63e-05
+v3-chunks,functools.py:partialmethod,1,1.2e-05,1.2e-05
+v3-chunks,functools.py:decorating_function,9,1.67e-05,7.08e-05
+v3-chunks,__init__.py:_Link,1,4.0000000000000003e-07,4.0000000000000003e-07
+v3-chunks,<frozen runpy>:__exit__,1,3e-06,3e-06
+v3-chunks,keyword.py:<module>,1,5.1e-06,5.1e-06
+v3-chunks,warnings.py:deprecated,1,2.6e-06,2.6e-06
+v3-chunks,weakref.py:WeakMethod,1,2.7e-06,2.7e-06
+v3-chunks,typing.py:_type_convert,13,4.7e-06,8.3e-06
+v3-chunks,weakref.py:popitem,2,2.7e-06,3.8e-06
+v3-chunks,typing.py:_SpecialForm,1,4.9000000000000005e-06,4.6500000000000005e-05
+v3-chunks,typing.py:_BaseGenericAlias,1,3.1000000000000004e-06,3.1000000000000004e-06
+v3-chunks,typing.py:_AnnotatedAlias,1,4.3e-06,4.3e-06
+v3-chunks,__init__.py:<genexpr>,9,2.6e-06,2.6e-06
+v3-chunks,operator.py:attrgetter,1,1.6000000000000001e-06,1.6000000000000001e-06
+v3-chunks,operator.py:itemgetter,1,2.0000000000000003e-06,2.0000000000000003e-06
+v3-chunks,<frozen runpy>:_run_module_code,1,2.23e-05,9.9922038
+v3-chunks,functools.py:singledispatch,1,1.36e-05,0.0049419
+v3-chunks,functools.py:<module>,1,6.280000000000001e-05,0.0006573000000000001
+v3-chunks,__init__.py:namedtuple,2,0.0001408,0.0003599
+v3-chunks,typing.py:_type_check,10,2.1700000000000002e-05,3.29e-05
+v3-chunks,functools.py:register,2,1.2600000000000001e-05,0.0071977000000000005
+v3-chunks,warnings.py:<module>,1,1.6800000000000002e-05,6.35e-05
+v3-chunks,typing.py:_check_generic_specialization,2,1.7e-06,2.0000000000000003e-06
+v3-chunks,typing.py:_collect_type_parameters,15,2.58e-05,7.460000000000001e-05
+v3-chunks,typing.py:__mro_entries__,5,6.4000000000000006e-06,8.400000000000001e-06
+v3-chunks,typing.py:__new__,9,2.6700000000000002e-05,0.00040320000000000004
+v3-chunks,<frozen runpy>:_get_code_from_file,1,1.4000000000000001e-05,0.0007468
+v3-chunks,typing.py:_generic_init_subclass,12,4e-05,9.020000000000001e-05
+v3-chunks,typing.py:_generic_class_getitem,3,2.58e-05,8.340000000000001e-05
+v3-chunks,typing.py:__init_subclass__,8,3.79e-05,0.000218
+v3-chunks,stats.py:merge,822,0.0006558,0.0006558
+v3-chunks,typing.py:__getitem__,1,4.800000000000001e-06,2.5e-05
+v3-chunks,typing.py:runtime_checkable,7,1.32e-05,1.86e-05
+v3-chunks,typing.py:IO,1,1.5e-05,4.75e-05
+v3-chunks,typing.py:<module>,1,0.00019580000000000002,0.0044411
+v3-chunks,operator.py:<module>,1,5.3200000000000006e-05,0.0002631
+v3-chunks,__init__.py:UserString,1,1.59e-05,1.59e-05
+v3-chunks,__init__.py:<module>,1,3.43e-05,0.009138
+v3-chunks,<string>:<module>,1,3.0000000000000004e-07,3.0000000000000004e-07
+v3-chunks,reprlib.py:<module>,1,9.2e-06,4.2600000000000005e-05
+v3-chunks,typing.py:__setattr__,323,0.00019800000000000002,0.0003349
+v3-chunks,warnings.py:_processoptions,1,3.0000000000000004e-07,3.0000000000000004e-07
+v3-chunks,functools.py:_is_valid_dispatch_type,2,1.1e-06,1.3e-06
+v3-chunks,typing.py:_GenericAlias,1,4.9000000000000005e-06,1.86e-05
+v3-chunks,reprlib.py:recursive_repr,3,1.7e-06,1.7e-06
+v3-chunks,warnings.py:_OptionError,1,6.000000000000001e-07,6.000000000000001e-07
+v3-chunks,weakref.py:_Info,1,5.000000000000001e-07,5.000000000000001e-07
+v3-chunks,typing.py:__ror__,1,6.000000000000001e-07,5.44e-05
+v3-chunks,operator.py:methodcaller,1,1.0000000000000002e-06,1.0000000000000002e-06
+v3-chunks,weakref.py:KeyedRef,1,1.2000000000000002e-06,1.2000000000000002e-06
+v3-chunks,functools.py:_HashedSeq,1,2.9e-06,2.9e-06
+v3-chunks,warnings.py:WarningMessage,1,1.0000000000000002e-06,1.0000000000000002e-06
+v3-chunks,typing.py:_tp_cache,8,6.4000000000000006e-06,0.0001094
+v3-chunks,typing.py:_AnyMeta,1,1.3e-06,1.3e-06
+v3-chunks,typing.py:Any,1,8.000000000000001e-07,8.000000000000001e-07
+v3-chunks,typing.py:<genexpr>,6,2.2e-06,3.8e-06
+v3-chunks,typing.py:<genexpr>,2,8.000000000000001e-07,1.5e-06
+v3-chunks,typing.py:__init__,46,3.8e-05,0.0002333
+v3-chunks,typing.py:__init__,1,1.1e-06,1.4700000000000002e-05
+v3-chunks,typing.py:_CallableGenericAlias,1,1.0000000000000002e-06,1.0000000000000002e-06
+v3-chunks,typing.py:_CallableType,1,1.7e-06,1.65e-05
+v3-chunks,weakref.py:WeakValueDictionary,1,5.8e-06,5.8e-06
+v3-chunks,weakref.py:WeakKeyDictionary,1,6.7e-06,6.7e-06
+v3-chunks,functools.py:_is_union_type,2,8.1e-06,0.007175300000000001
+v3-chunks,functools.py:singledispatchmethod,1,7.3e-06,7.3e-06
+v3-chunks,functools.py:cached_property,1,8.6e-06,8.6e-06
+v3-chunks,warnings.py:catch_warnings,1,1.7e-06,1.7e-06
+v3-chunks,copyreg.py:constructor,1,6.000000000000001e-07,8.000000000000001e-07
+v3-chunks,typing.py:<genexpr>,9,3.1000000000000004e-06,2.25e-05
+v3-chunks,typing.py:Optional,1,5.1e-06,3.52e-05
+v3-chunks,typing.py:<genexpr>,24,3.8e-06,3.8e-06
+v3-chunks,typing.py:__hash__,2,2.5e-06,2.9e-06
+v3-chunks,typing.py:<genexpr>,2,8.000000000000001e-07,4.6e-06
+v3-chunks,typing.py:_DeprecatedGenericAlias,1,1.2000000000000002e-06,1.2000000000000002e-06
+v3-chunks,typing.py:__eq__,15,4.1000000000000006e-06,6.300000000000001e-06
+v3-chunks,main.py:read_chunks,4,0.029235900000000002,0.0733524
+v3-chunks,weakref.py:<module>,1,1.7e-05,0.0025655
+v3-chunks,typing.py:__getattr__,2,3.3e-06,3.3e-06
+v3-chunks,main.py:process_chunk,3,5.3683966000000005,9.5415417
+v3-chunks,stats.py:from_values,1233,0.0021748,1.0397046
+v3-chunks,stats.py:StationStats,1,9e-06,9e-06
+v3-chunks,typing.py:get_origin,2,4.000000000000001e-06,4.9000000000000005e-06
+v3-chunks,typing.py:_Sentinel,1,3.3e-06,3.3e-06
+v3-chunks,typing.py:__init_subclass__,15,2.9e-06,2.9e-06
+v3-chunks,typing.py:_Final,1,1.1e-06,1.1e-06
+v3-chunks,typing.py:_NotIterable,1,1.0000000000000002e-06,1.0000000000000002e-06
+v3-chunks,typing.py:__repr__,1,5.000000000000001e-07,5.000000000000001e-07
+v3-chunks,typing.py:__getitem__,4,3.7e-06,0.00012130000000000001
+v3-chunks,typing.py:_TypedCacheSpecialForm,1,8.000000000000001e-07,8.000000000000001e-07
+v3-chunks,typing.py:_TupleType,1,1.1e-06,1.25e-05
+v3-chunks,typing.py:_LiteralGenericAlias,1,6.000000000000001e-07,6.000000000000001e-07
+v3-chunks,typing.py:_ConcatenateGenericAlias,1,7.000000000000001e-07,7.000000000000001e-07
+v3-chunks,typing.py:NamedTupleMeta,1,7.000000000000001e-07,7.000000000000001e-07
+v3-chunks,typing.py:<generic parameters of reveal_type>,1,1.0000000000000002e-06,1.0000000000000002e-06
+v3-chunks,typing.py:<generic parameters of __call__>,1,6.000000000000001e-07,6.000000000000001e-07
+v3-chunks,typing.py:<generic parameters of override>,1,3.2000000000000003e-06,3.2000000000000003e-06
+v3-chunks,stats.py:min,411,8.900000000000001e-05,8.900000000000001e-05
+v3-chunks,stats.py:max,411,8.43e-05,8.43e-05
+v3-chunks,stats.py:<module>,1,3.1000000000000004e-06,0.002079
+v3-chunks,__future__.py:__init__,10,2.3e-06,2.3e-06
+v3-chunks,_weakrefset.py:<module>,1,1.2800000000000001e-05,5.2300000000000004e-05
+v3-chunks,typing.py:inner,10,1.79e-05,0.00026930000000000004
+v3-chunks,typing.py:__init__,18,6.300000000000001e-06,6.300000000000001e-06
+v3-chunks,typing.py:ForwardRef,1,2.5e-06,2.5e-06
+v3-chunks,typing.py:_is_unpacked_typevartuple,7,4.000000000000001e-06,1.69e-05
+v3-chunks,typing.py:_is_typevar_like,1,5.000000000000001e-07,7.000000000000001e-07
+v3-chunks,typing.py:_is_dunder,335,8.88e-05,0.0001437
+v3-chunks,typing.py:copy_with,1,2.1000000000000002e-06,1.54e-05
+v3-chunks,typing.py:copy_with,1,1.9e-06,1.59e-05
+v3-chunks,typing.py:_UnionGenericAlias,1,2.7e-06,2.7e-06
+v3-chunks,typing.py:_UnpackGenericAlias,1,2.4000000000000003e-06,2.4000000000000003e-06
+v3-chunks,typing.py:BinaryIO,1,3.2000000000000003e-06,4.1700000000000004e-05
+v3-chunks,stats.py:__repr__,411,0.0004949,0.0009684
+v3-chunks,typing.py:__getattr__,12,1.3800000000000002e-05,2.1400000000000002e-05
+v3-chunks,typing.py:__init__,36,6.8e-05,0.0003412
+v3-chunks,typing.py:__getitem_inner__,1,2.2e-06,2.04e-05
+v3-chunks,typing.py:TextIO,1,6.4000000000000006e-06,4.4800000000000005e-05
+v3-chunks,typing.py:_TypingEllipsis,1,6.000000000000001e-07,6.000000000000001e-07
+v3-chunks,typing.py:_ProtocolMeta,1,3e-06,3e-06
+v3-chunks,typing.py:SupportsAbs,1,1.6000000000000001e-06,1.8000000000000001e-06
+v3-chunks,typing.py:<generic parameters of SupportsAbs>,1,4.2000000000000004e-06,0.0001132
+v3-chunks,typing.py:SupportsRound,1,2.0000000000000003e-06,2.2e-06
+v3-chunks,typing.py:<generic parameters of SupportsRound>,1,2.9e-06,9.45e-05
+v3-chunks,typing.py:NewType,1,2.1000000000000002e-06,2.1000000000000002e-06
+v3-chunks,copyreg.py:<module>,1,1.8200000000000002e-05,2.8000000000000003e-05
+v3-chunks,typing.py:<genexpr>,16,5.2e-06,5.2e-06
+v3-chunks,typing.py:Protocol,1,1.3e-06,1.3e-06
+v3-chunks,__future__.py:_Feature,1,1.1e-06,1.1e-06
+v3-chunks,typing.py:SupportsInt,1,2.2e-06,2.5e-06
+v3-chunks,typing.py:SupportsFloat,1,1.6000000000000001e-06,2.4000000000000003e-06
+v3-chunks,typing.py:SupportsComplex,1,1.6000000000000001e-06,1.9e-06
+v3-chunks,typing.py:SupportsBytes,1,1.2000000000000002e-06,1.5e-06
+v3-chunks,typing.py:SupportsIndex,1,1.1e-06,1.4000000000000001e-06
+v3-chunks,typing.py:_TypedDictMeta,1,2.4000000000000003e-06,2.4000000000000003e-06
+v3-chunks,typing.py:_IdentityCallable,1,1.6000000000000001e-06,2.2e-06
+v3-chunks,typing.py:__init__,9,1.4400000000000001e-05,7.16e-05
+v3-chunks,main.py:<module>,1,0.005709700000000001,9.992157200000001
+v3-chunks,stats.py:mean,411,0.0001166,0.00030020000000000003
+v3-chunks,__future__.py:<module>,1,8.7e-06,2.39e-05
+v3-chunks,stats.py:__init__,1233,0.00020910000000000001,0.00020910000000000001
+v3-chunks,<built-in method __new__ of type object at 0x00007FFAE62E48B0>,56,0.0002705,0.0005139000000000001
+v3-chunks,<built-in method _abc._abc_init>,18,7.24e-05,7.24e-05
+v3-chunks,<built-in method _abc._abc_register>,2,3.1000000000000004e-06,2e-05
+v3-chunks,<built-in method _abc._abc_subclasscheck>,2,1.41e-05,1.5300000000000003e-05
+v3-chunks,<built-in method _weakref._remove_dead_weakref>,36,9.600000000000001e-06,9.600000000000001e-06
+v3-chunks,<built-in method nt.stat>,81,0.014097400000000001,0.014097400000000001
+v3-chunks,<built-in method nt.listdir>,1,0.00010480000000000001,0.00010480000000000001
+v3-chunks,<built-in method nt._getfullpathname>,1,1.8000000000000001e-06,1.8000000000000001e-06
+v3-chunks,<built-in method nt._path_splitroot>,14,1.81e-05,1.81e-05
+v3-chunks,<built-in method nt._path_normpath>,1,9.000000000000001e-07,9.000000000000001e-07
+v3-chunks,<built-in method nt.fspath>,41,9.100000000000001e-06,9.100000000000001e-06
+v3-chunks,<method '__exit__' of '_thread.RLock' objects>,72,1.6800000000000002e-05,1.6800000000000002e-05
+v3-chunks,<built-in method _thread.allocate_lock>,18,9e-06,9e-06
+v3-chunks,<built-in method _thread.get_ident>,72,1.1900000000000001e-05,1.1900000000000001e-05
+v3-chunks,<method 'read' of '_io.BufferedReader' objects>,20,0.0450687,0.0450687
+v3-chunks,<method 'seek' of '_io.BufferedReader' objects>,3,5.9e-06,5.9e-06
+v3-chunks,<method 'tell' of '_io.BufferedReader' objects>,2,2.5e-06,2.5e-06
+v3-chunks,<method '__exit__' of '_io._IOBase' objects>,16,0.0003661,0.0003661
+v3-chunks,<built-in method _io.open>,1,0.00014110000000000001,0.00014110000000000001
+v3-chunks,<built-in method _io.open_code>,17,0.0096433,0.0096433
+v3-chunks,<method 'decode' of 'bytes' objects>,411,6.81e-05,6.81e-05
+v3-chunks,<method 'rfind' of 'bytes' objects>,5,8.200000000000001e-06,8.200000000000001e-06
+v3-chunks,<method 'split' of 'bytes' objects>,10000000,1.5481492000000001,1.5481492000000001
+v3-chunks,<method 'splitlines' of 'bytes' objects>,3,0.4663957,0.4663957
+v3-chunks,<method 'setter' of 'property' objects>,1,7.000000000000001e-07,7.000000000000001e-07
+v3-chunks,<method 'get' of 'mappingproxy' objects>,8,2.4000000000000003e-06,2.4000000000000003e-06
+v3-chunks,<method 'get' of 'dict' objects>,1295,0.0002636,0.0002636
+v3-chunks,<method 'pop' of 'dict' objects>,18,8.000000000000001e-06,8.000000000000001e-06
+v3-chunks,<method 'popitem' of 'dict' objects>,2,1.1e-06,1.1e-06
+v3-chunks,<method 'items' of 'dict' objects>,6,1.29e-05,1.29e-05
+v3-chunks,<method 'update' of 'dict' objects>,19,6.7e-06,6.7e-06
+v3-chunks,<built-in method fromkeys>,3,2.1000000000000002e-06,2.8000000000000003e-06
+v3-chunks,<method 'copy' of 'dict' objects>,1,1.2000000000000002e-06,1.2000000000000002e-06
+v3-chunks,<method 'append' of 'list' objects>,10000369,1.1189648,1.1189648
+v3-chunks,<method 'extend' of 'list' objects>,3,4.2000000000000004e-06,5.600000000000001e-06
+v3-chunks,<method 'pop' of 'list' objects>,36,8.6e-06,8.6e-06
+v3-chunks,<method 'remove' of 'list' objects>,36,9.2e-06,9.2e-06
+v3-chunks,<built-in method from_bytes>,36,9.800000000000001e-06,9.800000000000001e-06
+v3-chunks,<method '__contains__' of 'frozenset' objects>,9,3.9e-06,3.9e-06
+v3-chunks,<method 'add' of 'set' objects>,17,5e-06,5e-06
+v3-chunks,<method 'index' of 'tuple' objects>,1,6.000000000000001e-07,6.000000000000001e-07
+v3-chunks,<method '__init_subclass__' of 'object' objects>,8,1.6400000000000002e-05,0.0001687
+v3-chunks,<method '__typing_prepare_subst__' of 'typing.TypeVar' objects>,2,1.7e-06,1.7e-06
+v3-chunks,<method 'has_default' of 'typing.TypeVar' objects>,3,8.000000000000001e-07,8.000000000000001e-07
+v3-chunks,<method 'replace' of 'str' objects>,17,8.5e-06,8.5e-06
+v3-chunks,<method 'split' of 'str' objects>,1,9.000000000000001e-07,9.000000000000001e-07
+v3-chunks,<method 'join' of 'str' objects>,276,7.060000000000001e-05,7.32e-05
+v3-chunks,<method 'partition' of 'str' objects>,2,7.000000000000001e-07,7.000000000000001e-07
+v3-chunks,<method 'lower' of 'str' objects>,4,9.000000000000001e-07,9.000000000000001e-07
+v3-chunks,<method 'rfind' of 'str' objects>,52,1.3300000000000001e-05,1.3300000000000001e-05
+v3-chunks,<method 'rstrip' of 'str' objects>,764,0.00011410000000000001,0.00011410000000000001
+v3-chunks,<method 'rpartition' of 'str' objects>,111,3.29e-05,3.29e-05
+v3-chunks,<method 'startswith' of 'str' objects>,985,0.0001696,0.0001696
+v3-chunks,<method 'endswith' of 'str' objects>,987,0.0001316,0.0001316
+v3-chunks,<method 'isidentifier' of 'str' objects>,9,2.7e-06,2.7e-06
+v3-chunks,<built-in method builtins.__build_class__>,70,0.0007451000000000001,0.0020177000000000003
+v3-chunks,<built-in method builtins.all>,1,1.0000000000000002e-06,2.5e-06
+v3-chunks,<built-in method builtins.any>,8,3.8e-06,5.4e-06
+v3-chunks,<built-in method builtins.callable>,13,2.0000000000000003e-06,2.0000000000000003e-06
+v3-chunks,<built-in method builtins.compile>,2,0.0009973,0.0009973
+v3-chunks,<built-in method builtins.eval>,2,0.00018500000000000002,0.00018600000000000002
+v3-chunks,<built-in method builtins.exec>,14,7.3e-05,10.0233147
+v3-chunks,<built-in method builtins.getattr>,316,7.59e-05,8.410000000000001e-05
+v3-chunks,<built-in method builtins.hasattr>,58,2.86e-05,4.18e-05
+v3-chunks,<built-in method builtins.hash>,2,4.0000000000000003e-07,4.0000000000000003e-07
+v3-chunks,<built-in method builtins.isinstance>,241,4.58e-05,4.58e-05
+v3-chunks,<built-in method builtins.issubclass>,15,2.1000000000000002e-06,2.1000000000000002e-06
+v3-chunks,<built-in method builtins.len>,1893,0.00043390000000000003,0.00043390000000000003
+v3-chunks,<built-in method builtins.max>,1260,0.27708150000000004,0.27712000000000003
+v3-chunks,<built-in method builtins.min>,1233,0.6363127000000001,0.6363127000000001
+v3-chunks,<built-in method builtins.print>,411,0.0005995,0.0005995
+v3-chunks,<built-in method builtins.round>,411,0.00018360000000000002,0.00018360000000000002
+v3-chunks,<built-in method builtins.setattr>,109,1.69e-05,1.69e-05
+v3-chunks,<built-in method builtins.sorted>,1,5.3400000000000004e-05,5.3400000000000004e-05
+v3-chunks,<built-in method builtins.sum>,1233,0.1236523,0.1236523
+v3-chunks,<built-in method _imp.acquire_lock>,98,1.39e-05,1.39e-05
+v3-chunks,<built-in method _imp.release_lock>,98,1.4700000000000002e-05,1.4700000000000002e-05
+v3-chunks,<built-in method _imp.find_frozen>,13,1e-05,1e-05
+v3-chunks,<built-in method _imp.create_builtin>,5,0.0001071,0.0001071
+v3-chunks,<built-in method _imp.is_builtin>,18,3.58e-05,3.58e-05
+v3-chunks,<built-in method _imp.exec_builtin>,5,0.00021170000000000002,0.00021170000000000002
+v3-chunks,<built-in method _imp._fix_co_filename>,12,5.4e-06,5.4e-06
+v3-chunks,<built-in method marshal.loads>,12,0.0024936000000000003,0.0024936000000000003
+v3-chunks,<built-in method sys._getframemodulename>,2,4.7e-06,4.7e-06
+v3-chunks,<built-in method sys.intern>,9,4.4e-06,4.4e-06
+v3-chunks,<method 'disable' of '_lsprof.Profiler' objects>,1,1.46e-05,1.46e-05
+v4-parallel,<frozen importlib._bootstrap>:_find_spec,80,0.0007659,0.0594869
+v4-parallel,<frozen importlib._bootstrap>:_get_module_lock,119,0.0003326,0.0004988
+v4-parallel,<frozen importlib._bootstrap>:acquire,119,0.0005065,0.0015512000000000002
+v4-parallel,<frozen importlib._bootstrap>:release,119,0.0002502,0.0003795
+v4-parallel,<frozen importlib._bootstrap>:spec_from_loader,17,5.7100000000000006e-05,0.00012790000000000002
+v4-parallel,<frozen importlib._bootstrap>:_resolve_filename,1,2.0000000000000003e-06,3.1000000000000004e-06
+v4-parallel,<frozen importlib._bootstrap>:_init_module_attrs,77,0.00024480000000000004,0.0015984
+v4-parallel,<frozen importlib._bootstrap>:_load_unlocked,77,0.00027810000000000004,0.1503042
+v4-parallel,<frozen importlib._bootstrap>:_find_and_load_unlocked,80,0.0002255,0.1555086
+v4-parallel,<frozen importlib._bootstrap>:_find_and_load,80,0.000476,0.1557491
+v4-parallel,<frozen importlib._bootstrap>:_handle_fromlist,29,4.27e-05,0.0605409
+v4-parallel,<frozen importlib._bootstrap_external>:_classify_pyc,53,0.00014030000000000002,0.0002472
+v4-parallel,enum.py:__new__,7,4.1000000000000006e-06,4.1000000000000006e-06
+v4-parallel,<frozen importlib._bootstrap_external>:_path_join,1035,0.0049776,0.007100800000000001
+v4-parallel,<frozen importlib._bootstrap_external>:cache_from_source,108,0.0003571,0.0018292
+v4-parallel,<frozen importlib._bootstrap_external>:spec_from_file_location,60,0.00021170000000000002,0.0005374
+v4-parallel,<frozen importlib._bootstrap_external>:get_data,55,0.00022740000000000003,0.0415762
+v4-parallel,<frozen importlib._bootstrap_external>:_get_spec,63,0.00036970000000000004,0.0580388
+v4-parallel,<frozen importlib._bootstrap_external>:get_code,54,0.0005729,0.0646982
+v4-parallel,<frozen zipimport>:__init__,4,3.4200000000000005e-05,0.0014680000000000001
+v4-parallel,<frozen importlib._bootstrap_external>:find_spec,210,0.0019013,0.0559341
+v4-parallel,<frozen importlib._bootstrap_external>:_fill_cache,3,4.92e-05,0.0009045
+v4-parallel,popen_spawn_win32.py:__init__,16,0.0007673000000000001,0.15998980000000002
+v4-parallel,<frozen ntpath>:normcase,2,5.9e-06,1.0700000000000001e-05
+v4-parallel,_compiler.py:_compile_charset,25,3.0100000000000003e-05,4.57e-05
+v4-parallel,signal.py:<module>,1,2.43e-05,0.0041891
+v4-parallel,__init__.py:OrderedDict,1,1.4700000000000002e-05,2.1300000000000003e-05
+v4-parallel,<frozen ntpath>:abspath,2,4.3e-06,9.600000000000001e-06
+v4-parallel,<frozen zipimport>:_read_directory,1,0.0002611,0.0006205000000000001
+v4-parallel,<frozen importlib._bootstrap>:is_package,16,3.1000000000000004e-06,3.1000000000000004e-06
+v4-parallel,<frozen importlib._bootstrap_external>:create_module,54,6.4000000000000006e-06,6.4000000000000006e-06
+v4-parallel,<frozen importlib._bootstrap>:_call_with_frames_removed,179,0.00012790000000000002,0.1426966
+v4-parallel,<frozen abc>:abstractmethod,41,9.9e-06,9.9e-06
+v4-parallel,<frozen abc>:register,2,3.2000000000000003e-06,2.8800000000000002e-05
+v4-parallel,<frozen abc>:__subclasscheck__,2,2.3e-06,2.09e-05
+v4-parallel,__init__.py:Counter,1,1.02e-05,1.02e-05
+v4-parallel,_weakrefset.py:WeakSet,1,1.67e-05,1.67e-05
+v4-parallel,<frozen importlib._bootstrap>:cb,80,8.730000000000001e-05,0.00013340000000000002
+v4-parallel,<frozen importlib._bootstrap>:find_spec,64,4.7300000000000005e-05,0.0001299
+v4-parallel,<frozen importlib._bootstrap>:__init__,119,0.0001134,0.0001134
+v4-parallel,<frozen importlib._bootstrap>:_new_module,55,5.8800000000000006e-05,5.8800000000000006e-05
+v4-parallel,<frozen importlib._bootstrap_external>:_path_stat,338,0.00020360000000000002,0.059189200000000004
+v4-parallel,<frozen importlib._bootstrap>:__exit__,80,4.9600000000000006e-05,0.00034250000000000003
+v4-parallel,<frozen importlib._bootstrap>:exec_module,16,1.4900000000000001e-05,0.00046730000000000003
+v4-parallel,<frozen importlib._bootstrap>:__enter__,207,5.520000000000001e-05,8.09e-05
+v4-parallel,<frozen importlib._bootstrap>:__exit__,207,6.330000000000001e-05,9.800000000000001e-05
+v4-parallel,<frozen importlib._bootstrap_external>:source_to_code,1,1.7e-06,0.0005497000000000001
+v4-parallel,<frozen importlib._bootstrap_external>:<genexpr>,24,4.7e-06,4.7e-06
+v4-parallel,<frozen importlib._bootstrap>:_lock_unlock_module,39,4.5600000000000004e-05,0.0005938
+v4-parallel,<frozen importlib._bootstrap>:__init__,80,2.79e-05,2.79e-05
+v4-parallel,__init__.py:UserDict,1,3.1000000000000004e-06,3.1000000000000004e-06
+v4-parallel,<frozen importlib._bootstrap>:cached,114,5.1800000000000005e-05,0.0011771000000000002
+v4-parallel,<frozen importlib._bootstrap_external>:_get_cached,60,8.72e-05,0.0011253
+v4-parallel,<frozen importlib._bootstrap_external>:_validate_timestamp_pyc,53,8.09e-05,0.0001733
+v4-parallel,<frozen importlib._bootstrap_external>:_compile_bytecode,53,0.0003705,0.0089621
+v4-parallel,<frozen runpy>:__enter__,1,2.5e-06,2.8000000000000003e-06
+v4-parallel,__init__.py:ChainMap,1,8.1e-06,1.32e-05
+v4-parallel,__init__.py:UserList,1,6.4000000000000006e-06,6.4000000000000006e-06
+v4-parallel,functools.py:update_wrapper,22,8.36e-05,0.00016240000000000002
+v4-parallel,typing.py:decorator,8,3.1700000000000005e-05,0.0001551
+v4-parallel,typing.py:__getitem__,1,2.2e-06,2.5200000000000003e-05
+v4-parallel,<frozen importlib._bootstrap>:exec_module,1,2.6e-06,0.0031286
+v4-parallel,<frozen importlib._bootstrap_external>:_check_name_wrapper,54,7.400000000000001e-05,8.120000000000001e-05
+v4-parallel,<frozen os>:__getitem__,1616,0.0011175,0.0029455
+v4-parallel,<frozen importlib._bootstrap>:__exit__,119,4.5600000000000004e-05,8.08e-05
+v4-parallel,<frozen importlib._bootstrap>:_requires_builtin_wrapper,16,5.17e-05,5.4800000000000004e-05
+v4-parallel,<frozen importlib._bootstrap_external>:_unpack_uint32,159,0.00011920000000000001,0.00018160000000000002
+v4-parallel,<frozen importlib._bootstrap_external>:_path_isdir,4,5.4e-06,0.0008574
+v4-parallel,<frozen importlib._bootstrap_external>:path_stats,54,5.0700000000000006e-05,0.0117087
+v4-parallel,<frozen importlib._bootstrap_external>:path_hook_for_FileFinder,4,1.8500000000000002e-05,0.000942
+v4-parallel,<frozen _collections_abc>:clear,2,4.000000000000001e-06,8.3e-06
+v4-parallel,<frozen importlib._bootstrap_external>:_path_importer_cache,258,0.00010680000000000001,0.0016890000000000002
+v4-parallel,<frozen ntpath>:isabs,16,5.64e-05,8.14e-05
+v4-parallel,typing.py:__init__,10,3.93e-05,0.0001676
+v4-parallel,<frozen importlib._bootstrap_external>:__init__,3,2.1400000000000002e-05,6.610000000000001e-05
+v4-parallel,pkgutil.py:get_importer,1,1.54e-05,0.0008663000000000001
+v4-parallel,typing.py:Union,3,1.45e-05,0.0001106
+v4-parallel,typing.py:_get_protocol_attrs,9,4.16e-05,5.7400000000000006e-05
+v4-parallel,<frozen importlib._bootstrap>:create_module,16,2.2800000000000002e-05,0.00032500000000000004
+v4-parallel,<frozen runpy>:__enter__,1,1.1e-06,1.1e-06
+v4-parallel,pkgutil.py:read_code,1,4.2000000000000004e-06,2.6700000000000002e-05
+v4-parallel,reprlib.py:Repr,1,3.3e-06,3.3e-06
+v4-parallel,<frozen importlib._bootstrap>:module_from_spec,77,0.00015680000000000002,0.010733900000000001
+v4-parallel,reprlib.py:decorating_function,3,9.4e-06,1.45e-05
+v4-parallel,functools.py:lru_cache,11,1.04e-05,1.29e-05
+v4-parallel,<frozen importlib._bootstrap>:__new__,119,0.0001349,0.00018350000000000002
+v4-parallel,<frozen importlib._bootstrap_external>:<genexpr>,324,9.460000000000001e-05,0.000145
+v4-parallel,<frozen abc>:__new__,44,6.330000000000001e-05,0.001297
+v4-parallel,<frozen genericpath>:getsize,1,3.6000000000000003e-06,0.00012890000000000002
+v4-parallel,<frozen _collections_abc>:__subclasshook__,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,<frozen importlib._bootstrap>:__init__,119,1.72e-05,1.72e-05
+v4-parallel,<frozen importlib._bootstrap>:__init__,80,1.67e-05,1.67e-05
+v4-parallel,<frozen importlib._bootstrap>:has_location,80,1.04e-05,1.04e-05
+v4-parallel,<frozen importlib._bootstrap_external>:_path_isfile,66,6.66e-05,0.014787900000000001
+v4-parallel,<frozen importlib._bootstrap_external>:__init__,54,1.1200000000000001e-05,1.1200000000000001e-05
+v4-parallel,<frozen importlib._bootstrap_external>:get_filename,54,7.2000000000000005e-06,7.2000000000000005e-06
+v4-parallel,<frozen importlib._bootstrap_external>:__init__,6,2.9e-06,2.9e-06
+v4-parallel,<frozen importlib._bootstrap_external>:_get_spec,60,0.000134,0.0006855
+v4-parallel,<frozen importlib._bootstrap>:find_spec,80,5.75e-05,0.0003154
+v4-parallel,<frozen importlib._bootstrap_external>:_path_split,108,0.0001561,0.00040100000000000004
+v4-parallel,<frozen importlib._bootstrap_external>:_path_is_mode_type,70,7.52e-05,0.015573300000000002
+v4-parallel,<frozen runpy>:__exit__,1,3.9e-06,3.9e-06
+v4-parallel,<frozen importlib._bootstrap>:remove,119,9.09e-05,0.0001264
+v4-parallel,<frozen importlib._bootstrap>:setdefault,119,0.00027100000000000003,0.0005679000000000001
+v4-parallel,<frozen importlib._bootstrap_external>:_path_isabs,63,0.00012340000000000002,0.000274
+v4-parallel,<frozen importlib._bootstrap_external>:_path_hooks,3,2.15e-05,0.0015822000000000002
+v4-parallel,<frozen importlib._bootstrap_external>:find_spec,63,5.8e-05,0.058096800000000004
+v4-parallel,<frozen runpy>:_run_code,1,5.8e-06,1.3814193000000001
+v4-parallel,weakref.py:finalize,1,1.8200000000000002e-05,3.51e-05
+v4-parallel,typing.py:_remove_dups_flatten,3,7.6e-06,1.6400000000000002e-05
+v4-parallel,<frozen importlib._bootstrap>:__enter__,119,0.0001532,0.0007525
+v4-parallel,<frozen importlib._bootstrap>:__init__,80,9.510000000000001e-05,0.0001285
+v4-parallel,<frozen importlib._bootstrap_external>:_path_abspath,63,4.2800000000000004e-05,0.0003168
+v4-parallel,<frozen importlib._bootstrap>:create_module,1,1.5e-06,2.6e-06
+v4-parallel,<frozen importlib._bootstrap_external>:create_module,6,1.9200000000000003e-05,0.0085646
+v4-parallel,<frozen importlib._bootstrap_external>:exec_module,6,1.1400000000000001e-05,0.0009706000000000001
+v4-parallel,<frozen os>:_get_exports_list,1,2e-05,3.8400000000000005e-05
+v4-parallel,types.py:__init__,3,5e-06,5.500000000000001e-06
+v4-parallel,reprlib.py:__init__,1,2.8000000000000003e-06,2.8000000000000003e-06
+v4-parallel,_weakrefset.py:__init__,2,4.7e-06,4.7e-06
+v4-parallel,weakref.py:__init__,1,4.000000000000001e-06,4.000000000000001e-06
+v4-parallel,<frozen importlib._bootstrap>:__enter__,80,8.970000000000001e-05,0.0016781
+v4-parallel,<frozen importlib._bootstrap>:parent,161,0.0001038,0.00016680000000000002
+v4-parallel,<frozen importlib._bootstrap_external>:_relax_case,210,0.000136,0.000136
+v4-parallel,<frozen os>:__iter__,1632,0.0004379,0.0004379
+v4-parallel,<frozen os>:check_str,1616,0.000449,0.0006328
+v4-parallel,<frozen os>:fsdecode,3,3.6000000000000003e-06,5.9e-06
+v4-parallel,<frozen importlib._bootstrap>:_verbose_message,1111,0.0001841,0.0001841
+v4-parallel,<frozen importlib._bootstrap_external>:exec_module,54,0.00018,0.15005310000000002
+v4-parallel,<frozen os>:copy,16,0.0009760000000000001,0.0047810000000000005
+v4-parallel,<frozen _collections_abc>:keys,16,5.27e-05,6.0200000000000006e-05
+v4-parallel,<frozen _collections_abc>:__init__,16,7.5e-06,7.5e-06
+v4-parallel,<frozen os>:encodekey,1616,0.0008686000000000001,0.0018280000000000002
+v4-parallel,<frozen _collections_abc>:__iter__,1632,0.0003614,0.0007993000000000001
+v4-parallel,__init__.py:_OrderedDictKeysView,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,__init__.py:_OrderedDictItemsView,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,__init__.py:_OrderedDictValuesView,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,functools.py:wraps,10,9.100000000000001e-06,9.100000000000001e-06
+v4-parallel,functools.py:cache,1,1.3e-06,1.1400000000000001e-05
+v4-parallel,_weakrefset.py:_IterationGuard,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,<frozen _collections_abc>:__subclasshook__,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,<frozen runpy>:__init__,1,2.0000000000000003e-06,2.0000000000000003e-06
+v4-parallel,<frozen runpy>:__init__,1,1.8000000000000001e-06,1.8000000000000001e-06
+v4-parallel,types.py:__getattr__,6,1.69e-05,1.69e-05
+v4-parallel,functools.py:partial,1,8.400000000000001e-06,1.2100000000000001e-05
+v4-parallel,typing.py:_deduplicate,3,3.1000000000000004e-06,6.4000000000000006e-06
+v4-parallel,copyreg.py:pickle,5,1.16e-05,1.4200000000000001e-05
+v4-parallel,typing.py:_SpecialGenericAlias,1,3.4e-06,1.93e-05
+v4-parallel,functools.py:partialmethod,1,5e-06,5e-06
+v4-parallel,functools.py:decorating_function,11,2.6600000000000003e-05,0.00011020000000000001
+v4-parallel,__init__.py:_Link,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,<frozen runpy>:__exit__,1,5.3e-06,5.3e-06
+v4-parallel,keyword.py:<module>,1,5.2e-06,5.2e-06
+v4-parallel,warnings.py:deprecated,1,2.3e-06,2.3e-06
+v4-parallel,weakref.py:WeakMethod,1,3.6000000000000003e-06,3.6000000000000003e-06
+v4-parallel,typing.py:_type_convert,13,4.6e-06,8.8e-06
+v4-parallel,weakref.py:popitem,2,3.2000000000000003e-06,4.3e-06
+v4-parallel,typing.py:_SpecialForm,1,4.1000000000000006e-06,4.05e-05
+v4-parallel,typing.py:_BaseGenericAlias,1,2.8000000000000003e-06,2.8000000000000003e-06
+v4-parallel,typing.py:_AnnotatedAlias,1,7.100000000000001e-06,7.100000000000001e-06
+v4-parallel,__init__.py:<genexpr>,25,8.5e-06,8.5e-06
+v4-parallel,operator.py:attrgetter,1,1.3e-06,1.3e-06
+v4-parallel,operator.py:itemgetter,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,<frozen runpy>:_get_code_from_file,1,2.12e-05,0.0011027
+v4-parallel,<frozen runpy>:run_path,1,2.32e-05,1.4138937
+v4-parallel,enum.py:convert_class,8,0.0006407,0.0012334000000000002
+v4-parallel,_compiler.py:_compile,46,0.0001687,0.00046320000000000004
+v4-parallel,_constants.py:<module>,1,2.47e-05,0.00018470000000000002
+v4-parallel,_compiler.py:_compile_info,9,4.6200000000000005e-05,0.0001273
+v4-parallel,queue.py:<module>,1,1.73e-05,0.0043617000000000005
+v4-parallel,_parser.py:__next,594,9.620000000000001e-05,9.620000000000001e-05
+v4-parallel,_casefix.py:<module>,1,6.4000000000000006e-06,6.4000000000000006e-06
+v4-parallel,_parser.py:getwidth,43,5.2100000000000006e-05,6.43e-05
+v4-parallel,_parser.py:_escape,6,7.9e-06,1.09e-05
+v4-parallel,_parser.py:_parse_sub,26,8.89e-05,0.0013098
+v4-parallel,_parser.py:parse,9,3.38e-05,0.0013703
+v4-parallel,_parser.py:_parse,32,0.0006145,0.0012590000000000001
+v4-parallel,_compat_pickle.py:<module>,1,5.0400000000000005e-05,6.94e-05
+v4-parallel,_compiler.py:compile,9,3.88e-05,0.0020474
+v4-parallel,_compiler.py:_get_charset_prefix,6,6.6e-06,8.8e-06
+v4-parallel,__init__.py:_compile,112,8.89e-05,0.0021223
+v4-parallel,_compiler.py:_get_literal_prefix,10,1.55e-05,1.91e-05
+v4-parallel,pkgutil.py:<module>,1,0.00015780000000000001,0.0279088
+v4-parallel,threading.py:__init__,1,8.8e-06,4.94e-05
+v4-parallel,popen_spawn_win32.py:<module>,1,2.12e-05,0.0023917
+v4-parallel,_compiler.py:<module>,1,3.62e-05,0.0056646000000000005
+v4-parallel,typing.py:__mro_entries__,5,6.200000000000001e-06,7.9e-06
+v4-parallel,synchronize.py:__getstate__,32,0.0001506,0.0003885
+v4-parallel,typing.py:__new__,9,2.85e-05,0.0004019
+v4-parallel,weakref.py:update,1,2.4000000000000003e-06,3.2000000000000003e-06
+v4-parallel,functools.py:register,2,8.400000000000001e-06,0.008516600000000001
+v4-parallel,functools.py:singledispatch,1,1.84e-05,0.0048418
+v4-parallel,enum.py:__setitem__,84,0.0001519,0.000322
+v4-parallel,__init__.py:namedtuple,5,0.00048090000000000003,0.0010288
+v4-parallel,util.py:__init__,17,0.0001392,0.00017
+v4-parallel,synchronize.py:<module>,1,2.1300000000000003e-05,0.00011300000000000001
+v4-parallel,pool.py:_help_stuff_finish,1,3.0600000000000005e-05,1.0813168
+v4-parallel,__init__.py:UserString,1,1.39e-05,1.39e-05
+v4-parallel,__init__.py:<module>,1,3.0100000000000003e-05,0.006709400000000001
+v4-parallel,threading.py:wait,59,0.0006689,0.0529615
+v4-parallel,operator.py:<module>,1,3.48e-05,0.000174
+v4-parallel,util.py:<module>,1,3.6400000000000004e-05,0.0071095
+v4-parallel,pickle.py:<module>,1,8.180000000000001e-05,0.0178368
+v4-parallel,_parser.py:_class_escape,43,4.33e-05,6.49e-05
+v4-parallel,<frozen runpy>:_run_module_code,1,2.0700000000000002e-05,1.381459
+v4-parallel,random.py:seed,2,1.0500000000000001e-05,2.6700000000000002e-05
+v4-parallel,copyreg.py:_slotnames,2,7.9e-06,1.1200000000000001e-05
+v4-parallel,process.py:__init__,16,0.00017160000000000002,0.00033590000000000003
+v4-parallel,typing.py:_generic_class_getitem,3,2.8800000000000002e-05,8.55e-05
+v4-parallel,warnings.py:<module>,1,1.3800000000000002e-05,5.78e-05
+v4-parallel,typing.py:_generic_init_subclass,12,4.0100000000000006e-05,8.950000000000001e-05
+v4-parallel,enum.py:_add_member_,11,2.5600000000000002e-05,5.16e-05
+v4-parallel,enum.py:_find_data_type_,12,3.63e-05,5.03e-05
+v4-parallel,threading.py:_bootstrap_inner,3,2.39e-05,1.0607331
+v4-parallel,enum.py:__set_name__,4,3.04e-05,6.98e-05
+v4-parallel,pickle.py:_Pickler,1,1.5700000000000002e-05,1.5700000000000002e-05
+v4-parallel,enum.py:__new__,15,0.0001459,0.000612
+v4-parallel,enum.py:_convert_,6,0.0002414,0.001588
+v4-parallel,enum.py:_find_data_repr_,7,6.300000000000001e-06,7.000000000000001e-06
+v4-parallel,reduction.py:<module>,1,3.48e-05,0.0343971
+v4-parallel,enum.py:__new__,4,7.7e-06,1.11e-05
+v4-parallel,connection.py:send_bytes,5,3.9500000000000005e-05,0.0001495
+v4-parallel,util.py:__call__,17,7.25e-05,1.0912809
+v4-parallel,selectors.py:<module>,1,3.12e-05,0.0022206
+v4-parallel,process.py:start,16,0.0001689,0.165213
+v4-parallel,threading.py:__init__,4,4.94e-05,0.00011310000000000001
+v4-parallel,threading.py:start,3,3.93e-05,0.0002898
+v4-parallel,enum.py:_find_new_,7,1.6800000000000002e-05,2.18e-05
+v4-parallel,socket.py:socket,1,7.7e-06,8.3e-06
+v4-parallel,enum.py:__get__,3,4.5e-06,5.600000000000001e-06
+v4-parallel,threading.py:<module>,1,4.32e-05,0.00024090000000000003
+v4-parallel,process.py:<module>,1,2.89e-05,0.006253300000000001
+v4-parallel,typing.py:_collect_type_parameters,15,2.4800000000000003e-05,7.37e-05
+v4-parallel,typing.py:_check_generic_specialization,2,1.6000000000000001e-06,2.1000000000000002e-06
+v4-parallel,typing.py:__init_subclass__,8,3.69e-05,0.0002133
+v4-parallel,typing.py:__getitem__,1,4.5e-06,2.4e-05
+v4-parallel,typing.py:runtime_checkable,7,1.27e-05,1.79e-05
+v4-parallel,context.py:BaseContext,1,1.6000000000000003e-05,1.67e-05
+v4-parallel,typing.py:IO,1,1.5700000000000002e-05,4.74e-05
+v4-parallel,main.py:chunk_bounds,1,0.00013240000000000002,0.0016602000000000001
+v4-parallel,main.py:main,1,0.0004023,1.3238271000000001
+v4-parallel,threading.py:__init__,5,2.15e-05,2.7000000000000002e-05
+v4-parallel,reduction.py:__init__,64,0.0001708,0.0008094
+v4-parallel,process.py:BaseProcess,1,1.34e-05,1.4700000000000002e-05
+v4-parallel,typing.py:<module>,1,0.0002201,0.004562
+v4-parallel,textwrap.py:TextWrapper,1,2e-05,0.0014171000000000001
+v4-parallel,context.py:<module>,1,2.6700000000000002e-05,0.046698100000000006
+v4-parallel,pool.py:__init__,1,1.59e-05,2.5600000000000002e-05
+v4-parallel,enum.py:EnumType,1,1.69e-05,1.69e-05
+v4-parallel,_parser.py:fix_flags,9,6e-06,6.900000000000001e-06
+v4-parallel,pool.py:_set,64,0.0004886000000000001,0.0014832
+v4-parallel,heapq.py:<module>,1,1.08e-05,9.61e-05
+v4-parallel,spawn.py:get_command_line,16,0.00015230000000000002,0.0005442
+v4-parallel,tempfile.py:SpooledTemporaryFile,1,1.3800000000000002e-05,1.3800000000000002e-05
+v4-parallel,connection.py:Pipe,3,3.93e-05,0.00020140000000000002
+v4-parallel,pool.py:__init__,1,1.3800000000000002e-05,8.400000000000001e-05
+v4-parallel,pool.py:imap_unordered,1,1.79e-05,4.88e-05
+v4-parallel,pool.py:_handle_tasks,1,2.1700000000000002e-05,1.0606872
+v4-parallel,pool.py:_handle_results,1,5.03e-05,1.0600203000000001
+v4-parallel,stats.py:merge,25893,0.0207885,0.0207885
+v4-parallel,socket.py:<module>,1,8.75e-05,0.010974000000000001
+v4-parallel,typing.py:_type_check,10,2.2800000000000002e-05,3.48e-05
+v4-parallel,functools.py:<module>,1,2.93e-05,0.00032530000000000005
+v4-parallel,__init__.py:<module>,1,5.5100000000000004e-05,0.0094903
+v4-parallel,pickle.py:_Unpickler,1,3.1100000000000004e-05,3.1100000000000004e-05
+v4-parallel,_compiler.py:_optimize_charset,25,9.83e-05,0.00016600000000000002
+v4-parallel,enum.py:<module>,1,4.02e-05,0.0012505
+v4-parallel,_parser.py:<module>,1,5.72e-05,0.0019629
+v4-parallel,pool.py:_handle_workers,1,0.0001539,0.000642
+v4-parallel,pool.py:<module>,1,3.12e-05,0.059736300000000006
+v4-parallel,contextlib.py:<module>,1,2.33e-05,0.0006102000000000001
+v4-parallel,subprocess.py:_use_posix_spawn,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,connection.py:_exhaustive_wait,116,0.0010284,0.2831504
+v4-parallel,pool.py:_terminate_pool,1,0.0001899,1.0901342
+v4-parallel,pool.py:Pool,1,2.5300000000000002e-05,2.5300000000000002e-05
+v4-parallel,pool.py:next,65,0.0010135,0.0565632
+v4-parallel,connection.py:arbitrary_address,3,1.55e-05,2.7000000000000002e-05
+v4-parallel,<frozen posixpath>:<module>,1,4.1500000000000006e-05,0.0029908
+v4-parallel,popen_spawn_win32.py:wait,1068,0.0015183,0.0092815
+v4-parallel,subprocess.py:Popen,1,1.5300000000000003e-05,2.96e-05
+v4-parallel,connection.py:_recv_bytes,67,0.0006493,0.3843729
+v4-parallel,connection.py:_get_more_data,64,0.0007027,0.3767894
+v4-parallel,traceback.py:<module>,1,3.5900000000000005e-05,0.011076800000000001
+v4-parallel,shutil.py:<module>,1,0.0004419,0.016974100000000002
+v4-parallel,spawn.py:<module>,1,1.7800000000000002e-05,3.0500000000000003e-05
+v4-parallel,subprocess.py:_args_from_interpreter_flags,16,0.00015810000000000002,0.0002792
+v4-parallel,connection.py:<module>,1,5.0100000000000005e-05,0.0292665
+v4-parallel,tempfile.py:<module>,1,3.35e-05,0.0239281
+v4-parallel,subprocess.py:<module>,1,3.7800000000000004e-05,0.0043822
+v4-parallel,connection.py:_send_bytes,85,0.00016590000000000002,1.0608941
+v4-parallel,<string>:<module>,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,reprlib.py:<module>,1,7.000000000000001e-06,2.7600000000000003e-05
+v4-parallel,typing.py:__setattr__,323,0.0002021,0.0003438
+v4-parallel,context.py:get_context,6,1.2000000000000002e-06,1.2000000000000002e-06
+v4-parallel,context.py:get_context,1,1.2000000000000002e-06,1.2000000000000002e-06
+v4-parallel,context.py:get_start_method,16,8.900000000000001e-06,8.900000000000001e-06
+v4-parallel,warnings.py:_processoptions,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,functools.py:_is_valid_dispatch_type,2,2.1000000000000002e-06,2.4000000000000003e-06
+v4-parallel,weakref.py:__init__,1,8.000000000000001e-06,1.1200000000000001e-05
+v4-parallel,typing.py:_GenericAlias,1,5.8e-06,2.15e-05
+v4-parallel,threading.py:RLock,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,threading.py:set,4,1.15e-05,5.61e-05
+v4-parallel,threading.py:Barrier,1,3.4e-06,3.4e-06
+v4-parallel,threading.py:run,3,4.3100000000000004e-05,1.0606961000000001
+v4-parallel,reprlib.py:recursive_repr,3,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,warnings.py:_OptionError,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,weakref.py:_Info,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,typing.py:__ror__,1,6.000000000000001e-07,5.69e-05
+v4-parallel,operator.py:methodcaller,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,weakref.py:KeyedRef,1,1.5e-06,1.5e-06
+v4-parallel,functools.py:_HashedSeq,1,1.3e-06,1.3e-06
+v4-parallel,warnings.py:WarningMessage,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,typing.py:_tp_cache,8,7.2000000000000005e-06,0.00011860000000000001
+v4-parallel,typing.py:_AnyMeta,1,1.2000000000000002e-06,1.2000000000000002e-06
+v4-parallel,typing.py:Any,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,typing.py:<genexpr>,6,2.5e-06,4.000000000000001e-06
+v4-parallel,typing.py:<genexpr>,2,8.000000000000001e-07,1.6000000000000001e-06
+v4-parallel,typing.py:__init__,46,3.8400000000000005e-05,0.00023850000000000002
+v4-parallel,typing.py:__init__,1,1.2000000000000002e-06,1.43e-05
+v4-parallel,typing.py:_CallableGenericAlias,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,typing.py:_CallableType,1,2.2e-06,2.01e-05
+v4-parallel,weakref.py:WeakValueDictionary,1,1.06e-05,1.06e-05
+v4-parallel,weakref.py:WeakKeyDictionary,1,1.2600000000000001e-05,1.2600000000000001e-05
+v4-parallel,functools.py:_is_union_type,2,9.2e-06,0.0084963
+v4-parallel,functools.py:singledispatchmethod,1,2.9e-06,2.9e-06
+v4-parallel,functools.py:cached_property,1,3.8e-06,3.8e-06
+v4-parallel,warnings.py:catch_warnings,1,1.4000000000000001e-06,1.4000000000000001e-06
+v4-parallel,copyreg.py:constructor,2,1.2000000000000002e-06,1.4000000000000001e-06
+v4-parallel,typing.py:<genexpr>,9,3.3e-06,2.3e-05
+v4-parallel,typing.py:Optional,1,5.3e-06,3.51e-05
+v4-parallel,context.py:Pool,1,6.5000000000000004e-06,0.0001032
+v4-parallel,typing.py:<genexpr>,24,4.2000000000000004e-06,4.2000000000000004e-06
+v4-parallel,typing.py:__hash__,2,2.1000000000000002e-06,2.7e-06
+v4-parallel,typing.py:<genexpr>,2,8.000000000000001e-07,4.4e-06
+v4-parallel,typing.py:_DeprecatedGenericAlias,1,1.1e-06,1.1e-06
+v4-parallel,_weakrefset.py:_remove,19,1.86e-05,2.4900000000000002e-05
+v4-parallel,typing.py:__eq__,15,4.4e-06,6.900000000000001e-06
+v4-parallel,main.py:<module>,1,0.0002859,1.3814037000000001
+v4-parallel,process.py:_cleanup,16,0.00010850000000000001,0.0005222
+v4-parallel,threading.py:wait,3,5.8500000000000006e-05,0.0002497
+v4-parallel,threading.py:is_alive,2,2.82e-05,6.050000000000001e-05
+v4-parallel,process.py:ident,4,4.9000000000000005e-06,5.500000000000001e-06
+v4-parallel,enum.py:_is_internal_class,4,1.2000000000000002e-06,1.6000000000000001e-06
+v4-parallel,enum.py:_check_for_existing_members_,7,1.16e-05,1.4900000000000001e-05
+v4-parallel,enum.py:_get_mixins_,14,1.58e-05,6.720000000000001e-05
+v4-parallel,enum.py:Enum,1,2.23e-05,0.00010850000000000001
+v4-parallel,enum.py:_get_value,21,1.3300000000000001e-05,1.97e-05
+v4-parallel,enum.py:Flag,1,1.4400000000000001e-05,8.87e-05
+v4-parallel,weakref.py:<module>,1,2.15e-05,0.0023438
+v4-parallel,typing.py:__getattr__,2,3.4e-06,3.4e-06
+v4-parallel,threading.py:notify,68,0.0003016,0.0006613000000000001
+v4-parallel,__init__.py:<module>,1,1.9200000000000003e-05,0.049557300000000006
+v4-parallel,threading.py:Thread,1,7.3e-06,8.5e-06
+v4-parallel,enum.py:global_enum,1,3.3e-06,9.2e-06
+v4-parallel,_weakrefset.py:add,20,4.1500000000000006e-05,5.3400000000000004e-05
+v4-parallel,enum.py:_is_descriptor,68,4.4000000000000006e-05,7.630000000000001e-05
+v4-parallel,enum.py:_is_dunder,150,6.53e-05,7.740000000000001e-05
+v4-parallel,enum.py:_is_sunder,146,5.0900000000000004e-05,6.14e-05
+v4-parallel,reduction.py:__init__,117,0.0006838,0.0009094000000000001
+v4-parallel,stats.py:StationStats,1,6e-06,6e-06
+v4-parallel,pool.py:__del__,1,1.4000000000000001e-06,1.4000000000000001e-06
+v4-parallel,pool.py:_guarded_task_generation,65,2.22e-05,2.22e-05
+v4-parallel,queue.py:Queue,1,1.3300000000000001e-05,1.3300000000000001e-05
+v4-parallel,typing.py:get_origin,2,5.8e-06,6.8e-06
+v4-parallel,threading.py:join,3,2e-05,3.15e-05
+v4-parallel,process.py:is_alive,16,4.49e-05,0.00015570000000000002
+v4-parallel,__init__.py:RegexFlag,1,3.8e-06,3.8e-06
+v4-parallel,_parser.py:opengroup,5,8.7e-06,1.39e-05
+v4-parallel,_parser.py:getuntil,2,5.500000000000001e-06,7.000000000000001e-06
+v4-parallel,pool.py:_setup_queues,1,7.7e-06,0.0037827000000000004
+v4-parallel,typing.py:_Sentinel,1,2.8000000000000003e-06,2.8000000000000003e-06
+v4-parallel,typing.py:__init_subclass__,15,3.3e-06,3.3e-06
+v4-parallel,typing.py:_Final,1,1.2000000000000002e-06,1.2000000000000002e-06
+v4-parallel,typing.py:_NotIterable,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,typing.py:__repr__,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,typing.py:__getitem__,4,4.2000000000000004e-06,0.0001243
+v4-parallel,typing.py:_TypedCacheSpecialForm,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,typing.py:_TupleType,1,1.2000000000000002e-06,1.6000000000000003e-05
+v4-parallel,typing.py:_LiteralGenericAlias,1,8.000000000000001e-07,8.000000000000001e-07
+v4-parallel,typing.py:_ConcatenateGenericAlias,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,typing.py:NamedTupleMeta,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,typing.py:<generic parameters of reveal_type>,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,typing.py:<generic parameters of __call__>,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,typing.py:<generic parameters of override>,1,5e-06,5e-06
+v4-parallel,context.py:get_start_method,3,8.000000000000001e-07,8.000000000000001e-07
+v4-parallel,context.py:__init__,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,context.py:_Popen,16,0.0002288,0.1644924
+v4-parallel,_weakrefset.py:<module>,1,1.66e-05,6.08e-05
+v4-parallel,typing.py:inner,10,1.8200000000000002e-05,0.00027350000000000003
+v4-parallel,typing.py:__init__,18,6.7e-06,6.7e-06
+v4-parallel,typing.py:ForwardRef,1,2.7e-06,2.7e-06
+v4-parallel,typing.py:_is_unpacked_typevartuple,7,3.8e-06,1.7500000000000002e-05
+v4-parallel,typing.py:_is_typevar_like,1,6.000000000000001e-07,8.000000000000001e-07
+v4-parallel,typing.py:_is_dunder,335,9.15e-05,0.0001488
+v4-parallel,typing.py:copy_with,1,1.8000000000000001e-06,1.4900000000000001e-05
+v4-parallel,typing.py:copy_with,1,2.0000000000000003e-06,1.6100000000000002e-05
+v4-parallel,typing.py:_UnionGenericAlias,1,1.9e-06,1.9e-06
+v4-parallel,typing.py:_UnpackGenericAlias,1,2.6e-06,2.6e-06
+v4-parallel,typing.py:BinaryIO,1,2.9e-06,4.2800000000000004e-05
+v4-parallel,__init__.py:<genexpr>,38,9e-06,1.95e-05
+v4-parallel,context.py:DefaultContext,1,2.6e-06,2.6e-06
+v4-parallel,threading.py:notify_all,4,7.100000000000001e-06,3.29e-05
+v4-parallel,process.py:join,4,4.19e-05,0.006241900000000001
+v4-parallel,_parser.py:checkgroupname,2,2.3e-06,3.2000000000000003e-06
+v4-parallel,pool.py:_repopulate_pool,1,5.600000000000001e-06,0.16587590000000002
+v4-parallel,pool.py:_set_length,1,3.9e-06,8.7e-06
+v4-parallel,typing.py:__getattr__,12,1.3100000000000002e-05,2.08e-05
+v4-parallel,typing.py:__init__,36,7.08e-05,0.0003546
+v4-parallel,typing.py:__getitem_inner__,1,1.9e-06,2.04e-05
+v4-parallel,typing.py:TextIO,1,6.7e-06,4.49e-05
+v4-parallel,threading.py:daemon,3,8.5e-06,1.0300000000000001e-05
+v4-parallel,_colorize.py:<module>,1,2.47e-05,7.31e-05
+v4-parallel,typing.py:_TypingEllipsis,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,context.py:TimeoutError,1,2.0000000000000002e-07,2.0000000000000002e-07
+v4-parallel,context.py:ProcessError,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,context.py:BufferTooShort,1,3.0000000000000004e-07,3.0000000000000004e-07
+v4-parallel,context.py:AuthenticationError,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,typing.py:_ProtocolMeta,1,2.6e-06,2.6e-06
+v4-parallel,typing.py:SupportsAbs,1,1.3e-06,1.5e-06
+v4-parallel,typing.py:<generic parameters of SupportsAbs>,1,4.000000000000001e-06,0.0001162
+v4-parallel,typing.py:SupportsRound,1,2.0000000000000003e-06,2.2e-06
+v4-parallel,typing.py:<generic parameters of SupportsRound>,1,2.9e-06,9.22e-05
+v4-parallel,typing.py:NewType,1,2.2e-06,2.2e-06
+v4-parallel,threading.py:Semaphore,1,1.6000000000000001e-06,1.6000000000000001e-06
+v4-parallel,threading.py:BoundedSemaphore,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,threading.py:__init__,4,1.3700000000000001e-05,3.16e-05
+v4-parallel,process.py:_check_closed,2808,0.00038280000000000003,0.00038280000000000003
+v4-parallel,process.py:name,16,1.3100000000000002e-05,1.7e-05
+v4-parallel,process.py:daemon,16,7.000000000000001e-06,7.000000000000001e-06
+v4-parallel,process.py:_ParentProcess,1,1.6000000000000001e-06,1.6000000000000001e-06
+v4-parallel,enum.py:property,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,enum.py:<genexpr>,8,3.2000000000000003e-06,3.5000000000000004e-06
+v4-parallel,enum.py:<genexpr>,37,7.3e-06,7.3e-06
+v4-parallel,enum.py:_add_alias_,7,7.7e-06,4.08e-05
+v4-parallel,pickle.py:_Framer,1,3.4e-06,3.4e-06
+v4-parallel,copyreg.py:<module>,1,1.8200000000000002e-05,2.7300000000000003e-05
+v4-parallel,enum.py:__call__,7,9.600000000000001e-06,1.3700000000000001e-05
+v4-parallel,enum.py:__and__,7,2.4500000000000003e-05,5.7900000000000005e-05
+v4-parallel,_compiler.py:_generate_overlap_table,1,1.4000000000000001e-06,1.6000000000000001e-06
+v4-parallel,_constants.py:_makecodes,3,4.13e-05,0.0001082
+v4-parallel,pool.py:_join_exited_workers,57,0.0006680000000000001,0.0102123
+v4-parallel,typing.py:<genexpr>,16,5.500000000000001e-06,5.500000000000001e-06
+v4-parallel,typing.py:Protocol,1,1.3e-06,1.3e-06
+v4-parallel,context.py:Lock,3,1.32e-05,0.0017884
+v4-parallel,typing.py:SupportsInt,1,2.4000000000000003e-06,3e-06
+v4-parallel,typing.py:SupportsFloat,1,1.8000000000000001e-06,2.0000000000000003e-06
+v4-parallel,typing.py:SupportsComplex,1,1.1e-06,1.3e-06
+v4-parallel,typing.py:SupportsBytes,1,1.2000000000000002e-06,1.4000000000000001e-06
+v4-parallel,typing.py:SupportsIndex,1,1.1e-06,1.5e-06
+v4-parallel,typing.py:_TypedDictMeta,1,4.800000000000001e-06,4.800000000000001e-06
+v4-parallel,typing.py:_IdentityCallable,1,1.5e-06,1.9e-06
+v4-parallel,context.py:SimpleQueue,3,1.88e-05,0.0038363000000000004
+v4-parallel,context.py:reducer,1,7.000000000000001e-07,1.0000000000000002e-06
+v4-parallel,context.py:Process,1,2.2e-06,2.2e-06
+v4-parallel,context.py:SpawnProcess,1,3.2000000000000003e-06,3.2000000000000003e-06
+v4-parallel,threading.py:__enter__,137,0.0001495,0.0002572
+v4-parallel,threading.py:__exit__,137,0.0001745,0.00022360000000000001
+v4-parallel,threading.py:_release_save,59,5.1800000000000005e-05,6.57e-05
+v4-parallel,threading.py:_acquire_restore,59,0.0001554,0.00022190000000000003
+v4-parallel,threading.py:Timer,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,threading.py:_DeleteDummyThreadOnDel,1,2.1000000000000002e-06,2.1000000000000002e-06
+v4-parallel,threading.py:_DummyThread,1,1.1e-06,1.1e-06
+v4-parallel,process.py:<genexpr>,32,2.3e-05,2.3e-05
+v4-parallel,signal.py:decorator,3,4.000000000000001e-06,4.000000000000001e-06
+v4-parallel,enum.py:auto,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,enum.py:__set_name__,3,2.2e-06,2.2e-06
+v4-parallel,typing.py:__init__,9,1.5300000000000003e-05,7.48e-05
+v4-parallel,threading.py:Condition,1,2.0000000000000003e-06,2.0000000000000003e-06
+v4-parallel,process.py:sentinel,1824,0.0006078,0.0007896
+v4-parallel,__future__.py:<module>,1,1.01e-05,3.21e-05
+v4-parallel,pool.py:_repopulate_pool_static,1,0.0001953,0.1658703
+v4-parallel,threading.py:_make_invoke_excepthook,4,9e-06,9e-06
+v4-parallel,signal.py:<lambda>,30,1.46e-05,2.36e-05
+v4-parallel,context.py:assert_spawning,64,3.37e-05,8.280000000000001e-05
+v4-parallel,threading.py:_RLock,1,5.3e-06,5.3e-06
+v4-parallel,threading.py:_bootstrap,3,0.0013927000000000002,1.0607382
+v4-parallel,threading.py:_delete,3,1.1000000000000001e-05,1.3100000000000002e-05
+v4-parallel,threading.py:current_thread,12,1.34e-05,1.7500000000000002e-05
+v4-parallel,enum.py:__init__,7,9.800000000000001e-06,9.800000000000001e-06
+v4-parallel,_parser.py:Tokenizer,1,2.7e-06,2.7e-06
+v4-parallel,pool.py:terminate,1,4.35e-05,1.2600336
+v4-parallel,pool.py:ApplyResult,1,8.400000000000001e-06,8.400000000000001e-06
+v4-parallel,context.py:SpawnContext,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,context.py:get_spawning_popen,160,6.35e-05,0.0001177
+v4-parallel,context.py:set_spawning_popen,32,5.8e-05,5.8e-05
+v4-parallel,threading.py:is_set,11,2.7e-06,2.7e-06
+v4-parallel,process.py:name,32,1.95e-05,1.95e-05
+v4-parallel,process.py:authkey,16,5.9e-06,5.9e-06
+v4-parallel,threading.py:_newname,3,6.7e-06,6.7e-06
+v4-parallel,threading.py:_set_ident,3,2.7e-06,4.000000000000001e-06
+v4-parallel,threading.py:_set_native_id,4,3.7e-06,6.5000000000000004e-06
+v4-parallel,process.py:AuthenticationString,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,threading.py:_MainThread,1,3.0000000000000004e-07,3.0000000000000004e-07
+v4-parallel,process.py:_MainProcess,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,enum.py:nonmember,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,enum.py:member,1,8.000000000000001e-07,8.000000000000001e-07
+v4-parallel,enum.py:_is_single_bit,25,7.3e-06,7.3e-06
+v4-parallel,enum.py:_not_given,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,enum.py:_auto_null,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,enum.py:_proto_member,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,enum.py:value,3,1.1e-06,1.1e-06
+v4-parallel,enum.py:_generate_next_value_,4,1.7e-06,2.6e-06
+v4-parallel,enum.py:_simple_enum,8,3.5000000000000004e-06,3.5000000000000004e-06
+v4-parallel,enum.py:EnumCheck,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,enum.py:verify,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,reduction.py:register,7,3.4e-06,3.4e-06
+v4-parallel,reduction.py:DupHandle,1,1.5e-06,1.5e-06
+v4-parallel,pickle.py:_Stop,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,reduction.py:_C,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,__init__.py:Scanner,1,1.4000000000000001e-06,1.4000000000000001e-06
+v4-parallel,threading.py:BrokenBarrierError,1,3.0000000000000004e-07,3.0000000000000004e-07
+v4-parallel,process.py:current_process,35,6.7e-06,6.7e-06
+v4-parallel,signal.py:<lambda>,31,4.2000000000000004e-06,4.2000000000000004e-06
+v4-parallel,signal.py:_wraps,3,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,pickle.py:PickleError,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,enum.py:__init__,4,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,enum.py:__init__,4,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,enum.py:<lambda>,42,5.2e-06,5.2e-06
+v4-parallel,pickle.py:PicklingError,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,pickle.py:UnpicklingError,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,enum.py:ReprEnum,1,1.9e-06,1.59e-05
+v4-parallel,enum.py:IntEnum,1,2.0000000000000003e-06,1.6100000000000002e-05
+v4-parallel,enum.py:IntFlag,1,1.4000000000000001e-06,1.52e-05
+v4-parallel,__init__.py:_ZeroSentinel,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,__init__.py:compile,6,5.1e-06,0.0019004000000000002
+v4-parallel,socket.py:_GiveupOnSendfile,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,threading.py:_is_owned,127,0.0001022,0.0001874
+v4-parallel,process.py:exitcode,928,0.0057184,0.7290532000000001
+v4-parallel,enum.py:__delattr__,36,3.29e-05,3.29e-05
+v4-parallel,enum.py:__setattr__,118,0.0001258,0.00014680000000000002
+v4-parallel,reduction.py:dumps,85,0.00020510000000000003,0.0009893
+v4-parallel,reduction.py:ForkingPickler,1,5.500000000000001e-06,5.500000000000001e-06
+v4-parallel,reduction.py:AbstractReducer,1,2.1000000000000002e-06,2.1000000000000002e-06
+v4-parallel,_compiler.py:_get_iscased,16,2.5e-06,2.5e-06
+v4-parallel,threading.py:Event,1,4.1000000000000006e-06,4.1000000000000006e-06
+v4-parallel,threading.py:daemon,6,4.2000000000000004e-06,4.2000000000000004e-06
+v4-parallel,process.py:terminate,16,3.5300000000000004e-05,0.0015843
+v4-parallel,process.py:__reduce__,32,0.0002179,0.0003084
+v4-parallel,enum.py:EnumDict,1,3.2000000000000003e-06,6.200000000000001e-06
+v4-parallel,enum.py:FlagBoundary,1,7.3e-06,8.14e-05
+v4-parallel,enum.py:__init__,58,5e-06,5e-06
+v4-parallel,process.py:__init__,1,4.3e-06,1.73e-05
+v4-parallel,enum.py:_is_private,146,7.75e-05,0.0001071
+v4-parallel,enum.py:__prepare__,7,1.9e-05,0.0001099
+v4-parallel,reduction.py:duplicate,32,3.9800000000000005e-05,0.00010690000000000001
+v4-parallel,_compiler.py:_simple,14,7.6e-06,2.05e-05
+v4-parallel,_parser.py:__getitem__,236,7.64e-05,0.0001043
+v4-parallel,selectors.py:SelectSelector,1,2.3e-06,2.3e-06
+v4-parallel,pool.py:_wait_for_updates,57,0.009848500000000001,0.6310520000000001
+v4-parallel,textwrap.py:<module>,1,6.5000000000000004e-06,0.0016469000000000002
+v4-parallel,connection.py:Connection,1,4.6e-06,4.6e-06
+v4-parallel,reduction.py:dump,32,0.00025990000000000003,0.0043274
+v4-parallel,enum.py:__iter__,6,4.6e-06,4.6e-06
+v4-parallel,enum.py:__members__,7,4.5e-06,4.5e-06
+v4-parallel,enum.py:StrEnum,1,3.6000000000000003e-06,2.4900000000000002e-05
+v4-parallel,pickle.py:_Unframer,1,5.4e-06,5.4e-06
+v4-parallel,struct.py:<module>,1,1.58e-05,0.0002153
+v4-parallel,__init__.py:match,106,4.43e-05,0.00032080000000000005
+v4-parallel,_compiler.py:_combine_flags,11,2.6e-06,2.6e-06
+v4-parallel,_compiler.py:isstring,16,5.500000000000001e-06,7.000000000000001e-06
+v4-parallel,_parser.py:groups,32,7.000000000000001e-06,1.02e-05
+v4-parallel,_parser.py:__init__,50,9.5e-06,9.5e-06
+v4-parallel,_parser.py:__len__,91,1.93e-05,2.78e-05
+v4-parallel,_constants.py:PatternError,1,1.3e-06,1.3e-06
+v4-parallel,_constants.py:_NamedIntConstant,1,1.2000000000000002e-06,1.2000000000000002e-06
+v4-parallel,_compat_pickle.py:<genexpr>,42,5.2e-06,5.2e-06
+v4-parallel,_compat_pickle.py:<genexpr>,86,7.000000000000001e-06,7.000000000000001e-06
+v4-parallel,_parser.py:__init__,9,3.8e-06,3.8e-06
+v4-parallel,_parser.py:SubPattern,1,3.7e-06,3.7e-06
+v4-parallel,_parser.py:tell,78,2.23e-05,3.0500000000000003e-05
+v4-parallel,_parser.py:__init__,9,9.2e-06,1.6000000000000003e-05
+v4-parallel,_parser.py:closegroup,5,2.8000000000000003e-06,3.61e-05
+v4-parallel,_parser.py:State,1,4.3e-06,4.3e-06
+v4-parallel,_parser.py:append,61,1.66e-05,2.5300000000000002e-05
+v4-parallel,_parser.py:match,213,3.4500000000000005e-05,4.6500000000000005e-05
+v4-parallel,_parser.py:get,512,0.000111,0.0001878
+v4-parallel,_parser.py:_uniq,21,1.6000000000000003e-05,2.9400000000000003e-05
+v4-parallel,_constants.py:__new__,76,5.1500000000000005e-05,6.390000000000001e-05
+v4-parallel,selectors.py:_SelectorMapping,1,3e-06,3e-06
+v4-parallel,pool.py:_PoolCache,1,1.7e-06,1.7e-06
+v4-parallel,pool.py:_check_running,2,1.56e-05,1.56e-05
+v4-parallel,pool.py:IMapIterator,1,3.4e-06,3.4e-06
+v4-parallel,__init__.py:escape,1,4.1000000000000006e-06,6.5000000000000004e-06
+v4-parallel,_compiler.py:_mk_bitmap,6,2.68e-05,3.03e-05
+v4-parallel,_compiler.py:_code,9,2.46e-05,0.0006172
+v4-parallel,selectors.py:_can_use,4,1.2000000000000002e-06,1.6000000000000001e-06
+v4-parallel,traceback.py:TracebackException,1,5.4e-06,5.4e-06
+v4-parallel,_colorize.py:ANSIColors,1,3e-06,3e-06
+v4-parallel,_parser.py:__setitem__,17,9.4e-06,1.3800000000000002e-05
+v4-parallel,stats.py:min,411,7.21e-05,7.21e-05
+v4-parallel,stats.py:max,411,7.280000000000001e-05,7.280000000000001e-05
+v4-parallel,stats.py:<module>,1,4.000000000000001e-06,0.0023244000000000003
+v4-parallel,__future__.py:__init__,10,2.4000000000000003e-06,2.4000000000000003e-06
+v4-parallel,pool.py:RemoteTraceback,1,1.1e-06,1.1e-06
+v4-parallel,pool.py:ExceptionWithTraceback,1,1.5e-06,1.5e-06
+v4-parallel,pool.py:Process,16,6.26e-05,0.00039850000000000004
+v4-parallel,pool.py:__enter__,1,3.7e-06,1.8e-05
+v4-parallel,pool.py:__exit__,1,1.54e-05,1.3214946
+v4-parallel,pool.py:MapResult,1,1.3e-06,1.3e-06
+v4-parallel,pool.py:IMapUnorderedIterator,1,1.1e-06,1.1e-06
+v4-parallel,traceback.py:_Sentinel,1,8.000000000000001e-07,8.000000000000001e-07
+v4-parallel,socket.py:<lambda>,225,5.7400000000000006e-05,9.900000000000001e-05
+v4-parallel,socket.py:<lambda>,226,5.9000000000000004e-05,0.0001
+v4-parallel,socket.py:<lambda>,227,5.64e-05,9.66e-05
+v4-parallel,socket.py:<lambda>,228,5.8200000000000005e-05,0.00010020000000000001
+v4-parallel,selectors.py:_BaseSelectorImpl,1,1.6000000000000001e-06,1.6000000000000001e-06
+v4-parallel,stats.py:__repr__,411,0.0005714,0.0010896
+v4-parallel,queue.py:ShutDown,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,queue.py:Full,1,8.000000000000001e-07,8.000000000000001e-07
+v4-parallel,subprocess.py:SubprocessError,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,socket.py:SocketIO,1,4.5e-06,4.5e-06
+v4-parallel,selectors.py:_PollLikeSelector,1,3.2000000000000003e-06,3.2000000000000003e-06
+v4-parallel,stats.py:mean,411,0.0001598,0.0003733
+v4-parallel,pool.py:__delitem__,1,9.7e-06,5.19e-05
+v4-parallel,pool.py:_get_sentinels,1,1.9e-06,1.9e-06
+v4-parallel,pool.py:_get_worker_sentinels,57,0.0004394,0.0016763000000000001
+v4-parallel,pool.py:_maintain_pool,57,0.0006314000000000001,0.0363641
+v4-parallel,queue.py:_PySimpleQueue,1,4.4e-06,4.4e-06
+v4-parallel,traceback.py:StackSummary,1,5.9e-06,5.9e-06
+v4-parallel,linecache.py:<module>,1,1.2600000000000001e-05,1.2600000000000001e-05
+v4-parallel,subprocess.py:_optim_args_from_interpreter_flags,16,1.5100000000000001e-05,1.5100000000000001e-05
+v4-parallel,selectors.py:BaseSelector,1,4.800000000000001e-06,5.7000000000000005e-06
+v4-parallel,traceback.py:FrameSummary,1,8.1e-06,8.1e-06
+v4-parallel,fnmatch.py:<module>,1,1.7e-05,0.0032587000000000002
+v4-parallel,_compression.py:DecompressReader,1,4.2000000000000004e-06,4.2000000000000004e-06
+v4-parallel,_compression.py:<module>,1,4.6e-06,7.15e-05
+v4-parallel,__future__.py:_Feature,1,1.9e-06,1.9e-06
+v4-parallel,pool.py:MaybeEncodingError,1,1.8000000000000001e-06,1.8000000000000001e-06
+v4-parallel,pool.py:__init__,1,2.5e-06,2.5e-06
+v4-parallel,queue.py:PriorityQueue,1,1.3e-06,1.3e-06
+v4-parallel,queue.py:LifoQueue,1,4.800000000000001e-06,4.800000000000001e-06
+v4-parallel,traceback.py:_ExceptionPrintContext,1,1.6000000000000001e-06,1.6000000000000001e-06
+v4-parallel,contextlib.py:contextmanager,1,2.8000000000000003e-06,1.4000000000000001e-05
+v4-parallel,contextlib.py:closing,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,contextlib.py:aclosing,1,1.6000000000000001e-06,1.6000000000000001e-06
+v4-parallel,contextlib.py:_RedirectStream,1,1.3e-06,1.3e-06
+v4-parallel,contextlib.py:suppress,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,pool.py:__iter__,1,3.0000000000000004e-07,3.0000000000000004e-07
+v4-parallel,connection.py:_ConnectionBase,1,1.16e-05,1.16e-05
+v4-parallel,subprocess.py:CompletedProcess,1,5.9e-06,5.9e-06
+v4-parallel,pool.py:ThreadPool,1,4.6e-06,4.6e-06
+v4-parallel,contextlib.py:AbstractContextManager,1,1.0300000000000001e-05,1.0700000000000001e-05
+v4-parallel,contextlib.py:AbstractAsyncContextManager,1,4.5e-06,4.800000000000001e-06
+v4-parallel,contextlib.py:_BaseExitStack,1,1.09e-05,1.09e-05
+v4-parallel,contextlib.py:AsyncExitStack,1,4.1000000000000006e-06,4.1000000000000006e-06
+v4-parallel,util.py:sub_debug,17,3.6000000000000003e-06,3.6000000000000003e-06
+v4-parallel,util.py:debug,41,1.18e-05,1.18e-05
+v4-parallel,util.py:Finalize,1,2.4000000000000003e-06,2.4000000000000003e-06
+v4-parallel,subprocess.py:CalledProcessError,1,2.7e-06,3.4e-06
+v4-parallel,subprocess.py:TimeoutExpired,1,1.8000000000000001e-06,2.9e-06
+v4-parallel,subprocess.py:__init__,16,1.36e-05,1.36e-05
+v4-parallel,connection.py:poll,60,0.0056589000000000006,0.0308468
+v4-parallel,connection.py:recv_bytes,2,2.47e-05,0.00012900000000000002
+v4-parallel,lzma.py:LZMAFile,1,9.800000000000001e-06,9.800000000000001e-06
+v4-parallel,connection.py:__init__,6,6.4000000000000006e-06,6.4000000000000006e-06
+v4-parallel,connection.py:recv,65,0.011375900000000001,0.4565729
+v4-parallel,connection.py:_poll,60,0.000778,0.0051142
+v4-parallel,contextlib.py:ContextDecorator,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,contextlib.py:AsyncContextDecorator,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,contextlib.py:_GeneratorContextManagerBase,1,8.000000000000001e-07,8.000000000000001e-07
+v4-parallel,contextlib.py:_GeneratorContextManager,1,2.1000000000000002e-06,2.1000000000000002e-06
+v4-parallel,contextlib.py:_AsyncGeneratorContextManager,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,util.py:_platform_supports_abstract_sockets,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,contextlib.py:redirect_stdout,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,contextlib.py:redirect_stderr,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,util.py:ForkAwareLocal,1,1.1e-06,1.1e-06
+v4-parallel,connection.py:readable,128,1.98e-05,1.98e-05
+v4-parallel,connection.py:writable,128,1.58e-05,1.58e-05
+v4-parallel,connection.py:ConnectionWrapper,1,1.4000000000000001e-06,1.4000000000000001e-06
+v4-parallel,connection.py:XmlListener,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,contextlib.py:nullcontext,1,1.2000000000000002e-06,1.2000000000000002e-06
+v4-parallel,subprocess.py:Handle,1,2.5e-06,2.5e-06
+v4-parallel,connection.py:__del__,6,9.3e-06,4.8e-05
+v4-parallel,connection.py:_check_readable,127,4.0300000000000004e-05,4.0300000000000004e-05
+v4-parallel,connection.py:_check_writable,85,1.23e-05,1.23e-05
+v4-parallel,connection.py:fileno,237,0.0001855,0.0002611
+v4-parallel,connection.py:PipeListener,1,4.800000000000001e-06,4.800000000000001e-06
+v4-parallel,tempfile.py:_TemporaryFileWrapper,1,2.4000000000000003e-06,2.4000000000000003e-06
+v4-parallel,random.py:SystemRandom,1,2.5e-06,2.5e-06
+v4-parallel,connection.py:send,80,0.000213,1.0618567
+v4-parallel,tempfile.py:rng,3,5.8e-06,2.0700000000000002e-05
+v4-parallel,tempfile.py:TemporaryDirectory,1,7.8e-06,7.8e-06
+v4-parallel,bz2.py:<module>,1,1.2400000000000002e-05,0.0042776
+v4-parallel,queues.py:__getstate__,32,5.4300000000000005e-05,9.470000000000001e-05
+v4-parallel,synchronize.py:Barrier,1,2.9e-06,3.8e-06
+v4-parallel,popen_spawn_win32.py:_path_eq,17,9e-06,1.97e-05
+v4-parallel,spawn.py:set_executable,1,2.5e-06,4.1000000000000006e-06
+v4-parallel,connection.py:reduce_pipe_connection,64,0.0002817,0.0012001000000000002
+v4-parallel,queues.py:<module>,1,1.79e-05,7.340000000000001e-05
+v4-parallel,contextlib.py:ExitStack,1,1.2000000000000002e-06,1.2000000000000002e-06
+v4-parallel,contextlib.py:chdir,1,4.1000000000000006e-06,4.1000000000000006e-06
+v4-parallel,util.py:ForkAwareThreadLock,1,2.5e-06,2.5e-06
+v4-parallel,subprocess.py:STARTUPINFO,1,1.3e-06,1.3e-06
+v4-parallel,connection.py:_check_closed,449,0.00017020000000000002,0.00017020000000000002
+v4-parallel,tempfile.py:_RandomNameSequence,1,3.2000000000000003e-06,3.2000000000000003e-06
+v4-parallel,connection.py:SocketListener,1,1.1e-06,1.1e-06
+v4-parallel,connection.py:<genexpr>,6,2.6e-06,3.3e-06
+v4-parallel,connection.py:<genexpr>,170,7.180000000000001e-05,7.180000000000001e-05
+v4-parallel,random.py:Random,1,8.400000000000001e-06,8.400000000000001e-06
+v4-parallel,queues.py:get,2,1.1700000000000001e-05,0.0001487
+v4-parallel,shutil.py:Error,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,shutil.py:SameFileError,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,shutil.py:SpecialFileError,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,shutil.py:ExecError,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,shutil.py:ReadError,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,shutil.py:RegistryError,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,shutil.py:_GiveupOnFastCopy,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,spawn.py:get_executable,32,5.500000000000001e-06,5.500000000000001e-06
+v4-parallel,connection.py:_close,6,3.6000000000000003e-06,3.8700000000000006e-05
+v4-parallel,connection.py:PipeConnection,1,2.3e-06,2.3e-06
+v4-parallel,connection.py:Listener,1,3.7e-06,3.7e-06
+v4-parallel,tempfile.py:__next__,3,8.8e-06,5.6800000000000005e-05
+v4-parallel,synchronize.py:Condition,1,3.1000000000000004e-06,3.1000000000000004e-06
+v4-parallel,queues.py:SimpleQueue,1,4.3e-06,4.3e-06
+v4-parallel,popen_spawn_win32.py:duplicate_for_child,32,5.83e-05,0.00018010000000000001
+v4-parallel,spawn.py:_check_not_importing_main,16,3.16e-05,4.2300000000000005e-05
+v4-parallel,lzma.py:<module>,1,2.78e-05,0.0020302000000000002
+v4-parallel,tempfile.py:_TemporaryFileCloser,1,2.0000000000000003e-06,2.0000000000000003e-06
+v4-parallel,synchronize.py:_make_methods,3,2.1000000000000002e-06,2.1000000000000002e-06
+v4-parallel,_compression.py:BaseStream,1,1.2000000000000002e-06,1.2000000000000002e-06
+v4-parallel,random.py:__init__,2,5.1e-06,3.18e-05
+v4-parallel,queues.py:empty,59,0.004406500000000001,0.5336257
+v4-parallel,synchronize.py:__enter__,2,4.7e-06,6.5000000000000004e-06
+v4-parallel,synchronize.py:__exit__,2,3e-06,4.2000000000000004e-06
+v4-parallel,synchronize.py:Semaphore,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,popen_spawn_win32.py:<genexpr>,96,5.2100000000000006e-05,5.2100000000000006e-05
+v4-parallel,spawn.py:<genexpr>,48,4.9500000000000004e-05,4.9500000000000004e-05
+v4-parallel,popen_spawn_win32.py:terminate,16,2.72e-05,0.0015427000000000001
+v4-parallel,bz2.py:BZ2File,1,9.2e-06,9.2e-06
+v4-parallel,random.py:__init_subclass__,1,2.1000000000000002e-06,2.1000000000000002e-06
+v4-parallel,queues.py:Queue,1,1.2400000000000002e-05,1.2400000000000002e-05
+v4-parallel,popen_spawn_win32.py:poll,1064,0.0006632000000000001,0.0037885
+v4-parallel,synchronize.py:BoundedSemaphore,1,8.000000000000001e-07,8.000000000000001e-07
+v4-parallel,synchronize.py:Lock,1,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,synchronize.py:RLock,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,queues.py:__init__,3,1.48e-05,0.0020046
+v4-parallel,queues.py:put,5,0.0002034,0.0005024000000000001
+v4-parallel,locale.py:<module>,1,0.0001573,0.0006015
+v4-parallel,connection.py:wait,116,0.0025563,0.2277683
+v4-parallel,random.py:choices,3,1.73e-05,2.58e-05
+v4-parallel,random.py:<module>,1,4.16e-05,0.0020331
+v4-parallel,synchronize.py:__init__,3,2.8000000000000003e-05,9.89e-05
+v4-parallel,spawn.py:get_preparation_data,16,0.00025110000000000003,0.000669
+v4-parallel,bisect.py:<module>,1,5.500000000000001e-06,6.890000000000001e-05
+v4-parallel,synchronize.py:_make_name,3,6.4000000000000006e-06,6.720000000000001e-05
+v4-parallel,synchronize.py:SemLock,1,5.600000000000001e-06,5.600000000000001e-06
+v4-parallel,queues.py:JoinableQueue,1,1.1e-06,1.1e-06
+v4-parallel,synchronize.py:__init__,3,4.3e-06,0.0001032
+v4-parallel,popen_spawn_win32.py:_close_handles,16,2.2400000000000002e-05,0.001013
+v4-parallel,popen_spawn_win32.py:Popen,1,3.9e-06,3.9e-06
+v4-parallel,synchronize.py:Event,1,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,<built-in method __new__ of type object at 0x00007FFAE62E48B0>,321,0.0011211,0.0014308
+v4-parallel,<built-in method _abc._abc_init>,44,0.00018150000000000002,0.00018150000000000002
+v4-parallel,<built-in method _abc._abc_register>,2,4.7e-06,2.5600000000000002e-05
+v4-parallel,<built-in method _abc._abc_subclasscheck>,2,1.7e-05,1.86e-05
+v4-parallel,<method 'append' of 'collections.deque' objects>,123,7.38e-05,7.38e-05
+v4-parallel,<method 'popleft' of 'collections.deque' objects>,121,0.00017790000000000001,0.00017790000000000001
+v4-parallel,<method 'remove' of 'collections.deque' objects>,59,4.4500000000000004e-05,4.4500000000000004e-05
+v4-parallel,<method 'dump' of '_pickle.Pickler' objects>,117,0.0018974,0.0039003
+v4-parallel,<built-in method _pickle.loads>,67,0.042996200000000005,0.042996200000000005
+v4-parallel,<method 'random' of '_random.Random' objects>,24,3e-06,3e-06
+v4-parallel,<function Random.seed at 0x000001D45C11F740>,2,1.45e-05,1.45e-05
+v4-parallel,<method 'match' of 're.Pattern' objects>,107,5.5100000000000004e-05,5.5100000000000004e-05
+v4-parallel,<built-in method _sre.compile>,9,1.04e-05,1.04e-05
+v4-parallel,<built-in method _weakref._remove_dead_weakref>,119,3.55e-05,3.55e-05
+v4-parallel,<built-in method atexit.register>,1,5.000000000000001e-07,5.000000000000001e-07
+v4-parallel,<built-in method math.exp>,1,3.6000000000000003e-06,3.6000000000000003e-06
+v4-parallel,<built-in method math.floor>,24,5e-06,5e-06
+v4-parallel,<built-in method math.log>,2,8.000000000000001e-07,8.000000000000001e-07
+v4-parallel,<built-in method math.sqrt>,1,1.5e-06,1.5e-06
+v4-parallel,<built-in method nt.stat>,339,0.0591109,0.0591109
+v4-parallel,<built-in method nt.getcwd>,17,3.3100000000000005e-05,3.3100000000000005e-05
+v4-parallel,<built-in method nt.listdir>,3,0.0008304,0.0008304
+v4-parallel,<built-in method nt.getpid>,172,8.290000000000001e-05,8.290000000000001e-05
+v4-parallel,<built-in method nt._getfullpathname>,2,3.5000000000000004e-06,3.5000000000000004e-06
+v4-parallel,<built-in method nt._path_splitroot>,63,8.31e-05,8.31e-05
+v4-parallel,<built-in method nt._path_normpath>,18,1.81e-05,1.81e-05
+v4-parallel,<built-in method nt.urandom>,4,1.59e-05,1.59e-05
+v4-parallel,<built-in method nt.cpu_count>,2,8.7e-06,8.7e-06
+v4-parallel,<built-in method nt.fspath>,189,4.07e-05,4.07e-05
+v4-parallel,<method 'acquire' of '_thread.lock' objects>,304,0.037771400000000004,0.0475796
+v4-parallel,<method 'release' of '_thread.lock' objects>,118,0.0002313,0.0002313
+v4-parallel,<method '__enter__' of '_thread.lock' objects>,137,0.0001077,0.0001077
+v4-parallel,<method '__exit__' of '_thread.lock' objects>,137,4.91e-05,4.91e-05
+v4-parallel,<method '__exit__' of '_thread.RLock' objects>,248,6.170000000000001e-05,6.170000000000001e-05
+v4-parallel,<built-in method _thread.start_joinable_thread>,3,0.00013130000000000002,0.00013130000000000002
+v4-parallel,<built-in method _thread.daemon_threads_allowed>,3,1.0000000000000002e-06,1.0000000000000002e-06
+v4-parallel,<built-in method _thread.allocate_lock>,140,9.850000000000001e-05,9.850000000000001e-05
+v4-parallel,<built-in method _thread.get_ident>,256,4.92e-05,4.92e-05
+v4-parallel,<built-in method _thread.get_native_id>,4,2.8000000000000003e-06,2.8000000000000003e-06
+v4-parallel,<built-in method _thread._make_thread_handle>,1,7.000000000000001e-07,7.000000000000001e-07
+v4-parallel,<built-in method _thread._get_main_thread_ident>,1,4.0000000000000003e-07,4.0000000000000003e-07
+v4-parallel,<method 'join' of '_thread._ThreadHandle' objects>,3,9.2e-06,9.2e-06
+v4-parallel,<method 'is_done' of '_thread._ThreadHandle' objects>,2,3.1700000000000005e-05,3.1700000000000005e-05
+v4-parallel,<method 'write' of '_io.BytesIO' objects>,131,0.00048510000000000003,0.00048510000000000003
+v4-parallel,<method 'getbuffer' of '_io.BytesIO' objects>,150,0.0002325,0.0002325
+v4-parallel,<method 'getvalue' of '_io.BytesIO' objects>,2,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,<method 'read' of '_io.BufferedReader' objects>,57,0.0035128000000000004,0.0035128000000000004
+v4-parallel,<method 'readline' of '_io.BufferedReader' objects>,64,0.0010619000000000002,0.0010619000000000002
+v4-parallel,<method 'seek' of '_io.BufferedReader' objects>,67,0.0001675,0.0001675
+v4-parallel,<method 'tell' of '_io.BufferedReader' objects>,66,9.190000000000001e-05,9.190000000000001e-05
+v4-parallel,<method '__exit__' of '_io._IOBase' objects>,73,0.0016633000000000002,0.0016633000000000002
+v4-parallel,<built-in method _io.open>,17,0.0004197,0.0004197
+v4-parallel,<built-in method _io.open_code>,58,0.0371413,0.0371413
+v4-parallel,<method 'GetOverlappedResult' of '_winapi.Overlapped' objects>,392,0.0009123,0.0008883000000000001
+v4-parallel,<method 'getbuffer' of '_winapi.Overlapped' objects>,131,5.16e-05,5.16e-05
+v4-parallel,<method 'cancel' of '_winapi.Overlapped' objects>,169,0.0012312,0.0012312
+v4-parallel,<built-in method _winapi.CloseHandle>,118,0.0011697,0.0011697
+v4-parallel,<built-in method _winapi.ConnectNamedPipe>,3,2.51e-05,2.51e-05
+v4-parallel,<built-in method _winapi.CreateFile>,3,2.15e-05,2.15e-05
+v4-parallel,<built-in method _winapi.CreateNamedPipe>,3,6.83e-05,6.83e-05
+v4-parallel,<built-in method _winapi.CreatePipe>,16,0.0005112000000000001,0.0005112000000000001
+v4-parallel,<built-in method _winapi.CreateProcess>,16,0.1472516,0.1472516
+v4-parallel,<built-in method _winapi.DuplicateHandle>,96,0.0001705,0.0001705
+v4-parallel,<built-in method _winapi.GetCurrentProcess>,96,2.7600000000000003e-05,2.7600000000000003e-05
+v4-parallel,<built-in method _winapi.GetExitCodeProcess>,16,2.7000000000000002e-05,2.7000000000000002e-05
+v4-parallel,<built-in method _winapi.OpenProcess>,64,0.00042,0.00042
+v4-parallel,<built-in method _winapi.PeekNamedPipe>,124,0.0008104000000000001,0.0006831000000000001
+v4-parallel,<built-in method _winapi.LCMapStringEx>,2,3.4e-06,3.4e-06
+v4-parallel,<built-in method _winapi.ReadFile>,304,0.0016795,0.0013720000000000002
+v4-parallel,<built-in method _winapi.SetNamedPipeHandleState>,3,8.6e-06,8.6e-06
+v4-parallel,<built-in method _winapi.TerminateProcess>,16,0.0015155000000000001,0.0015155000000000001
+v4-parallel,<built-in method _winapi.WaitForMultipleObjects>,227,0.8823552,0.0006991
+v4-parallel,<built-in method _winapi.WaitForSingleObject>,1068,0.0074793,0.0074793
+v4-parallel,<built-in method _winapi.WriteFile>,85,0.0003842,1.0606181000000001
+v4-parallel,<method 'find' of 'bytearray' objects>,89,1.9e-05,1.9e-05
+v4-parallel,<method 'translate' of 'bytearray' objects>,6,2.8000000000000003e-06,2.8000000000000003e-06
+v4-parallel,<method 'decode' of 'bytes' objects>,411,7.98e-05,7.98e-05
+v4-parallel,<method 'hex' of 'bytes' objects>,3,4.800000000000001e-06,4.800000000000001e-06
+v4-parallel,<method 'rfind' of 'bytes' objects>,2,3.5000000000000004e-06,3.5000000000000004e-06
+v4-parallel,<method 'setter' of 'property' objects>,12,7.100000000000001e-06,7.100000000000001e-06
+v4-parallel,<method 'get' of 'mappingproxy' objects>,206,3.93e-05,3.93e-05
+v4-parallel,<method 'items' of 'mappingproxy' objects>,8,2.5e-06,2.5e-06
+v4-parallel,<method 'get' of 'dict' objects>,26777,0.010219800000000001,0.010219800000000001
+v4-parallel,<method 'setdefault' of 'dict' objects>,84,1.48e-05,1.48e-05
+v4-parallel,<method 'pop' of 'dict' objects>,98,3.65e-05,3.65e-05
+v4-parallel,<method 'popitem' of 'dict' objects>,2,1.1e-06,1.1e-06
+v4-parallel,<method 'keys' of 'dict' objects>,116,6.1000000000000005e-05,6.1000000000000005e-05
+v4-parallel,<method 'items' of 'dict' objects>,132,7.81e-05,7.81e-05
+v4-parallel,<method 'update' of 'dict' objects>,178,0.00025790000000000003,0.0002774
+v4-parallel,<built-in method fromkeys>,25,1.74e-05,1.81e-05
+v4-parallel,<method 'copy' of 'dict' objects>,134,7.25e-05,7.25e-05
+v4-parallel,<method 'copy' of 'list' objects>,16,0.0001264,0.0001264
+v4-parallel,<method 'append' of 'list' objects>,2610,0.0005945000000000001,0.0005945000000000001
+v4-parallel,<method 'insert' of 'list' objects>,7,2.3e-06,2.3e-06
+v4-parallel,<method 'extend' of 'list' objects>,26,2.0700000000000002e-05,2.54e-05
+v4-parallel,<method 'pop' of 'list' objects>,133,3.47e-05,3.47e-05
+v4-parallel,<method 'remove' of 'list' objects>,119,3.52e-05,3.52e-05
+v4-parallel,<method 'index' of 'list' objects>,16,4.94e-05,4.94e-05
+v4-parallel,<method 'sort' of 'list' objects>,6,1.3500000000000001e-05,1.87e-05
+v4-parallel,<method 'bit_length' of 'int' objects>,3,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,<built-in method from_bytes>,159,4.25e-05,4.25e-05
+v4-parallel,<method '__contains__' of 'frozenset' objects>,25,8.5e-06,8.5e-06
+v4-parallel,<method 'add' of 'set' objects>,201,9.920000000000001e-05,9.920000000000001e-05
+v4-parallel,<method 'discard' of 'set' objects>,35,1.79e-05,1.79e-05
+v4-parallel,<method 'pop' of 'set' objects>,8,1.7e-06,1.7e-06
+v4-parallel,<method 'update' of 'set' objects>,116,0.0003747,0.0004465
+v4-parallel,<method 'index' of 'tuple' objects>,1,3.0000000000000004e-07,3.0000000000000004e-07
+v4-parallel,<method '__init_subclass__' of 'object' objects>,8,1.67e-05,0.000165
+v4-parallel,<method '__typing_prepare_subst__' of 'typing.TypeVar' objects>,2,1.5e-06,1.5e-06
+v4-parallel,<method 'has_default' of 'typing.TypeVar' objects>,3,8.000000000000001e-07,8.000000000000001e-07
+v4-parallel,<method 'replace' of 'str' objects>,148,6.46e-05,6.46e-05
+v4-parallel,<method 'split' of 'str' objects>,2,1.8000000000000001e-06,1.8000000000000001e-06
+v4-parallel,<method 'join' of 'str' objects>,1204,0.000424,0.0005571
+v4-parallel,<method 'partition' of 'str' objects>,31,6.300000000000001e-06,6.300000000000001e-06
+v4-parallel,<method 'lower' of 'str' objects>,66,1.0300000000000001e-05,1.0300000000000001e-05
+v4-parallel,<method 'rfind' of 'str' objects>,216,5.0400000000000005e-05,5.0400000000000005e-05
+v4-parallel,<method 'rstrip' of 'str' objects>,3213,0.0004917000000000001,0.0004917000000000001
+v4-parallel,<method 'rpartition' of 'str' objects>,569,0.0001787,0.0001787
+v4-parallel,<method 'translate' of 'str' objects>,1,2.3e-06,2.3e-06
+v4-parallel,<method 'upper' of 'str' objects>,1616,0.0003266,0.0003266
+v4-parallel,<method 'startswith' of 'str' objects>,3677,0.0005531000000000001,0.0005531000000000001
+v4-parallel,<method 'endswith' of 'str' objects>,3622,0.0005233,0.0005233
+v4-parallel,<method 'isupper' of 'str' objects>,936,0.0001062,0.0001062
+v4-parallel,<method 'isidentifier' of 'str' objects>,27,8.3e-06,8.3e-06
+v4-parallel,<built-in method msvcrt.open_osfhandle>,16,3.7800000000000004e-05,3.7800000000000004e-05
+v4-parallel,<built-in method builtins.__build_class__>,230,0.0022443000000000003,0.007149900000000001
+v4-parallel,<built-in method builtins.__import__>,15,2.89e-05,0.060502900000000005
+v4-parallel,<built-in method builtins.all>,1,1.2000000000000002e-06,2.8000000000000003e-06
+v4-parallel,<built-in method builtins.any>,12,7.5e-06,1.09e-05
+v4-parallel,<built-in method builtins.callable>,15,2.4000000000000003e-06,2.4000000000000003e-06
+v4-parallel,<built-in method builtins.chr>,24,2.2e-06,2.2e-06
+v4-parallel,<built-in method builtins.compile>,2,0.0012805000000000002,0.0012805000000000002
+v4-parallel,<built-in method builtins.delattr>,36,1.4900000000000001e-05,4.78e-05
+v4-parallel,<built-in method builtins.dir>,4,5.7400000000000006e-05,5.7400000000000006e-05
+v4-parallel,<built-in method builtins.eval>,5,0.00047710000000000005,0.00047950000000000005
+v4-parallel,<built-in method builtins.exec>,56,0.000349,1.4093236
+v4-parallel,<built-in method builtins.getattr>,2388,0.0013325000000000001,0.0013417000000000001
+v4-parallel,<built-in method builtins.globals>,8,1.9e-06,1.9e-06
+v4-parallel,<built-in method builtins.hasattr>,1370,0.0005844,0.0010207
+v4-parallel,<built-in method builtins.hash>,2,6.000000000000001e-07,6.000000000000001e-07
+v4-parallel,<built-in method builtins.isinstance>,2955,0.0004024,0.0004024
+v4-parallel,<built-in method builtins.issubclass>,36,9e-06,9e-06
+v4-parallel,<built-in method builtins.iter>,1,9.000000000000001e-07,9.000000000000001e-07
+v4-parallel,<built-in method builtins.len>,4448,0.0006844,0.0006953
+v4-parallel,<built-in method builtins.max>,1183,0.0002907,0.00043900000000000005
+v4-parallel,<built-in method builtins.min>,213,3.2800000000000004e-05,3.2800000000000004e-05
+v4-parallel,<built-in method builtins.next>,40,2.01e-05,7.69e-05
+v4-parallel,<built-in method builtins.ord>,105,1.18e-05,1.18e-05
+v4-parallel,<built-in method builtins.print>,411,0.0007013000000000001,0.0007013000000000001
+v4-parallel,<built-in method builtins.round>,411,0.0002135,0.0002135
+v4-parallel,<built-in method builtins.setattr>,281,8.230000000000001e-05,0.00019280000000000002
+v4-parallel,<built-in method builtins.sorted>,22,8.76e-05,8.76e-05
+v4-parallel,<built-in method _imp.acquire_lock>,406,5.95e-05,5.95e-05
+v4-parallel,<built-in method _imp.release_lock>,406,6.36e-05,6.36e-05
+v4-parallel,<built-in method _imp.find_frozen>,64,4.57e-05,4.57e-05
+v4-parallel,<built-in method _imp.get_frozen_object>,1,0.0001253,0.0001253
+v4-parallel,<built-in method _imp.create_builtin>,16,0.0002896,0.0002896
+v4-parallel,<built-in method _imp.is_builtin>,80,0.00013230000000000002,0.00013230000000000002
+v4-parallel,<built-in method _imp.create_dynamic>,6,0.008530900000000001,0.008530900000000001
+v4-parallel,<built-in method _imp.exec_dynamic>,6,0.0009515000000000001,0.0009515000000000001
+v4-parallel,<built-in method _imp.exec_builtin>,16,0.0004445,0.0004445
+v4-parallel,<built-in method _imp._fix_co_filename>,53,1.66e-05,1.66e-05
+v4-parallel,<built-in method marshal.loads>,53,0.0085485,0.0085485
+v4-parallel,<built-in method sys._getframemodulename>,5,4.000000000000001e-06,4.000000000000001e-06
+v4-parallel,<built-in method sys.getwindowsversion>,4,0.0010543,0.0010543
+v4-parallel,<built-in method sys.intern>,25,9.9e-06,9.9e-06
+v4-parallel,<method 'disable' of '_lsprof.Profiler' objects>,1,1.81e-05,1.81e-05
+v4-parallel,<method 'acquire' of '_multiprocessing.SemLock' objects>,1,0.020493400000000002,1.0812316
+v4-parallel,<method '__enter__' of '_multiprocessing.SemLock' objects>,2,1.8000000000000001e-06,1.8000000000000001e-06
+v4-parallel,<method '__exit__' of '_multiprocessing.SemLock' objects>,2,1.2000000000000002e-06,1.2000000000000002e-06
+v4-parallel,<method 'put' of '_queue.SimpleQueue' objects>,2,7.3e-06,7.3e-06
