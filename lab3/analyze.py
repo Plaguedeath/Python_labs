@@ -95,10 +95,16 @@ def main_experiment() -> pd.DataFrame:
     worst = s.sort_values("cv_%", ascending=False).head(3)[["version", "size", "cv_%", "iqr_s"]]
     table("Конфигурации с наибольшим разбросом", worst, ".2f")
 
-    corr = df[["wall_s", "cpu_s", "sys_total_s", "peak_mb", "cpu_util"]].corr()
-    table("Корреляция метрик (Пирсон, все запуски)", corr.reset_index(names="metric"), ".2f")
+    metrics = ["wall_s", "cpu_s", "sys_total_s", "peak_mb", "cpu_util"]
+    pooled = df[metrics].corr()
+    dev = df[metrics] / df.groupby(["version", "size"], observed=True)[metrics].transform("median") - 1
+    corr = dev.corr()
+    table("Корреляция по всем запускам сразу (смешаны версии и размеры, для сравнения)",
+          pooled.reset_index(names="metric"), ".2f")
+    table("Корреляция отклонений от медианы своей конфигурации (65 запусков, 15 конфигураций)",
+          corr.reset_index(names="metric"), ".2f")
+    numbers["corr_within"] = corr.round(2).to_dict()
 
-    s10 = s[s["size"] == "10m"]
     fig, ax = plt.subplots(figsize=(7, 4))
     low = df[df["size"] == "10m"].groupby("version", observed=True)["wall_s"].agg(["median", "min", "max"])
     ax.bar(low.index.astype(str), low["median"], yerr=[low["median"] - low["min"], low["max"] - low["median"]],
@@ -140,7 +146,7 @@ def main_experiment() -> pd.DataFrame:
 
     fig, ax = plt.subplots(figsize=(5, 4))
     sns.heatmap(corr, annot=True, fmt=".2f", cmap="vlag", vmin=-1, vmax=1, ax=ax)
-    ax.set_title("Корреляция метрик запусков")
+    ax.set_title("Корреляция отклонений внутри конфигурации")
     save(fig, "05b_corr_heatmap.png")
     return s
 
@@ -180,6 +186,32 @@ def variants() -> None:
     axes[1].set(xscale="log", xlabel="Размер блока, МБ", ylabel="Пиковая память, МБ", ylim=(0, None),
                 title="Память (10 млн строк)")
     save(fig, "04b_chunk_time_memory.png")
+
+    cb = pd.read_csv(RES / "chunkbench.csv").pivot(index="chunk_mb", columns="step", values="ns_per_row")
+    cb = cb[["splitlines", "parse", "aggregate", "sys_ns_per_row", "page_faults_per_1k_rows"]].reset_index()
+    table("v3 по шагам при разном размере блока (64 МБ данных в одном процессе, нс на строку)", cb, ".1f")
+    ls = pd.read_csv(RES / "listsum.csv")
+    ls = ls[ls["n"] >= 10**5]
+    lt = ls.pivot(index="n", columns="keys", values="ns_per_element").add_prefix("ключей: ").reset_index()
+    lt.insert(1, "данных, МБ", lt["n"] * 32 / 2**20)
+    table("sum() по спискам float: один список против 411 списков вперемешку (нс на элемент)", lt, ".1f")
+
+    fig, axes = plt.subplots(1, 2, figsize=(11, 3.8))
+    for col, lbl in [("splitlines", "splitlines"), ("aggregate", "агрегация (from_values)"),
+                     ("sys_ns_per_row", "время ядра (sys)")]:
+        axes[0].plot(cb["chunk_mb"], cb[col], marker="o", label=lbl)
+    axes[0].set(xscale="log", xlabel="Размер блока, МБ", ylabel="нс на строку", ylim=(0, None),
+                title="Шаги v3, которые дорожают с ростом блока")
+    axes[0].legend(fontsize=8)
+    for k, grp in ls.groupby("keys"):
+        axes[1].plot(grp["n"] * 32 / 2**20, grp["ns_per_element"], marker="o",
+                     label="1 список" if k == 1 else "411 списков вперемешку (как в v3)")
+    axes[1].axvline(16, color="grey", ls="--", lw=1)
+    axes[1].text(16, 1, " L3 = 16 МБ", color="grey", fontsize=8)
+    axes[1].set(xscale="log", xlabel="Объём данных, МБ", ylabel="нс на элемент", ylim=(0, None),
+                title="sum() по спискам float")
+    axes[1].legend(fontsize=8)
+    save(fig, "04d_chunk_steps_cache.png")
 
     v = df[df["experiment"].isin(["parse", "read", "slots"]) |
            ((df["experiment"] == "chunk") & (df["size"] == "10m") & (df["chunk_mb"] == 64))].copy()
@@ -245,20 +277,52 @@ def classes(summary: pd.DataFrame) -> None:
     ms = ms.merge(mem, on="method")
     table("Микробенчмарки: обновление статистики одним значением (нс, без пустого цикла) и память на объект", ms, ".1f")
 
+    ag = pd.read_csv(RES / "aggbench.csv")
+    a = ag.groupby("method", sort=False)["ns_per_row"].median()
+    base = a["только цикл и dict.get"]
+    at = pd.DataFrame({"способ": a.index, "нс на строку": a.values, "сверх цикла и get": a.values - base})
+    table("Агрегация 1 млн пар (станция, значение) из реального файла, 411 ключей (медиана 15 серий)", at, ".1f")
+    eff = pd.DataFrame([
+        {"эффект": "атрибуты класса вместо индексов списка (код в цикле)",
+         "нс на строку": a["класс, код в цикле"] - a["list, код в цикле (v0)"]},
+        {"эффект": "вызов метода update вместо кода в цикле",
+         "нс на строку": a["класс, метод update"] - a["класс, код в цикле"]},
+        {"эффект": "StationStats вместо простого класса (проверка count == 0)",
+         "нс на строку": a["StationStats.update (v2)"] - a["класс, метод update"]},
+        {"эффект": "лишний float() в update (v1)",
+         "нс на строку": a["StationStats.update + float() (v1)"] - a["StationStats.update (v2)"]},
+    ])
+    table("Разложение разницы между списком и классом", eff, ".1f")
+
     var = load_runs(RES / "variants.csv")
     sl = var[var["experiment"] == "slots"].groupby("variant")["wall_s"].median()
-    s10 = summary[summary["size"] == "10m"].set_index("version")["median_s"]
-    rows10 = 10_000_000
+    ns = summary.set_index(["version", "size"])["ns_per_row"]
     micro = ms.set_index("method")["median_ns"]
     real = pd.DataFrame([
-        {"сравнение": "класс StationStats вместо списка (v1-class − v0-dict)",
-         "реальная программа, нс/строку": (s10["v1-class"] - s10["v0-dict"]) / rows10 * 1e9,
-         "микробенчмарк, нс/обновление": micro["StationStats (лаба 2)"] - micro["list [min,sum,max,n] (v0)"]},
+        {"сравнение": "v2-local − v0-dict (StationStats.update против списка)",
+         "программа 10 млн": ns["v2-local", "10m"] - ns["v0-dict", "10m"],
+         "программа 100 млн": ns["v2-local", "100m"] - ns["v0-dict", "100m"],
+         "агрегация (aggbench)": a["StationStats.update (v2)"] - a["list, код в цикле (v0)"],
+         "timeit, 1 объект": micro["StationStats (лаба 2)"] - micro["list [min,sum,max,n] (v0)"]},
+        {"сравнение": "v1-class − v0-dict (то же + лишний float())",
+         "программа 10 млн": ns["v1-class", "10m"] - ns["v0-dict", "10m"],
+         "программа 100 млн": ns["v1-class", "100m"] - ns["v0-dict", "100m"],
+         "агрегация (aggbench)": a["StationStats.update + float() (v1)"] - a["list, код в цикле (v0)"],
+         "timeit, 1 объект": np.nan},
         {"сравнение": "__slots__ (v1-class − v1-noslots)",
-         "реальная программа, нс/строку": (sl["v1-class"] - sl["v1-noslots"]) / rows10 * 1e9,
-         "микробенчмарк, нс/обновление": micro["класс + __slots__"] - micro["класс"]},
+         "программа 10 млн": (sl["v1-class"] - sl["v1-noslots"]) / 1e7 * 1e9,
+         "программа 100 млн": np.nan, "агрегация (aggbench)": np.nan,
+         "timeit, 1 объект": micro["класс + __slots__"] - micro["класс"]},
     ])
-    table("Влияние класса и __slots__: реальная программа против микробенчмарка", real, ".1f")
+    table("Цена класса: программа против бенчмарков (нс на строку)", real, ".1f")
+    numbers["class_effects"] = eff.round(1).to_dict("records")
+
+    fig, ax = plt.subplots(figsize=(8, 3.8))
+    sns.barplot(data=ag, x="ns_per_row", y="method", estimator="median", errorbar=("pi", 50), ax=ax,
+                color="tab:blue")
+    ax.set(xlabel="нс на строку (медиана, IQR по 15 сериям)", ylabel="",
+           title="Агрегация реальных данных разными способами")
+    save(fig, "10c_aggbench.png")
 
     fig, ax = plt.subplots(figsize=(8, 4))
     sns.barplot(data=m, x="ns_per_update", y="method", estimator="median", errorbar=("pi", 100), ax=ax,
@@ -310,28 +374,68 @@ def trace() -> None:
 # 2.7
 def parallel() -> None:
     df = load_runs(RES / "parallel.csv")
-    s = df.groupby(["size", "workers"]).agg(median_s=("wall_s", "median"),
-                                            cpu_util=("cpu_util", "mean")).reset_index()
+    s = df.groupby(["size", "workers"]).agg(median_s=("wall_s", "median"), cpu_s=("cpu_s", "median"),
+                                            sys_s=("sys_total_s", "median")).reset_index()
     t1 = s[s["workers"] == 1].set_index("size")["median_s"]
+    w1 = s[s["workers"] == 1].set_index("size")["cpu_s"]
     s["S"] = s["size"].map(t1) / s["median_s"]
     s["E"] = s["S"] / s["workers"]
-    amdahl = []
-    for size, grp in s.groupby("size"):
-        slope, f = np.polyfit(1 / grp["workers"], grp["median_s"] / t1[size], 1)
-        amdahl.append({"size": size, "f": f, "1-f": slope, "S_max=1/f": 1 / f if f > 0 else np.inf})
-    amdahl = pd.DataFrame(amdahl)
-    table("Параллельность v4: ускорение S(N) и эффективность E(N)", s, ".2f")
-    table("Закон Амдала: оценка последовательной доли f (регрессия t(N)/t(1) по 1/N)", amdahl, ".3f")
-    numbers["amdahl"] = amdahl.to_dict("records")
-    fig, ax = plt.subplots(figsize=(7, 4.5))
+    s["W/W1"] = s["cpu_s"] / s["size"].map(w1)
+    s["U"] = s["cpu_s"] / (s["workers"] * s["median_s"])
+    s["N·U"] = s["workers"] * s["U"]
+    table("Параллельность v4: S(N), E(N), суммарное CPU-время W(N) и загрузка U(N) = W/(N·t); E = U / (W/W1)",
+          s, ".2f")
+    numbers["parallel"] = s.round(3).to_dict("records")
+
+    cp = pd.read_csv(RES / "copies.csv")
+    cp["cpu_s"] = cp["user_s"] + cp["sys_s"]
+    c = cp.groupby(["workload", "copies"]).agg(cpu_per_copy_s=("cpu_s", "median"),
+                                               wall_s=("wall_s", "median")).reset_index()
+    c["W/W1"] = c["cpu_per_copy_s"] / c["workload"].map(c[c["copies"] == 1].set_index("workload")["cpu_per_copy_s"])
+    table("k независимых однопроцессных запусков одновременно (10 млн строк каждый): CPU-время одной копии",
+          c, ".2f")
+
+    one = load_runs(RES / "v4single.csv")
+    one = (one.groupby(["size", "variant"], sort=False)
+              .agg(median_s=("wall_s", "median"), min_s=("wall_s", "min"), max_s=("wall_s", "max"),
+                   peak_mb=("peak_mb", "max")).reset_index())
+    table("Один сеанс: v3 (блок 64 МБ и блок как у v4) против v4 с одним процессом", one, ".2f")
+
+    summary = pd.read_csv(RES / "summary.csv").set_index(["version", "size"])
+    dec = []
+    for size in ["10m", "100m"]:
+        o = one[one["size"] == size].set_index("variant")["median_s"]
+        sz = s[s["size"] == size].set_index("workers")
+        dec.append({"size": size,
+                    "без параллельности: v3 / v4(N=1), один сеанс": o["v3, блок 64 МБ"] / o["v4, N = 1"],
+                    "параллельность: v4(1) / v4(16), один сеанс (2.7)": sz.loc[1, "median_s"] / sz.loc[16, "median_s"],
+                    "v3 / v4 из 2.1": summary.loc[("v3-chunks", size), "median_s"]
+                                      / summary.loc[("v4-parallel", size), "median_s"],
+                    "v4(N=1) в 2.7 / в этом сеансе": sz.loc[1, "median_s"] / o["v4, N = 1"]})
+    dec = pd.DataFrame(dec)
+    table("Ускорение v3 → v4: без параллельности и за счёт параллельности", dec, ".2f")
+    numbers["v4_decomposition"] = dec.round(3).to_dict("records")
+
+    fig, axes = plt.subplots(1, 2, figsize=(12, 4.3))
+    ax = axes[0]
     sns.lineplot(data=s, x="workers", y="S", hue="size", marker="o", ax=ax)
-    ax.get_legend().set_title("Строк")
     n = np.arange(1, s["workers"].max() + 1)
     ax.plot(n, n, "--", color="grey", label="идеал S(N) = N")
-    for _, r in amdahl.iterrows():
-        ax.plot(n, 1 / (r["f"] + (1 - r["f"]) / n), ":", label=f"Амдал, {r['size']}: f = {r['f']:.3f}")
+    for size, grp in s.groupby("size"):
+        ax.plot(grp["workers"], grp["N·U"], ":", marker=".",
+                label=f"{size}: S, если бы W не росло (N·U)")
     ax.set(xlabel="Число процессов N", ylabel="Ускорение S(N) = t(1) / t(N)",
            title="v4: ускорение от числа процессов", ylim=(0, None))
+    ax.legend(fontsize=8, title="Строк")
+    ax = axes[1]
+    for size, grp in s.groupby("size"):
+        ax.plot(grp["workers"], grp["W/W1"], marker="o", label=f"v4 {size}: N процессов")
+    for wl, grp in c.groupby("workload"):
+        ax.plot(grp["copies"], grp["W/W1"], marker="s", ls="--", label=f"{wl}: k копий (10m)")
+    ax.axvline(8, color="grey", lw=1)
+    ax.text(8, 1.02, " 8 физ. ядер", color="grey", fontsize=8)
+    ax.set(xlabel="Число одновременно работающих процессов", ylabel="CPU-время на ту же работу, к 1 процессу",
+           title="Рост CPU-времени при занятых ядрах")
     ax.legend(fontsize=8)
     save(fig, "12_parallel_speedup.png")
 
