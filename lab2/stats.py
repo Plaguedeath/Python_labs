@@ -2,25 +2,18 @@ from __future__ import annotations
 
 
 class StationStats:
-    
-
     __slots__ = ("_min", "_max", "_sum", "_count")
 
     def __init__(self, value: float | None = None) -> None:
-
-
         self._min: float | None = None
         self._max: float | None = None
         self._sum: float = 0.0
         self._count: int = 0
-
-
         if value is not None:
             self.update(value)
 
     @classmethod
     def from_values(cls, values: list[float]) -> StationStats:
-        
         stats = cls()
         if values:
             stats._min = min(values)
@@ -30,44 +23,26 @@ class StationStats:
         return stats
 
     def update(self, value: float) -> None:
-       
-        val = value  # v2: без лишнего float(), значение уже float
-
         if self._count == 0:
-            self._min = val
-            self._max = val
-
+            self._min = value
+            self._max = value
         else:
-            if val < self._min:  
-                self._min = val
-            if val > self._max:  
-                self._max = val
-
-
-        self._sum += val
+            if value < self._min:
+                self._min = value
+            if value > self._max:
+                self._max = value
+        self._sum += value
         self._count += 1
 
     def merge(self, other: StationStats) -> None:
-        
-        
-        
         if other._count == 0:
             return
-
         if self._count == 0:
             self._min = other._min
             self._max = other._max
-            self._sum = other._sum
-            self._count = other._count
-            return
-
-        if other._min is not None and (self._min is None or other._min < self._min):
-            self._min = other._min
-
-
-        if other._max is not None and (self._max is None or other._max > self._max):
-            self._max = other._max
-
+        else:
+            self._min = min(self._min, other._min)
+            self._max = max(self._max, other._max)
         self._sum += other._sum
         self._count += other._count
 
@@ -87,7 +62,6 @@ class StationStats:
     def mean(self) -> float | None:
         if self._count == 0:
             return None
-        
         return round(self._sum / self._count, 1)
 
     def __repr__(self) -> str:
