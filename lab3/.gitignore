@@ -1,0 +1,7 @@
+# извлекаются из истории git скриптом versions.py
+versions/
+# входные файлы генерирует gen_data.py
+data/
+# двоичные профили (таблица из них -- results/profiles.csv)
+profiles/
+*.log
