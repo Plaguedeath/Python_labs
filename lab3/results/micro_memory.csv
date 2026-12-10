@@ -1,0 +1,8 @@
+method,bytes_per_object
+"list [min,sum,max,n] (v0)",95.97624
+dict,191.98464
+класс,112.02472
+класс + __slots__,72.00976
+dataclass,112.02544
+dataclass(slots=True),72.00928
+StationStats (лаба 2),96.00952

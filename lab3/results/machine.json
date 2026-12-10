@@ -1,0 +1,8 @@
+{
+  "cpu": "AMD Ryzen 7 5700G with Radeon Graphics",
+  "physical_cores": 8,
+  "logical_cores": 16,
+  "ram_gb": 63.8,
+  "os": "Windows 10 (10.0.19045)",
+  "python": "3.13.18"
+}
